@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "portuguese-sopa-de-legumes",
+  "name": {
+    "zh": "葡式蔬菜浓汤",
+    "en": "Sopa de Legumes"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "portuguese"
+  },
+  "category": [
+    "soup"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 14,
+    "cook_min": 44,
+    "total_min": 58
+  },
+  "servings": 4,
+  "flavor": [
+    "light",
+    "savory",
+    "sweet"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "土豆",
+          "name_en": "potato",
+          "amount": 300,
+          "unit": "g",
+          "note": "去皮切块",
+          "optional": false
+        },
+        {
+          "name": "胡萝卜",
+          "name_en": "carrot",
+          "amount": 150,
+          "unit": "g",
+          "note": "切片",
+          "optional": false
+        },
+        {
+          "name": "卷心菜",
+          "name_en": "cabbage",
+          "amount": 200,
+          "unit": "g",
+          "note": "切细丝",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "洋葱",
+          "name_en": "onion",
+          "amount": 120,
+          "unit": "g",
+          "note": "切丁",
+          "optional": false
+        },
+        {
+          "name": "豆角",
+          "name_en": "green beans",
+          "amount": 100,
+          "unit": "g",
+          "note": "切段",
+          "optional": false
+        },
+        {
+          "name": "大蒜",
+          "name_en": "garlic",
+          "amount": 10,
+          "unit": "g",
+          "note": "拍碎",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "橄榄油",
+          "name_en": "olive oil",
+          "amount": 30,
+          "unit": "ml",
+          "note": "炒底",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 5,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "黑胡椒",
+          "name_en": "black pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "现磨",
+          "optional": false
+        },
+        {
+          "name": "香叶",
+          "name_en": "bay leaf",
+          "amount": 1,
+          "unit": "g",
+          "note": "一片",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "汤锅",
+    "刀",
+    "砧板",
+    "料理棒",
+    "木勺"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "洋葱切小丁，大蒜拍碎，土豆和胡萝卜去皮后切成两厘米见方的块。",
+      "time_min": 10,
+      "heat": "无火",
+      "tip": "土豆块切得均匀，煮的时候才会一起软透。",
+      "visual_cue": "块状大小一致，堆成两堆"
+    },
+    {
+      "n": 2,
+      "text": "汤锅倒橄榄油，小火下洋葱和蒜炒六分钟，炒到洋葱透明发甜。",
+      "time_min": 7,
+      "heat": "小火",
+      "tip": "洋葱炒透是这锅汤甜味的全部来源，别急。",
+      "visual_cue": "洋葱软塌透明，油泛浅金"
+    },
+    {
+      "n": 3,
+      "text": "放入土豆块和胡萝卜片翻炒两分钟，让表面都裹上一层油。",
+      "time_min": 3,
+      "heat": "中火",
+      "tip": "先让每块都裹上油再加水，汤体才白，不会发浑。",
+      "visual_cue": "块面油亮，边缘微微透明"
+    },
+    {
+      "n": 4,
+      "text": "倒入一升清水，放一片香叶，大火烧开后转小火煮十八分钟。",
+      "time_min": 20,
+      "heat": "小火",
+      "tip": "小火慢煮让土豆的粉质慢慢融进汤里。",
+      "visual_cue": "土豆边缘化开，汤色发白"
+    },
+    {
+      "n": 5,
+      "text": "捞出香叶，用料理棒在锅里打三十秒，打成带少量颗粒的浓汤。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "别打太细，留一点颗粒口感更有家常味。",
+      "visual_cue": "汤体浓稠，还能看到细小颗粒"
+    },
+    {
+      "n": 6,
+      "text": "重新开小火，加入卷心菜丝和豆角段煮八分钟至断生。",
+      "time_min": 9,
+      "heat": "小火",
+      "tip": "菜丝和豆角最后再放，才有嚼头也不容易发黄。",
+      "visual_cue": "菜丝软塌，豆角颜色转深绿"
+    },
+    {
+      "n": 7,
+      "text": "加盐和黑胡椒调味，搅匀后盛出，淋几滴生橄榄油。",
+      "time_min": 3,
+      "heat": "小火",
+      "tip": "盐最后放，土豆打碎后更容易尝出咸淡。",
+      "visual_cue": "汤面浮橄榄油珠，颜色乳白泛绿"
+    }
+  ],
+  "tips": [
+    "洋葱一定要炒到透明发甜，汤的底味全靠这一步。",
+    "土豆先炒过再加水，汤体才白，不会发灰。",
+    "料理棒打三十秒就够，留点颗粒更像家常做法。",
+    "卷心菜和豆角最后八分钟才下，保持颜色和口感。"
+  ],
+  "common_mistakes": [
+    "洋葱随便炒两下就加水，汤喝着寡淡没底味。",
+    "料理棒一直打到完全顺滑，喝起来像婴儿辅食。",
+    "卷心菜一开始就下锅，煮完颜色发黄还发酸。",
+    "一开始就放盐，土豆不容易煮软，汤也不甜。"
+  ],
+  "substitutions": [
+    {
+      "original": "卷心菜",
+      "substitute": "菠菜",
+      "ratio": "200克:150克",
+      "note": "最后三分钟下锅即可，别久煮。"
+    },
+    {
+      "original": "豆角",
+      "substitute": "西葫芦",
+      "ratio": "100克:150克",
+      "note": "切丁后煮五分钟就够软。"
+    }
+  ],
+  "variations": [
+    "加一把煮熟的鹰嘴豆一起打，汤更浓也更顶饱。",
+    "最后放一小块培根同炒洋葱，烟熏香更明显。",
+    "把一半清水换成高汤，鲜味会厚上一大截。"
+  ],
+  "serving_suggestion": "盛进厚壁汤碗，淋一圈生橄榄油，配一片烤脆的乡村面包，是葡萄牙人工作日的固定午餐。",
+  "storage": "冷藏可放三天，冷冻可放一个月；复热时加两勺清水搅开，避免过稠粘底。",
+  "nutrition_estimate": {
+    "basis": "按四人份估算",
+    "calories_kcal": 164,
+    "protein_g": 4,
+    "fat_g": 8,
+    "carbs_g": 21,
+    "sodium_mg": 520,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [],
+  "diet_tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "food_safety_notes": [
+    "豆角须彻底煮透至颜色转深、无生豆味，避免生食引起不适；汤冷藏不超过三天。"
+  ],
+  "origin_note": "葡式蔬菜浓汤是葡萄牙家庭最日常的一锅汤，洋葱和蒜用橄榄油炒透，加土豆胡萝卜煮软后打成半浓的汤体，最后放卷心菜丝和豆角。它没有花哨的材料，靠的是洋葱的甜和土豆的绵，配面包就能当一顿饭。",
+  "tags": [
+    "葡萄牙",
+    "汤",
+    "蔬菜",
+    "浓汤"
+  ],
+  "related_ids": [
+    "portuguese-caldo-verde",
+    "portuguese-sopa-de-peixe",
+    "portuguese-canja-de-galinha"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-28",
+  "updated_at": "2026-11-28"
+}

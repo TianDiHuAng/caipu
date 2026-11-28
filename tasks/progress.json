@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:30:10.768Z",
+  "generatedAt": "2026-11-28T18:08:25.411Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 659,
     "target": 3274,
-    "actual": 3058,
-    "coverage": 0.9340256566890653
+    "actual": 3066,
+    "coverage": 0.9364691508857667
   },
   "regions": {
     "cn": [
@@ -6328,7 +6328,7 @@
         "en": "Portuguese",
         "tier": "B",
         "target": 38,
-        "actual": 26,
+        "actual": 34,
         "cells": [
           {
             "category": "main-seafood",
@@ -6374,10 +6374,13 @@
             "category": "soup",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 6,
             "ids": [
               "portuguese-caldo-verde",
               "portuguese-canja-de-galinha",
+              "portuguese-sopa-de-abobora",
+              "portuguese-sopa-de-grao",
+              "portuguese-sopa-de-legumes",
               "portuguese-sopa-de-peixe"
             ]
           },
@@ -6396,15 +6399,22 @@
             "category": "main-vegetable",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 1,
+            "ids": [
+              "portuguese-couve-refogada"
+            ]
           },
           {
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 4,
+            "ids": [
+              "portuguese-eggs-spinach",
+              "portuguese-omelete-queijo",
+              "portuguese-ovos-mexidos-tomate",
+              "portuguese-potato-egg-hash"
+            ]
           },
           {
             "category": "staple-bread",

@@ -2,9 +2,9 @@
 
 > 本文件由 `scripts/sync-tasks.mjs` 自动生成，请勿直接编辑。
 > 工程任务源：`tasks/engineering.json`；内容任务源：`tasks/progress.json`。
-> 生成时间：2026-11-28T17:30:10.847Z
+> 生成时间：2026-11-28T18:08:25.481Z
 
-**总览**：工程任务 49/53；菜谱内容 3058/3274（93.4%），共 659 个「菜系 × 品类」格子，59 个菜系。
+**总览**：工程任务 49/53；菜谱内容 3066/3274（93.6%），共 659 个「菜系 × 品类」格子，59 个菜系。
 
 ## 阶段 0 文档与任务清单
 
@@ -430,7 +430,7 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-### 外国菜系（1735/1935）
+### 外国菜系（1743/1935）
 
 <details><summary><b>日本料理 japanese</b> — A 级，103/107</summary>
 
@@ -724,15 +724,15 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>葡萄牙菜 portuguese</b> — B 级，26/38</summary>
+<details><summary><b>葡萄牙菜 portuguese</b> — B 级，34/38</summary>
 
 - [x] `P4-portuguese/main-seafood` 主菜·海鲜（Seafood Main）目标 6，已完成 6
 - [ ] `P4-portuguese/dessert` 甜点（Dessert）目标 6，已完成 5
 - [ ] `P4-portuguese/main-meat` 主菜·肉（Meat Main）目标 6，已完成 5
-- [ ] `P4-portuguese/soup` 汤羹（Soup）目标 6，已完成 3
+- [x] `P4-portuguese/soup` 汤羹（Soup）目标 6，已完成 6
 - [ ] `P4-portuguese/bakery` 烘焙面包（Bakery）目标 6，已完成 3
-- [ ] `P4-portuguese/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 4，已完成 0
-- [ ] `P4-portuguese/main-egg` 主菜·蛋（Egg Main）目标 4，已完成 0
+- [ ] `P4-portuguese/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 4，已完成 1
+- [x] `P4-portuguese/main-egg` 主菜·蛋（Egg Main）目标 4，已完成 4
 - [x] `P4-portuguese/staple-bread` 主食·饼（Bread Staple）目标 0，已完成 2
 - [x] `P4-portuguese/staple-rice` 主食·饭（Rice Dish）目标 0，已完成 1
 - [x] `P4-portuguese/main-poultry` 主菜·禽（Poultry Main）目标 0，已完成 1
