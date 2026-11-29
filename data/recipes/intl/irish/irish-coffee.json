@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "irish-coffee",
+  "name": {
+    "zh": "爱尔兰咖啡",
+    "en": "Irish Coffee"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "irish"
+  },
+  "category": [
+    "drink"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 8,
+    "cook_min": 10,
+    "total_min": 18
+  },
+  "servings": 2,
+  "flavor": [
+    "rich",
+    "sweet",
+    "bitter",
+    "fragrant"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "咖啡",
+          "name_en": "coffee",
+          "amount": 30,
+          "unit": "g",
+          "note": "中深焙细研磨",
+          "optional": false
+        },
+        {
+          "name": "淡奶油",
+          "name_en": "heavy cream",
+          "amount": 120,
+          "unit": "g",
+          "note": "冷藏后略打发",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "威士忌",
+          "name_en": "whiskey",
+          "amount": 70,
+          "unit": "ml",
+          "note": "爱尔兰威士忌更柔",
+          "optional": false
+        },
+        {
+          "name": "红糖",
+          "name_en": "brown sugar",
+          "amount": 30,
+          "unit": "g",
+          "note": "未精炼红糖带焦香",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "咖啡壶",
+    "耐热玻璃杯",
+    "打蛋器",
+    "小勺",
+    "量杯"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "咖啡粉放进滤杯，用九十度左右的热水缓缓注入三百毫升，分三次注水让粉层充分浸润，滤出浓咖啡液。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "咖啡要比平时浓一倍，后面加了威士忌和奶油才不会被冲淡。",
+      "visual_cue": "咖啡液黑亮浓稠，表面浮一层浅褐油脂"
+    },
+    {
+      "n": 2,
+      "text": "耐热玻璃杯用热水烫一遍倒空，放入红糖，倒两勺刚煮好的热咖啡搅到糖完全化开没有颗粒。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "杯子必须先烫热，冷杯会让咖啡迅速降温，奶油也挂不住。",
+      "visual_cue": "糖完全溶解，杯底没有沉渣，杯壁温热"
+    },
+    {
+      "n": 3,
+      "text": "把威士忌倒进杯里轻轻搅匀，再补满热咖啡到杯口下两厘米，让酒香和咖啡香在热气里混起来。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "威士忌不要煮沸，高温会把酒香赶跑，只留下刺鼻的酒精味。",
+      "visual_cue": "液面离杯口约两指，热气带着酒香上涌"
+    },
+    {
+      "n": 4,
+      "text": "冷藏的淡奶油倒进碗里用打蛋器打到刚变稠能缓慢流动，再用勺背贴着液面缓缓浇在咖啡上形成厚厚一层。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "奶油只打到六分发，打硬了会整块沉下去，太稀则混进咖啡里分层失败。",
+      "visual_cue": "奶油浮在液面形成两厘米厚的一层，不混入咖啡"
+    }
+  ],
+  "tips": [
+    "奶油一定要冷藏过再打，室温奶油打不起来，浇上去会直接化进咖啡里。",
+    "喝的时候不要搅拌，让嘴唇先碰到冰凉奶油，再穿过奶油喝到下面滚烫的咖啡。",
+    "威士忌选柔和顺口的爱尔兰或苏格兰调和款，泥煤味太重的会盖住咖啡香。"
+  ],
+  "common_mistakes": [
+    "杯子不预热，咖啡倒进去几分钟就凉，奶油浮在上面不化也喝不出那股热劲。",
+    "奶油没打发直接倒，一入杯就和咖啡混成一杯灰褐色的奶咖。",
+    "威士忌放太多，酒精味压过咖啡，喝起来像在喝兑水的酒。"
+  ],
+  "substitutions": [
+    {
+      "original": "威士忌",
+      "substitute": "朗姆酒",
+      "ratio": "70毫升:60毫升",
+      "note": "甜香更突出，红糖可减到二十克。"
+    },
+    {
+      "original": "淡奶油",
+      "substitute": "牛奶",
+      "ratio": "120克:120毫升",
+      "note": "无法形成奶油层，只能做成加奶的爱尔兰咖啡。"
+    },
+    {
+      "original": "咖啡",
+      "substitute": "速溶咖啡粉",
+      "ratio": "30克:15克",
+      "note": "方便但厚度下降，需减少注水量保持浓度。"
+    }
+  ],
+  "variations": [
+    "在奶油里加几滴香草精再打发，香气更甜，适合不爱酒味的人。",
+    "表面撒一层可可粉或肉豆蔻粉，一杯下去暖胃又有香气层次。",
+    "把红糖换成枫糖浆，甜味更清透，和威士忌的木头香很搭。"
+  ],
+  "serving_suggestion": "装预热的带柄玻璃杯，杯口留出奶油层，配一块布朗尼或燕麦饼干当冬日餐后饮。",
+  "storage": "现做现喝，奶油层放久会塌陷分层；咖啡液可提前煮好冷藏，喝前重新加热再加酒和奶油。",
+  "nutrition_estimate": {
+    "basis": "按两杯估算",
+    "calories_kcal": 288,
+    "protein_g": 3,
+    "fat_g": 20,
+    "carbs_g": 16,
+    "sodium_mg": 32,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "milk"
+  ],
+  "diet_tags": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "food_safety_notes": [
+    "本品含酒精，饮后不可驾车或操作机械，孕妇与儿童不宜饮用。",
+    "浇奶油时咖啡刚煮开温度很高，动作要慢，避免热液溅出烫伤手臂。"
+  ],
+  "origin_note": "爱尔兰咖啡诞生于二十世纪四十年代的爱尔兰西海岸，香农机场的厨师为夜航旅客把威士忌、热咖啡和红糖调在一起暖身，最后浮上一层厚奶油，据说旅客问这是巴西咖啡吗，他答这是爱尔兰咖啡。它在上世纪五十年代传入旧金山后风靡世界，成为冬日餐后最经典的一杯热饮。",
+  "tags": [
+    "爱尔兰",
+    "饮品",
+    "咖啡",
+    "威士忌",
+    "奶油"
+  ],
+  "related_ids": [
+    "british-strawberry-trifle",
+    "irish-lamb-stew"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

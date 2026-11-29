@@ -3,9 +3,8 @@
   "content_version": 1,
   "id": "south-asian-kheer",
   "name": {
-    "zh": "南亚米香布丁",
-    "en": "Kheer Rice Pudding",
-    "original": "खीर"
+    "zh": "南亚米奶甜粥",
+    "en": "South Asian Rice Kheer"
   },
   "cuisine": {
     "region": "intl",
@@ -14,11 +13,11 @@
   "category": [
     "dessert"
   ],
-  "difficulty": 1,
+  "difficulty": 2,
   "time": {
     "prep_min": 10,
-    "cook_min": 45,
-    "total_min": 55
+    "cook_min": 50,
+    "total_min": 60
   },
   "servings": 4,
   "flavor": [
@@ -31,72 +30,64 @@
       "group": "main",
       "items": [
         {
-          "name": "牛奶",
-          "name_en": "milk",
-          "amount": 900,
-          "unit": "ml",
-          "note": "全脂，分两次加",
+          "name": "大米",
+          "name_en": "rice",
+          "amount": 120,
+          "unit": "g",
+          "note": "短粒米冲洗后泡二十分钟",
           "optional": false
         },
         {
-          "name": "大米",
-          "name_en": "rice",
-          "amount": 80,
-          "unit": "g",
-          "note": "短粒米，泡二十分钟",
+          "name": "牛奶",
+          "name_en": "milk",
+          "amount": 1000,
+          "unit": "ml",
+          "note": "全脂奶更香浓",
           "optional": false
-        }
-      ]
-    },
-    {
-      "group": "aux",
-      "items": [
+        },
         {
           "name": "白糖",
           "name_en": "sugar",
-          "amount": 60,
+          "amount": 100,
           "unit": "g",
-          "note": "按口味增减",
+          "note": "分两次加入",
+          "optional": false
+        },
+        {
+          "name": "开心果",
+          "name_en": "pistachio",
+          "amount": 30,
+          "unit": "g",
+          "note": "去壳切碎",
           "optional": false
         },
         {
           "name": "杏仁",
           "name_en": "almond",
-          "amount": 20,
+          "amount": 30,
           "unit": "g",
-          "note": "切碎",
+          "note": "去皮切薄片",
           "optional": false
-        },
-        {
-          "name": "腰果",
-          "name_en": "cashew",
-          "amount": 20,
-          "unit": "g",
-          "note": "切小粒",
-          "optional": false
-        },
-        {
-          "name": "葡萄干",
-          "name_en": "raisin",
-          "amount": 20,
-          "unit": "g",
-          "note": "温水泡软",
-          "optional": false
-        },
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
         {
           "name": "豆蔻",
           "name_en": "cardamom",
-          "amount": 1,
+          "amount": 2,
           "unit": "g",
-          "note": "磨成粉",
+          "note": "现磨成粉最香",
           "optional": false
         },
         {
-          "name": "黄油",
-          "name_en": "butter",
-          "amount": 15,
+          "name": "藏红花",
+          "name_en": "saffron",
+          "amount": 1,
           "unit": "g",
-          "note": "最后淋入",
+          "note": "用温牛奶泡开",
           "optional": false
         }
       ]
@@ -105,112 +96,96 @@
   "equipment": [
     "厚底锅",
     "木勺",
-    "小煎锅",
-    "碗"
+    "刀",
+    "小碗",
+    "研磨钵"
   ],
   "steps": [
     {
       "n": 1,
-      "text": "大米淘洗两遍后泡二十分钟，沥干水分备用。",
-      "time_min": 20,
+      "text": "大米用清水淘洗两遍再泡二十分钟，捞出沥干，用手指把米粒轻轻碾一下，能碎成两半就说明泡透了。",
+      "time_min": 5,
       "heat": "无火",
-      "tip": "泡过的米更容易煮开花。",
-      "visual_cue": "米粒发白，一捻就碎"
+      "tip": "米泡透才容易煮化，泡不够的米粒煮半小时还是硬芯。",
+      "visual_cue": "米粒发白略透，指腹能碾成两半"
     },
     {
       "n": 2,
-      "text": "厚底锅倒入七百毫升牛奶，中火加热到锅边冒小泡。",
+      "text": "藏红花放进小碗，倒两勺温牛奶泡十分钟，等牛奶染成金黄再把豆蔻磨成细粉，坚果切碎备用。",
       "time_min": 5,
-      "heat": "中火",
-      "tip": "厚底锅不易糊，边加热边搅。",
-      "visual_cue": "锅边起一层细密小泡"
+      "heat": "无火",
+      "tip": "藏红花用温奶泡出色才均匀，直接撒进锅里容易局部颜色深浅不一。",
+      "visual_cue": "牛奶呈明亮金黄色，豆蔻磨成细粉有浓香"
     },
     {
       "n": 3,
-      "text": "下大米转小火，边煮边搅拌十五分钟至米粒开花。",
-      "time_min": 15,
+      "text": "厚底锅倒牛奶大火烧开，转小火倒入泡好的大米，边煮边用木勺刮底搅拌三十分钟，直到米粒开花汤变稠。",
+      "time_min": 35,
       "heat": "小火",
-      "tip": "全程别停手，米沉底就会糊。",
-      "visual_cue": "米粒开花，汤汁变稠"
+      "tip": "全程必须不停刮底搅动，牛奶含糖易沉底结皮，一糊整锅都带焦味。",
+      "visual_cue": "米粒完全开花，粥体浓稠挂勺不下滴"
     },
     {
       "n": 4,
-      "text": "倒入余下的牛奶搅匀，继续小火慢煮十分钟。",
-      "time_min": 10,
+      "text": "先加一半白糖搅匀尝甜度，再倒进藏红花牛奶和豆蔻粉，小火继续煮三分钟让香气渗进米粥里。",
+      "time_min": 5,
       "heat": "小火",
-      "tip": "分次加奶，口感更顺滑不稠结。",
-      "visual_cue": "质地像稀粥，能挂勺"
+      "tip": "糖分两次加才能校准甜度，一次倒完往往偏甜，补救只能加奶稀释。",
+      "visual_cue": "粥体转为淡金黄色，闻起来有花香与奶香"
     },
     {
       "n": 5,
-      "text": "加白糖搅到完全化开，再煮五分钟收稠出香味。",
-      "time_min": 5,
-      "heat": "小火",
-      "tip": "糖后放，米才容易煮烂。",
-      "visual_cue": "甜味均匀，表面泛光"
-    },
-    {
-      "n": 6,
-      "text": "小煎锅放黄油，下杏仁碎与腰果粒小火炒香。",
-      "time_min": 3,
-      "heat": "小火",
-      "tip": "坚果炒到微黄就够，焦了会苦。",
-      "visual_cue": "坚果金黄，香气上升"
-    },
-    {
-      "n": 7,
-      "text": "把坚果与葡萄干倒进布丁里，加豆蔻粉拌匀。",
-      "time_min": 2,
-      "heat": "小火",
-      "tip": "豆蔻只需一点点，多了发苦。",
-      "visual_cue": "香气复合，粒粒可见"
-    },
-    {
-      "n": 8,
-      "text": "盛入碗中，可趁热吃，或冷藏一小时后再食用。",
-      "time_min": 2,
+      "text": "关火后撒上开心果和杏仁片，盖盖焖两分钟让坚果香气散开，温着吃或冷藏后吃都可以。",
+      "time_min": 4,
       "heat": "无火",
-      "tip": "冷藏后更浓稠，口感像奶冻。",
-      "visual_cue": "表面结起一层薄薄奶皮"
+      "tip": "坚果最后撒才不会煮软，冷藏后坚果会回软，想吃脆的要现撒。",
+      "visual_cue": "表面浮着绿色开心果碎与乳白杏仁片"
     }
   ],
   "tips": [
-    "全程小火慢煮，火大了奶容易分离。",
-    "米要用短粒的，长粒米煮不出绵密感。",
-    "坚果现炒现用，回软的坚果不香。"
+    "米奶甜粥的关键在耐心，小火慢煮半小时让米粒在奶里化开，急火只会糊底。",
+    "全脂牛奶不可换成脱脂，脂肪是浓稠和香气的来源，脱脂奶煮出来清汤寡水。",
+    "剩下的粥冷藏后会凝成布丁状，加两勺牛奶小火回温就能恢复流动状态。"
   ],
   "common_mistakes": [
-    "牛奶一次全倒，煮的时间不够，米心还硬。",
-    "中途不搅拌，锅底结一层焦糊黑底。",
-    "糖一开始就放进去，米粒久煮也不易烂。"
+    "大火煮奶不搅动，锅底结一层焦皮，整锅粥都染上糊味。",
+    "米没泡透直接下锅，煮四十分钟米芯还是硬的，口感像在喝米汤。",
+    "白糖一次全倒进去，甜度过高只能靠加奶稀释，粥体也被冲淡。"
   ],
   "substitutions": [
     {
-      "original": "牛奶",
-      "substitute": "椰奶",
-      "ratio": "900 毫升:700 毫升",
-      "note": "奶香变椰香，需多加一百毫升清水。"
+      "original": "大米",
+      "substitute": "糯米",
+      "ratio": "120克:100克",
+      "note": "更黏糯浓稠，煮制时间可缩短十分钟。"
     },
     {
-      "original": "杏仁",
-      "substitute": "核桃",
-      "ratio": "20 克:20 克",
-      "note": "先烤香再切碎，风味更足。"
+      "original": "牛奶",
+      "substitute": "椰奶",
+      "ratio": "1000毫升:800毫升",
+      "note": "做成无奶版本，椰香更突出，需多加一百毫升水。"
+    },
+    {
+      "original": "藏红花",
+      "substitute": "姜黄",
+      "ratio": "1克:2克",
+      "note": "只上色不带花香，用量要少以免发苦。"
     }
   ],
   "variations": [
-    "加一小撮藏红花，颜色金黄，香气更贵气。",
-    "用红糖替代白糖，颜色偏褐，焦香更深。"
+    "加一小把葡萄干同煮，酸甜对比更明显，是北印度的常见搭配。",
+    "把一半牛奶换成淡奶油，成品更接近浓稠的奶糕，冷藏后切块吃。",
+    "煮好后冷藏四小时，撒上芒果丁做成夏天的凉甜品。"
   ],
-  "serving_suggestion": "热食时撒坚果，冷食时配一片芒果。",
-  "storage": "冷藏三天，表面盖保鲜膜防结皮；冷食口感更佳。",
+  "serving_suggestion": "装小碗温着吃，节日宴席上作为收尾甜品；夏天冷藏后配芒果丁和薄荷叶，凉得正好解腻。",
+  "storage": "冷藏可放三天，表面盖保鲜膜防止结皮，复热时加少量牛奶小火搅开，不要用大火。",
   "nutrition_estimate": {
-    "basis": "每份约 220 克",
-    "calories_kcal": 330,
-    "protein_g": 9,
-    "fat_g": 13,
-    "carbs_g": 45,
-    "sodium_mg": 105,
+    "basis": "按四人份估算",
+    "calories_kcal": 342,
+    "protein_g": 11,
+    "fat_g": 12,
+    "carbs_g": 48,
+    "sodium_mg": 96,
     "is_estimate": true,
     "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
   },
@@ -218,24 +193,29 @@
     "milk",
     "tree-nut"
   ],
-  "diet_tags": [],
-  "food_safety_notes": [
-    "牛奶加热须中小火并持续搅拌，避免溢锅烫伤；成品冷藏不超过三天。"
+  "diet_tags": [
+    "vegetarian",
+    "gluten-free"
   ],
-  "origin_note": "南亚节庆和待客的甜点，牛奶加大米小火熬到浓稠，撒上坚果和豆蔻。熬的时候要一直搅，一锅米香就是这么慢慢熬出来的。",
+  "food_safety_notes": [
+    "牛奶粥含乳制品，乳糖不耐者应少量尝试或改用无乳糖牛奶。",
+    "开心果与杏仁属坚果类，端给客人前须确认无坚果过敏者，过敏可引发严重反应。"
+  ],
+  "origin_note": "米奶甜粥是南亚次大陆最古老的甜品之一，梵语里叫 kheer，印度、巴基斯坦、孟加拉和斯里兰卡都有各自的版本。做法是把米和牛奶在小火上慢慢熬到米粒化开，再加糖、豆蔻和藏红花，最后撒上坚果。它在婚礼、排灯节和寺庙供奉中都不可或缺，被视为吉祥与丰收的象征，家家户户的配方只在浓稠度和甜度上略有不同。",
   "tags": [
-    "南亚",
-    "甜点",
-    "米布丁",
-    "牛奶"
+    "南亚菜",
+    "甜品",
+    "米粥",
+    "牛奶",
+    "藏红花"
   ],
   "related_ids": [
-    "south-asian-dal-tadka",
-    "south-asian-aloo-gobi"
+    "indian-shrikhand",
+    "indian-kulfi"
   ],
   "image_url": null,
   "image_credit": null,
   "status": "published",
-  "created_at": "2026-11-21",
-  "updated_at": "2026-11-21"
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
 }

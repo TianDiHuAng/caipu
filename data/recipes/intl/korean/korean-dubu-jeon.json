@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "korean-dubu-jeon",
+  "name": {
+    "zh": "韩式豆腐饼",
+    "en": "Korean Pan-fried Tofu Patties"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "korean"
+  },
+  "category": [
+    "main-tofu"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 15,
+    "cook_min": 12,
+    "total_min": 27
+  },
+  "servings": 3,
+  "flavor": [
+    "savory",
+    "fragrant",
+    "light"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "北豆腐",
+          "name_en": "firm tofu",
+          "amount": 500,
+          "unit": "g",
+          "note": "老豆腐压去水分",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "鸡蛋",
+          "name_en": "egg",
+          "amount": 60,
+          "unit": "g",
+          "note": "约一个半，打散备用",
+          "optional": false
+        },
+        {
+          "name": "面粉",
+          "name_en": "all-purpose flour",
+          "amount": 50,
+          "unit": "g",
+          "note": "帮豆腐泥成形",
+          "optional": false
+        },
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 40,
+          "unit": "g",
+          "note": "切细葱花",
+          "optional": false
+        },
+        {
+          "name": "胡萝卜",
+          "name_en": "carrot",
+          "amount": 40,
+          "unit": "g",
+          "note": "切细末",
+          "optional": false
+        },
+        {
+          "name": "大蒜",
+          "name_en": "garlic",
+          "amount": 20,
+          "unit": "g",
+          "note": "剁成蒜末",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "豆腐泥的基础咸味",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "去豆腥提香",
+          "optional": false
+        },
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 40,
+          "unit": "ml",
+          "note": "煎饼用油",
+          "optional": false
+        },
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 20,
+          "unit": "ml",
+          "note": "调蘸汁",
+          "optional": false
+        },
+        {
+          "name": "米醋",
+          "name_en": "rice vinegar",
+          "amount": 10,
+          "unit": "ml",
+          "note": "蘸汁提亮",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "平底锅",
+    "碗",
+    "豆腐布",
+    "刀",
+    "砧板"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "老豆腐用厨房纸包住压上重物静置十分钟逼出水分，再掰成大块用刀背碾压成细腻的豆腐泥。",
+      "time_min": 6,
+      "heat": "无火",
+      "tip": "水分压得越干，饼越容易成型，压不干的豆腐泥下锅必散。",
+      "visual_cue": "豆腐泥细腻无颗粒，抓起一把捏不出水"
+    },
+    {
+      "n": 2,
+      "text": "豆腐泥里加鸡蛋、面粉、葱花、胡萝卜末、蒜末、盐和白胡椒粉，用手顺时针抓拌到完全黏合成团。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "抓拌要朝一个方向，来回乱搅会把已经形成的黏性破坏掉。",
+      "visual_cue": "豆腐泥能团成球不散，盆壁干净"
+    },
+    {
+      "n": 3,
+      "text": "抓一小把豆腐泥在掌心来回摔打成圆饼，厚度控制在一厘米，逐个摆放在盘子里，表面轻轻压平。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "摔打几下能排出内部空气，煎的时候才不会鼓包开裂。",
+      "visual_cue": "饼坯圆整厚薄一致，表面平整无裂纹"
+    },
+    {
+      "n": 4,
+      "text": "平底锅烧热倒植物油，油面微微波动后转中小火下豆腐饼，一面煎四分钟到边缘金黄再翻面煎另一面。",
+      "time_min": 5,
+      "heat": "中小火",
+      "tip": "下锅后别急着翻，等底面结出硬壳再动铲子，早翻一定破皮。",
+      "visual_cue": "饼底结出金黄硬壳，边缘略略发脆"
+    },
+    {
+      "n": 5,
+      "text": "两面都煎到金黄后盛出，生抽加米醋和一点葱花调成蘸汁，趁热配着吃。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "蘸汁最后现调，生抽和米醋放久了香气会散，只剩咸酸。",
+      "visual_cue": "饼身两面金黄，按压有弹性不塌陷"
+    }
+  ],
+  "tips": [
+    "必须用老豆腐，嫩豆腐水分太多，加了面粉也救不回来，一煎就糊成一片。",
+    "面粉只是黏合剂，加太多饼会发硬失去豆香，以能团成饼为限。",
+    "想更香可以把豆腐饼先蘸一层薄蛋液再下锅，表面会多一层金黄的蛋皮。"
+  ],
+  "common_mistakes": [
+    "豆腐没压水就直接拌，饼坯湿软下锅溅油，翻面时散成碎渣。",
+    "全程大火煎，外面焦黑里面还是凉的，豆腥味也没去干净。",
+    "面粉一次倒太多，饼煎出来像面饼，完全吃不出豆腐的嫩。"
+  ],
+  "substitutions": [
+    {
+      "original": "胡萝卜",
+      "substitute": "香菇",
+      "ratio": "40克:40克",
+      "note": "切末后菌香更浓，需先挤干水分再拌。"
+    },
+    {
+      "original": "面粉",
+      "substitute": "玉米淀粉",
+      "ratio": "50克:40克",
+      "note": "成品更软糯，但黏性稍弱要多摔打几下。"
+    },
+    {
+      "original": "鸡蛋",
+      "substitute": "嫩豆腐",
+      "ratio": "60克:80克",
+      "note": "做无蛋版本，需多加十五克面粉帮助成形。"
+    }
+  ],
+  "variations": [
+    "在豆腐泥里拌入切碎的泡菜，酸辣味渗进饼里，是韩国常见的泡菜豆腐饼。",
+    "把豆腐饼煎好后放进酱油、蒜末和辣椒粉调成的汤汁里小火煮两分钟，做成带汁的豆腐饼。",
+    "加一把剁碎的海苔碎，海味和豆香很搭，孩子特别爱吃。"
+  ],
+  "serving_suggestion": "趁热装盘当小菜配米饭，也可以夹在生菜里配蘸汁吃，冷了用平底锅回煎一分钟恢复脆边。",
+  "storage": "冷藏可放两天，复热用平底锅干烙不用微波，微波会让饼身出水发软失去脆边。",
+  "nutrition_estimate": {
+    "basis": "按三人份估算",
+    "calories_kcal": 318,
+    "protein_g": 20,
+    "fat_g": 20,
+    "carbs_g": 14,
+    "sodium_mg": 620,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "egg",
+    "gluten",
+    "soy"
+  ],
+  "diet_tags": [
+    "vegetarian",
+    "dairy-free"
+  ],
+  "food_safety_notes": [
+    "鸡蛋须彻底加热至中心温度完全凝固，半生蛋液存在沙门氏菌风险，儿童与孕妇尤其要注意。",
+    "煎豆腐饼时含水食材下热油容易溅起，饼坯贴着锅面放，不要从高处丢下。"
+  ],
+  "origin_note": "豆腐饼是韩国家常餐桌上的常见小菜，韩语叫 두부전，意思就是豆腐煎饼。朝鲜半岛的寺庙饮食把豆腐做出了无数变化，豆腐饼是最家常的一种：老豆腐压水碾泥，拌上鸡蛋、葱花和胡萝卜，摔打成饼下锅煎到两面金黄，外脆内嫩。因为材料简单、不用发酵，几乎每个家庭都会做，配一碗米饭就是一顿踏实的饭。",
+  "tags": [
+    "韩国料理",
+    "豆腐",
+    "煎饼",
+    "家常菜",
+    "下饭菜"
+  ],
+  "related_ids": [
+    "korean-baek-kimchi",
+    "korean-kimchi-bokkeumbap"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

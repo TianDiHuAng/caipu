@@ -2,9 +2,9 @@
 
 > 本文件由 `scripts/sync-tasks.mjs` 自动生成，请勿直接编辑。
 > 工程任务源：`tasks/engineering.json`；内容任务源：`tasks/progress.json`。
-> 生成时间：2026-11-29T09:57:18.163Z
+> 生成时间：2026-11-29T10:05:07.566Z
 
-**总览**：工程任务 49/53；菜谱内容 3162/3274（96.6%），共 659 个「菜系 × 品类」格子，59 个菜系。
+**总览**：工程任务 49/53；菜谱内容 3169/3274（96.8%），共 659 个「菜系 × 品类」格子，59 个菜系。
 
 ## 阶段 0 文档与任务清单
 
@@ -430,7 +430,7 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-### 外国菜系（1794/1935）
+### 外国菜系（1801/1935）
 
 <details><summary><b>日本料理 japanese</b> — A 级，103/107</summary>
 
@@ -451,16 +451,16 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>韩国料理 korean</b> — A 级，107/107</summary>
+<details><summary><b>韩国料理 korean</b> — A 级，109/107</summary>
 
 - [x] `P4-korean/main-meat` 主菜·肉（Meat Main）目标 15，已完成 15
 - [x] `P4-korean/soup` 汤羹（Soup）目标 15，已完成 15
 - [x] `P4-korean/staple-rice` 主食·饭（Rice Dish）目标 15，已完成 15
-- [ ] `P4-korean/fermented` 腌制发酵（Pickle & Ferment）目标 15，已完成 11
+- [ ] `P4-korean/fermented` 腌制发酵（Pickle & Ferment）目标 15，已完成 12
 - [ ] `P4-korean/snack` 小吃（Street Food）目标 15，已完成 12
 - [x] `P4-korean/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 8，已完成 8
 - [x] `P4-korean/main-egg` 主菜·蛋（Egg Main）目标 8，已完成 8
-- [ ] `P4-korean/main-tofu` 主菜·豆制品（Tofu Main）目标 8，已完成 4
+- [ ] `P4-korean/main-tofu` 主菜·豆制品（Tofu Main）目标 8，已完成 5
 - [ ] `P4-korean/staple-noodle` 主食·面（Noodle Dish）目标 8，已完成 6
 - [x] `P4-korean/appetizer` 前菜（Appetizer）目标 0，已完成 3
 - [x] `P4-korean/main-seafood` 主菜·海鲜（Seafood Main）目标 0，已完成 3
@@ -612,13 +612,13 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>菲律宾菜 filipino</b> — B 级，30/38</summary>
+<details><summary><b>菲律宾菜 filipino</b> — B 级，31/38</summary>
 
 - [x] `P4-filipino/main-meat` 主菜·肉（Meat Main）目标 6，已完成 6
 - [ ] `P4-filipino/soup` 汤羹（Soup）目标 6，已完成 5
 - [ ] `P4-filipino/staple-rice` 主食·饭（Rice Dish）目标 6，已完成 4
 - [ ] `P4-filipino/dessert` 甜点（Dessert）目标 6，已完成 4
-- [ ] `P4-filipino/snack` 小吃（Street Food）目标 6，已完成 2
+- [ ] `P4-filipino/snack` 小吃（Street Food）目标 6，已完成 3
 - [ ] `P4-filipino/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 4，已完成 2
 - [ ] `P4-filipino/main-egg` 主菜·蛋（Egg Main）目标 4，已完成 2
 - [x] `P4-filipino/main-poultry` 主菜·禽（Poultry Main）目标 0，已完成 3
@@ -757,26 +757,26 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>英国菜 british</b> — B 级，28/38</summary>
+<details><summary><b>英国菜 british</b> — B 级，29/38</summary>
 
 - [ ] `P4-british/main-meat` 主菜·肉（Meat Main）目标 6，已完成 4
 - [ ] `P4-british/bakery` 烘焙面包（Bakery）目标 6，已完成 4
 - [ ] `P4-british/dessert` 甜点（Dessert）目标 6，已完成 5
 - [ ] `P4-british/breakfast` 早餐（Breakfast）目标 6，已完成 3
-- [ ] `P4-british/soup` 汤羹（Soup）目标 6，已完成 2
+- [ ] `P4-british/soup` 汤羹（Soup）目标 6，已完成 3
 - [x] `P4-british/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 4，已完成 5
 - [x] `P4-british/main-egg` 主菜·蛋（Egg Main）目标 4，已完成 4
 - [x] `P4-british/main-seafood` 主菜·海鲜（Seafood Main）目标 0，已完成 1
 
 </details>
 
-<details><summary><b>爱尔兰菜 irish</b> — C 级，23/25</summary>
+<details><summary><b>爱尔兰菜 irish</b> — C 级，24/25</summary>
 
 - [x] `P4-irish/main-meat` 主菜·肉（Meat Main）目标 5，已完成 6
 - [x] `P4-irish/staple-bread` 主食·饼（Bread Staple）目标 5，已完成 5
 - [ ] `P4-irish/soup` 汤羹（Soup）目标 5，已完成 4
 - [ ] `P4-irish/breakfast` 早餐（Breakfast）目标 5，已完成 3
-- [ ] `P4-irish/drink` 饮品（Drink）目标 5，已完成 1
+- [ ] `P4-irish/drink` 饮品（Drink）目标 5，已完成 2
 - [x] `P4-irish/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 0，已完成 2
 - [x] `P4-irish/special-diet` 特殊饮食（Special Diet）目标 0，已完成 1
 - [x] `P4-irish/main-seafood` 主菜·海鲜（Seafood Main）目标 0，已完成 1
@@ -940,13 +940,13 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>阿根廷菜 argentinian</b> — C 级，22/25</summary>
+<details><summary><b>阿根廷菜 argentinian</b> — C 级，23/25</summary>
 
 - [x] `P4-argentinian/main-meat` 主菜·肉（Meat Main）目标 5，已完成 7
 - [ ] `P4-argentinian/sauce` 酱汁与基础调味（Sauce）目标 5，已完成 4
 - [ ] `P4-argentinian/bakery` 烘焙面包（Bakery）目标 5，已完成 3
 - [ ] `P4-argentinian/dessert` 甜点（Dessert）目标 5，已完成 3
-- [ ] `P4-argentinian/drink` 饮品（Drink）目标 5，已完成 1
+- [ ] `P4-argentinian/drink` 饮品（Drink）目标 5，已完成 2
 - [x] `P4-argentinian/snack` 小吃（Street Food）目标 0，已完成 2
 - [x] `P4-argentinian/staple-bread` 主食·饼（Bread Staple）目标 0，已完成 1
 - [x] `P4-argentinian/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 0，已完成 1
@@ -998,11 +998,11 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>东非菜 east-african</b> — C 级，24/25</summary>
+<details><summary><b>东非菜 east-african</b> — C 级，25/25</summary>
 
 - [ ] `P4-east-african/main-meat` 主菜·肉（Meat Main）目标 5，已完成 4
 - [ ] `P4-east-african/staple-bread` 主食·饼（Bread Staple）目标 5，已完成 4
-- [ ] `P4-east-african/soup` 汤羹（Soup）目标 5，已完成 1
+- [ ] `P4-east-african/soup` 汤羹（Soup）目标 5，已完成 2
 - [x] `P4-east-african/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 5，已完成 6
 - [ ] `P4-east-african/drink` 饮品（Drink）目标 5，已完成 2
 - [x] `P4-east-african/breakfast` 早餐（Breakfast）目标 0，已完成 2

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:57:18.079Z",
+  "generatedAt": "2026-11-29T10:05:07.491Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 659,
     "target": 3274,
-    "actual": 3162,
-    "coverage": 0.9657910812461821
+    "actual": 3169,
+    "coverage": 0.9679291386682957
   },
   "regions": {
     "cn": [
@@ -3748,7 +3748,7 @@
         "en": "Korean",
         "tier": "A",
         "target": 107,
-        "actual": 107,
+        "actual": 109,
         "cells": [
           {
             "category": "main-meat",
@@ -3823,7 +3823,7 @@
             "category": "fermented",
             "kind": "core",
             "target": 15,
-            "actual": 11,
+            "actual": 12,
             "ids": [
               "gochujang",
               "kimchi",
@@ -3833,6 +3833,7 @@
               "korean-dongchimi",
               "korean-jangajji",
               "korean-kkakdugi",
+              "korean-oi-sobagi",
               "korean-oiji",
               "korean-perilla-jangajji",
               "korean-yangpa-jangajji"
@@ -3894,9 +3895,10 @@
             "category": "main-tofu",
             "kind": "ext",
             "target": 8,
-            "actual": 4,
+            "actual": 5,
             "ids": [
               "korean-dubu-gui",
+              "korean-dubu-jeon",
               "korean-dubu-jorim",
               "korean-tofu-steak",
               "sundubu-jjigae"
@@ -5432,7 +5434,7 @@
         "en": "Filipino",
         "tier": "B",
         "target": 38,
-        "actual": 30,
+        "actual": 31,
         "cells": [
           {
             "category": "main-meat",
@@ -5489,8 +5491,9 @@
             "category": "snack",
             "kind": "core",
             "target": 6,
-            "actual": 2,
+            "actual": 3,
             "ids": [
+              "filipino-chicharon",
               "filipino-lumpiang-shanghai",
               "filipino-turon"
             ]
@@ -6691,7 +6694,7 @@
         "en": "British",
         "tier": "B",
         "target": 38,
-        "actual": 28,
+        "actual": 29,
         "cells": [
           {
             "category": "main-meat",
@@ -6745,10 +6748,11 @@
             "category": "soup",
             "kind": "core",
             "target": 6,
-            "actual": 2,
+            "actual": 3,
             "ids": [
               "british-cullen-skink",
-              "british-potato-and-onion-soup"
+              "british-potato-and-onion-soup",
+              "british-scotch-broth"
             ]
           },
           {
@@ -6793,7 +6797,7 @@
         "en": "Irish",
         "tier": "C",
         "target": 25,
-        "actual": 23,
+        "actual": 24,
         "cells": [
           {
             "category": "main-meat",
@@ -6849,8 +6853,9 @@
             "category": "drink",
             "kind": "core",
             "target": 5,
-            "actual": 1,
+            "actual": 2,
             "ids": [
+              "irish-coffee",
               "irish-lemon-tea"
             ]
           },
@@ -8275,7 +8280,7 @@
         "en": "Argentinian",
         "tier": "C",
         "target": 25,
-        "actual": 22,
+        "actual": 23,
         "cells": [
           {
             "category": "main-meat",
@@ -8330,9 +8335,10 @@
             "category": "drink",
             "kind": "core",
             "target": 5,
-            "actual": 1,
+            "actual": 2,
             "ids": [
-              "argentinian-licuado-de-banana"
+              "argentinian-licuado-de-banana",
+              "argentinian-mate"
             ]
           },
           {
@@ -8721,7 +8727,7 @@
         "en": "East African",
         "tier": "C",
         "target": 25,
-        "actual": 24,
+        "actual": 25,
         "cells": [
           {
             "category": "main-meat",
@@ -8751,8 +8757,9 @@
             "category": "soup",
             "kind": "core",
             "target": 5,
-            "actual": 1,
+            "actual": 2,
             "ids": [
+              "east-african-groundnut-soup",
               "east-african-lentil-soup"
             ]
           },
