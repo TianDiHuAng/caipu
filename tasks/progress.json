@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:49:33.224Z",
+  "generatedAt": "2026-11-29T16:02:44.099Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 660,
     "target": 3274,
-    "actual": 3194,
-    "coverage": 0.9755650580329872
+    "actual": 3202,
+    "coverage": 0.9780085522296884
   },
   "regions": {
     "cn": [
@@ -3548,7 +3548,7 @@
         "en": "Japanese",
         "tier": "A",
         "target": 107,
-        "actual": 103,
+        "actual": 104,
         "cells": [
           {
             "category": "main-seafood",
@@ -3576,7 +3576,7 @@
             "category": "staple-rice",
             "kind": "core",
             "target": 15,
-            "actual": 12,
+            "actual": 13,
             "ids": [
               "japanese-curry-rice",
               "japanese-gyuudon",
@@ -3585,6 +3585,7 @@
               "japanese-kayu",
               "japanese-onigiri",
               "japanese-oyakodon",
+              "japanese-sekihan",
               "japanese-takikomi-gohan",
               "japanese-zosui",
               "ochazuke",
@@ -3773,7 +3774,7 @@
         "en": "Korean",
         "tier": "A",
         "target": 107,
-        "actual": 109,
+        "actual": 110,
         "cells": [
           {
             "category": "main-meat",
@@ -3848,7 +3849,7 @@
             "category": "fermented",
             "kind": "core",
             "target": 15,
-            "actual": 12,
+            "actual": 13,
             "ids": [
               "gochujang",
               "kimchi",
@@ -3858,6 +3859,7 @@
               "korean-dongchimi",
               "korean-jangajji",
               "korean-kkakdugi",
+              "korean-maneul-jangajji",
               "korean-oi-sobagi",
               "korean-oiji",
               "korean-perilla-jangajji",
@@ -4012,7 +4014,7 @@
         "en": "Thai",
         "tier": "A",
         "target": 107,
-        "actual": 107,
+        "actual": 108,
         "cells": [
           {
             "category": "main-poultry",
@@ -4105,7 +4107,7 @@
             "category": "dessert",
             "kind": "core",
             "target": 15,
-            "actual": 12,
+            "actual": 13,
             "ids": [
               "mango-sticky-rice",
               "thai-bua-loi",
@@ -4117,6 +4119,7 @@
               "thai-kluay-buad-chee",
               "thai-lod-chong",
               "thai-pumpkin-custard",
+              "thai-sangkaya-fakthong",
               "thai-tako",
               "thai-tub-tim-grob"
             ]
@@ -4249,7 +4252,7 @@
         "en": "Italian",
         "tier": "A",
         "target": 107,
-        "actual": 96,
+        "actual": 97,
         "cells": [
           {
             "category": "staple-bread",
@@ -4374,9 +4377,10 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 8,
-            "actual": 5,
+            "actual": 6,
             "ids": [
               "italian-frittata",
+              "italian-spinach-frittata",
               "italian-uova-al-forno",
               "italian-uova-al-pomodoro",
               "italian-uova-in-camicia",
@@ -4712,7 +4716,7 @@
         "en": "Spanish",
         "tier": "A",
         "target": 107,
-        "actual": 105,
+        "actual": 106,
         "cells": [
           {
             "category": "main-seafood",
@@ -4762,7 +4766,7 @@
             "category": "staple-rice",
             "kind": "core",
             "target": 15,
-            "actual": 12,
+            "actual": 13,
             "ids": [
               "arroz-negro",
               "paella-valenciana",
@@ -4775,6 +4779,7 @@
               "spanish-arroz-con-verduras",
               "spanish-arroz-negro",
               "spanish-cazuela-de-arroz",
+              "spanish-mushroom-rice",
               "spanish-paella"
             ]
           },
@@ -4939,7 +4944,7 @@
         "en": "Vietnamese",
         "tier": "B",
         "target": 38,
-        "actual": 34,
+        "actual": 35,
         "cells": [
           {
             "category": "soup",
@@ -4982,9 +4987,10 @@
             "category": "main-meat",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
               "vietnamese-cao-lau",
+              "vietnamese-lemongrass-pork",
               "vietnamese-thit-kho-trung",
               "vietnamese-thit-kho"
             ]
@@ -7893,7 +7899,7 @@
         "en": "Mexican",
         "tier": "A",
         "target": 107,
-        "actual": 102,
+        "actual": 104,
         "cells": [
           {
             "category": "snack",
@@ -8043,10 +8049,11 @@
             "category": "main-tofu",
             "kind": "ext",
             "target": 8,
-            "actual": 4,
+            "actual": 5,
             "ids": [
               "mexican-tofu-a-la-mexicana",
               "mexican-tofu-en-salsa-verde",
+              "mexican-tofu-mole",
               "mexican-tofu-ranchero",
               "mexican-tofu-tinga"
             ]
@@ -8055,9 +8062,10 @@
             "category": "staple-noodle",
             "kind": "ext",
             "target": 8,
-            "actual": 4,
+            "actual": 5,
             "ids": [
               "mexican-fideo-seco",
+              "mexican-pasta-verde",
               "mexican-poblano-cream-pasta",
               "mexican-tallarines-con-pollo",
               "mexican-tallarines-rojos"

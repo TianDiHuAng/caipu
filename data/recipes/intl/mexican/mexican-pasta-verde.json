@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "mexican-pasta-verde",
+  "name": {
+    "zh": "墨西哥青酱通心粉",
+    "en": "Mexican Green Pasta"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "mexican"
+  },
+  "category": [
+    "staple-noodle"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 12,
+    "cook_min": 18,
+    "total_min": 30
+  },
+  "servings": 2,
+  "flavor": [
+    "fragrant",
+    "umami",
+    "sour",
+    "light"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "通心粉",
+          "name_en": "penne",
+          "amount": 220,
+          "unit": "g",
+          "note": "短管形，煮到弹牙",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "罗勒",
+          "name_en": "basil",
+          "amount": 60,
+          "unit": "g",
+          "note": "取叶洗净",
+          "optional": false
+        },
+        {
+          "name": "菠菜",
+          "name_en": "spinach",
+          "amount": 40,
+          "unit": "g",
+          "note": "焯水挤干",
+          "optional": false
+        },
+        {
+          "name": "松子",
+          "name_en": "pine nut",
+          "amount": 25,
+          "unit": "g",
+          "note": "干锅烘香",
+          "optional": false
+        },
+        {
+          "name": "奶酪",
+          "name_en": "cheese",
+          "amount": 40,
+          "unit": "g",
+          "note": "擦成细丝",
+          "optional": false
+        },
+        {
+          "name": "洋葱",
+          "name_en": "onion",
+          "amount": 80,
+          "unit": "g",
+          "note": "切碎",
+          "optional": false
+        },
+        {
+          "name": "大蒜",
+          "name_en": "garlic",
+          "amount": 20,
+          "unit": "g",
+          "note": "拍碎",
+          "optional": false
+        },
+        {
+          "name": "番茄",
+          "name_en": "tomato",
+          "amount": 100,
+          "unit": "g",
+          "note": "切小丁",
+          "optional": false
+        },
+        {
+          "name": "青柠",
+          "name_en": "lime",
+          "amount": 15,
+          "unit": "g",
+          "note": "挤汁",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "橄榄油",
+          "name_en": "olive oil",
+          "amount": 40,
+          "unit": "ml",
+          "note": "打酱与炒香",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "煮面与调味",
+          "optional": false
+        },
+        {
+          "name": "黑胡椒",
+          "name_en": "black pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "现磨",
+          "optional": false
+        },
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 1500,
+          "unit": "ml",
+          "note": "煮面用",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "汤锅",
+    "不粘锅",
+    "料理机",
+    "漏勺",
+    "木铲"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "汤锅烧开清水，加一半盐，通心粉下锅按包装时间煮到弹牙，留半碗煮面汤后捞出沥干。",
+      "time_min": 10,
+      "heat": "大火",
+      "tip": "煮面水要够咸，通心粉本身才带一层底味。",
+      "visual_cue": "通心粉掰开中心留一丝白芯、有嚼劲"
+    },
+    {
+      "n": 2,
+      "text": "菠菜下沸水烫三十秒捞出过凉水，双手攥干水分切段；罗勒叶洗净后用厨房纸吸干。",
+      "time_min": 4,
+      "heat": "大火",
+      "tip": "菠菜必须攥干，带水打出的酱会稀得挂不住面。",
+      "visual_cue": "菠菜成紧实小团、挤不出水滴"
+    },
+    {
+      "n": 3,
+      "text": "松子与一半大蒜放进料理机，加罗勒叶、菠菜段、奶酪和一半橄榄油，打成粗颗粒的青酱。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "酱别打太细，留一点颗粒口感更立体。",
+      "visual_cue": "酱体浓稠挂勺、能看到细小坚果碎"
+    },
+    {
+      "n": 4,
+      "text": "不粘锅倒剩余橄榄油，小火煸香剩下的大蒜碎与洋葱碎，再加番茄丁炒到出汁变软。",
+      "time_min": 4,
+      "heat": "小火",
+      "tip": "洋葱用小火慢慢煸，甜味才出得来，火大就发苦。",
+      "visual_cue": "洋葱透明微黄、番茄塌软出红汁"
+    },
+    {
+      "n": 5,
+      "text": "把通心粉倒进锅里拌匀，加两勺煮面汤与青酱翻匀，撒盐与黑胡椒，挤青柠汁后离火装盘。",
+      "time_min": 3,
+      "heat": "小火",
+      "tip": "煮面汤里的淀粉能让酱汁裹住面身，别用清水代替。",
+      "visual_cue": "酱汁浓稠挂满通心粉、盘底不留汤"
+    }
+  ],
+  "tips": [
+    "青酱怕热，最后离火再拌，香气才留得住。",
+    "松子一定要先烘香，生松子打出的酱带一股生涩味。",
+    "墨西哥本地会用本地青番茄做基底，酸味更清亮。"
+  ],
+  "common_mistakes": [
+    "面煮好后不沥干直接拌酱，盘底积一层稀汤。",
+    "青酱和面一起下锅久炒，罗勒受热发黑发苦。",
+    "煮面水放盐太少，最后靠酱补咸，整盘偏咸还盖住香草味。"
+  ],
+  "substitutions": [
+    {
+      "original": "通心粉",
+      "substitute": "意大利面",
+      "ratio": "220克对220克",
+      "note": "长面煮的时间缩短一分钟。"
+    },
+    {
+      "original": "松子",
+      "substitute": "核桃",
+      "ratio": "25克对30克",
+      "note": "更便宜，烘香后掰碎再打。"
+    },
+    {
+      "original": "菠菜",
+      "substitute": "芝麻菜",
+      "ratio": "40克对40克",
+      "note": "辣香更突出，青柠可减五克。"
+    }
+  ],
+  "variations": [
+    "鸡肉版：加煎过的鸡胸肉片，做成主菜意面。",
+    "纯素版：去掉奶酪，用烤南瓜泥补稠度与甜味。",
+    "冷食版：拌好后冷藏一小时，做成墨西哥夏天常见的冷面沙拉。"
+  ],
+  "serving_suggestion": "趁热装盘，撒一点奶酪丝与松子，配一杯冰镇柠檬水最解腻。",
+  "storage": "拌好的面冷藏可存一天，复热需加两勺清水盖锅焖两分钟；青酱单独冷藏可存三天。",
+  "nutrition_estimate": {
+    "basis": "按两份估算",
+    "calories_kcal": 602,
+    "protein_g": 19,
+    "fat_g": 28,
+    "carbs_g": 68,
+    "sodium_mg": 720,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "gluten",
+    "milk",
+    "tree-nut"
+  ],
+  "diet_tags": [
+    "vegetarian"
+  ],
+  "food_safety_notes": [
+    "含奶酪与坚果，乳糖不耐与坚果过敏人群需替换配料。",
+    "煮面时锅边蒸汽温度很高，揭盖要侧身避让，防止烫伤。",
+    "拌好的面在室温放置超过两小时不宜食用，含乳制品需冷藏。"
+  ],
+  "origin_note": "墨西哥的青酱意面是移民饮食融合的产物，北部工业城市的意大利移民带来短管面，本地厨师用罗勒、菠菜与本地青柠打成绿色酱汁取代番茄酱，酸味来自青柠而非醋。这道面如今在墨西哥城的家庭餐桌上很常见，做起来快，孩子也爱吃。",
+  "tags": [
+    "墨西哥菜",
+    "意面",
+    "青酱",
+    "素食",
+    "家常"
+  ],
+  "related_ids": [
+    "mexican-tallarines-rojos",
+    "guacamole",
+    "mexican-adobo-sauce"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

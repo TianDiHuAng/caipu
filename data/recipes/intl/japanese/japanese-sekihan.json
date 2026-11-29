@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "japanese-sekihan",
+  "name": {
+    "zh": "日式红豆糯米饭",
+    "en": "Japanese Red Bean Rice"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "japanese"
+  },
+  "category": [
+    "staple-rice"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 145,
+    "cook_min": 45,
+    "total_min": 190
+  },
+  "servings": 4,
+  "flavor": [
+    "sweet",
+    "salty",
+    "fragrant",
+    "light"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "糯米",
+          "name_en": "glutinous rice",
+          "amount": 200,
+          "unit": "g",
+          "note": "淘洗后泡水两小时",
+          "optional": false
+        },
+        {
+          "name": "大米",
+          "name_en": "rice",
+          "amount": 100,
+          "unit": "g",
+          "note": "淘洗后沥干",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "红豆",
+          "name_en": "adzuki bean",
+          "amount": 80,
+          "unit": "g",
+          "note": "选颗粒完整的小红豆",
+          "optional": false
+        },
+        {
+          "name": "芝麻",
+          "name_en": "sesame seeds",
+          "amount": 10,
+          "unit": "g",
+          "note": "干锅炒香",
+          "optional": false
+        },
+        {
+          "name": "栗子",
+          "name_en": "chestnut",
+          "amount": 20,
+          "unit": "g",
+          "note": "熟栗子切小块",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 3,
+          "unit": "g",
+          "note": "提甜压涩",
+          "optional": false
+        },
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 600,
+          "unit": "ml",
+          "note": "煮豆与焖饭",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "电饭锅",
+    "碗",
+    "细筛",
+    "木勺",
+    "量杯"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "红豆洗净，加三百毫升清水小火煮二十分钟，煮到豆皮裂开、掐得动但不成沙，豆与汤分开留用。",
+      "time_min": 21,
+      "heat": "小火",
+      "tip": "煮到裂口就停，煮烂了拌进饭里会糊成一片。",
+      "visual_cue": "豆粒鼓胀、表皮轻裂但整颗不散"
+    },
+    {
+      "n": 2,
+      "text": "糯米与大米混合淘洗两遍，用清水泡两小时，泡到米粒能轻松掐断，捞出沥干。",
+      "time_min": 120,
+      "heat": "无火",
+      "tip": "糯米必须泡透，否则焖出来夹生发硬。",
+      "visual_cue": "米粒由半透明转乳白、指甲一掐即断"
+    },
+    {
+      "n": 3,
+      "text": "把米放进电饭锅内胆，倒入煮豆的红汤与清水共四百五十毫升，加盐拌匀，再铺上红豆与栗子块。",
+      "time_min": 6,
+      "heat": "无火",
+      "tip": "红豆铺在米上别搅，煮的时候颜色才会均匀下渗。",
+      "visual_cue": "水位高过米面约一指、豆子均匀铺开"
+    },
+    {
+      "n": 4,
+      "text": "按下煮饭键焖到跳闸，跳闸后别开盖，继续焖十五分钟让米芯走透。",
+      "time_min": 40,
+      "heat": "中火",
+      "tip": "跳闸后焖的这一段，决定米粒是弹还是硬。",
+      "visual_cue": "锅盖边缘无白汽冒出、能闻到豆香"
+    },
+    {
+      "n": 5,
+      "text": "开盖用木勺从锅底翻起拌松，散掉多余水汽，撒炒香的芝麻即可盛碗。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "用木勺切拌，别用饭勺压，米粒才不粘成团。",
+      "visual_cue": "米粒染上淡紫红色、颗颗松散有光"
+    }
+  ],
+  "tips": [
+    "红豆汤别倒掉，用来量水，颜色与香气全在这一锅里。",
+    "甜味靠红豆本身，盐只需一小撮，多了就变成咸饭。",
+    "加几块栗子，节庆感立刻出来，口感也多一层粉糯。"
+  ],
+  "common_mistakes": [
+    "红豆煮到开花烂糊，拌饭时把米糊成一团。",
+    "糯米不泡直接焖，米芯夹生，回锅也救不回来。",
+    "跳闸后马上开盖，蒸汽跑掉，表层米粒发干发硬。"
+  ],
+  "substitutions": [
+    {
+      "original": "糯米",
+      "substitute": "圆糯米",
+      "ratio": "200克对200克",
+      "note": "更黏，水量减二十毫升。"
+    },
+    {
+      "original": "栗子",
+      "substitute": "红薯",
+      "ratio": "20克对40克",
+      "note": "切小丁同蒸，甜味更明显。"
+    },
+    {
+      "original": "红豆",
+      "substitute": "赤小豆",
+      "ratio": "80克对80克",
+      "note": "颗粒更长，煮的时间加五分钟。"
+    }
+  ],
+  "variations": [
+    "豆沙版：把一半红豆碾成粗豆沙拌进饭里，颜色更深。",
+    "蒸笼版：米与豆装进木蒸笼大火蒸四十分钟，米粒更弹。",
+    "饭团版：捏成小饭团，裹一层芝麻当便当主食。"
+  ],
+  "serving_suggestion": "盛在白瓷碗里，撒芝麻，配一碗味噌汤与烤鱼就是完整的日式家常套餐。",
+  "storage": "冷藏可存两天，复热撒少许清水盖保鲜膜微波一分钟；冷冻分小份可存两周。",
+  "nutrition_estimate": {
+    "basis": "按四份估算",
+    "calories_kcal": 336,
+    "protein_g": 8,
+    "fat_g": 2,
+    "carbs_g": 72,
+    "sodium_mg": 180,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "sesame",
+    "tree-nut"
+  ],
+  "diet_tags": [
+    "vegan",
+    "gluten-free"
+  ],
+  "food_safety_notes": [
+    "糯米饭黏性强，老人与幼儿食用需小口慢咽，避免噎食。",
+    "电饭锅开盖时蒸汽很烫，脸不要正对锅口。",
+    "豆类须彻底煮透，未熟的红豆含皂苷，食用后易引起肠胃不适。"
+  ],
+  "origin_note": "赤饭在日本是喜庆场合的主食，神社祭典、孩子入学、婚礼上都常见。传统用豇豆属的红豆与糯米同蒸，豆色把米染成淡紫红，寓意吉祥。做法看似简单，关键在红豆煮到裂而不烂、糯米泡透再焖，两样都做到，饭才粒粒分明又带豆香。",
+  "tags": [
+    "日本菜",
+    "主食",
+    "红豆",
+    "糯米",
+    "节庆"
+  ],
+  "related_ids": [
+    "japanese-onigiri",
+    "japanese-takikomi-gohan",
+    "japanese-kamameshi"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}
