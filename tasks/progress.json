@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:25:33.850Z",
+  "generatedAt": "2026-11-29T04:35:07.148Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 659,
     "target": 3274,
-    "actual": 3099,
-    "coverage": 0.9465485644471594
+    "actual": 3107,
+    "coverage": 0.9489920586438607
   },
   "regions": {
     "cn": [
@@ -545,7 +545,7 @@
         "en": "Cantonese",
         "tier": "A",
         "target": 122,
-        "actual": 117,
+        "actual": 122,
         "cells": [
           {
             "category": "main-seafood",
@@ -577,14 +577,16 @@
             "category": "main-meat",
             "kind": "core",
             "target": 15,
-            "actual": 13,
+            "actual": 15,
             "ids": [
               "bobo-gulaorou",
               "cantonese-chenpi-niurou",
               "cantonese-gulu-rou",
+              "cantonese-meicai-kourou",
               "cantonese-meicai-zheng-rouping",
               "cantonese-nanru-kourou",
               "cantonese-shacha-niurou",
+              "cantonese-shizhi-paigu",
               "cantonese-yutou-kourou",
               "chijiao-niurou",
               "chizhi-zheng-paigu",
@@ -598,17 +600,19 @@
             "category": "soup",
             "kind": "core",
             "target": 15,
-            "actual": 13,
+            "actual": 15,
             "ids": [
               "caigan-zhugu-tang",
               "cantonese-babao-dongguazhong",
               "cantonese-corn-carrot-soup",
+              "cantonese-donggua-paigu-tang",
               "cantonese-fuzhu-baiguo-tang",
               "cantonese-huangguo-kugua-tang",
               "cantonese-lianou-paigu-tang",
               "cantonese-muer-paigu-tang",
               "cantonese-qingbu-liang-tang",
               "cantonese-sumi-geng",
+              "cantonese-zicai-danhua-tang",
               "donggua-yimi-paigu-tang",
               "dongguo-paigu-tang",
               "huasheng-jijiao-tang",
@@ -619,7 +623,7 @@
             "category": "main-poultry",
             "kind": "core",
             "target": 15,
-            "actual": 14,
+            "actual": 15,
             "ids": [
               "baiqie-ji",
               "cantonese-baiqie-ji",
@@ -628,6 +632,7 @@
               "cantonese-congyou-ji",
               "cantonese-douchi-ji",
               "cantonese-haoyou-menji",
+              "cantonese-jiangcong-jitui",
               "cantonese-ningmeng-ji",
               "cantonese-shajiang-ji",
               "cantonese-yanju-ji",
@@ -1720,19 +1725,20 @@
         "en": "Anhui",
         "tier": "A",
         "target": 107,
-        "actual": 101,
+        "actual": 104,
         "cells": [
           {
             "category": "main-meat",
             "kind": "core",
             "target": 15,
-            "actual": 14,
+            "actual": 15,
             "ids": [
               "anhui-banli-shaoji",
               "anhui-banli-shaorou",
               "anhui-fenzheng-rou",
               "anhui-hongshao-niunan",
               "anhui-huangshan-shao-sun",
+              "anhui-hushi-yipinguo",
               "anhui-meigancai-kourou",
               "huizhou-daobanxiang",
               "huizhou-fenzheng-paigu",
@@ -1748,13 +1754,14 @@
             "category": "main-vegetable",
             "kind": "core",
             "target": 15,
-            "actual": 14,
+            "actual": 15,
             "ids": [
               "anhui-douchi-chao-sun",
               "anhui-dougan-chao-suanmiao",
               "anhui-jiaobai-chaorou",
               "anhui-suanla-tudousi",
               "anhui-suanmiao-chao-larou",
+              "anhui-wenzheng-shansun",
               "anhui-yancai-chao-dougan",
               "huizhou-dongsun-chao-xianggu",
               "huizhou-meigancai-shao-doujiao",
@@ -1770,10 +1777,11 @@
             "category": "soup",
             "kind": "core",
             "target": 15,
-            "actual": 14,
+            "actual": 15,
             "ids": [
               "anhui-dongsun-xianrou-tang",
               "anhui-doufu-geng-tang",
+              "anhui-huotui-donggua-tang",
               "anhui-shanyao-paigu-tang",
               "anhui-xianggu-laoya-tang",
               "anhui-xuecai-rousi-tang",
