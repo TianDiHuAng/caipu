@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "singaporean-teh-tarik",
+  "name": {
+    "zh": "新加坡拉茶",
+    "en": "Teh Tarik"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "singaporean"
+  },
+  "category": [
+    "drink"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 6,
+    "cook_min": 8,
+    "total_min": 14
+  },
+  "servings": 2,
+  "flavor": [
+    "sweet",
+    "fragrant",
+    "rich"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 500,
+          "unit": "ml",
+          "note": "煮茶用",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "红茶",
+          "name_en": "black tea",
+          "amount": 20,
+          "unit": "g",
+          "note": "碎叶红茶",
+          "optional": false
+        },
+        {
+          "name": "炼乳",
+          "name_en": "condensed milk",
+          "amount": 80,
+          "unit": "g",
+          "note": "增稠提甜",
+          "optional": false
+        },
+        {
+          "name": "白糖",
+          "name_en": "sugar",
+          "amount": 10,
+          "unit": "g",
+          "note": "按甜度调整",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 1,
+          "unit": "g",
+          "note": "提味",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "小奶锅",
+    "两个大杯子",
+    "滤网",
+    "量杯"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "小奶锅倒入清水烧开，水滚后放入红茶，转小火煮五分钟。",
+      "time_min": 7,
+      "heat": "小火",
+      "tip": "茶汤要煮到深红发暗，茶味才够厚撑得住炼乳。",
+      "visual_cue": "茶汤深红透亮，香气浓烈"
+    },
+    {
+      "n": 2,
+      "text": "用滤网把茶叶滤掉，茶汤倒回奶锅，加炼乳、白糖和盐搅匀。",
+      "time_min": 2,
+      "heat": "小火",
+      "tip": "加一克盐能把甜味托得更立体不腻口。",
+      "visual_cue": "茶汤转奶棕色，表面无颗粒"
+    },
+    {
+      "n": 3,
+      "text": "把茶在两个大杯子之间来回倾倒八到十次，拉出厚厚泡沫。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "拉的时候杯子举高一点，落差大泡沫才细密。",
+      "visual_cue": "表面浮起厚厚一层细泡沫"
+    },
+    {
+      "n": 4,
+      "text": "趁热倒进玻璃杯，泡沫留在最上层，端上桌立刻饮用。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "泡沫是拉茶的招牌，倒的时候别搅动它。",
+      "visual_cue": "杯口覆着一层绵密的茶沫"
+    }
+  ],
+  "tips": [
+    "茶叶要用碎叶红茶，茶味才够浓压得住炼乳。",
+    "茶汤煮到深红发暗再滤，味道才不寡淡。",
+    "加一克盐能托出甜味，喝起来不觉得腻。",
+    "来回倾倒八次以上，泡沫才够厚够绵。"
+  ],
+  "common_mistakes": [
+    "红茶只泡两分钟就滤，茶汤太淡像甜牛奶。",
+    "炼乳和茶叶一起煮，奶液结块还有焦味。",
+    "拉茶次数太少，表面没有泡沫卖相差。",
+    "拉完又拿去加热，泡沫全消只剩一杯甜水。"
+  ],
+  "substitutions": [
+    {
+      "original": "炼乳",
+      "substitute": "牛奶",
+      "ratio": "80克:200毫升",
+      "note": "口感更清，甜度要再加十克白糖。"
+    },
+    {
+      "original": "红茶",
+      "substitute": "咖啡",
+      "ratio": "20克:25克",
+      "note": "做成拉咖啡，风味更苦香。"
+    }
+  ],
+  "variations": [
+    "加一小段香茅同煮，尾韵带一点柠檬草清香。",
+    "把炼乳加到一百克，口感更厚更接近档口版。",
+    "茶汤冷藏后加冷水打成冰沙，做成冰拉茶。"
+  ],
+  "serving_suggestion": "热饮配咖喱角或椰浆饭最合适，早上配一份烤面包也很常见。",
+  "storage": "现做现喝最好，冷藏不超过一天，复热后泡沫会消失。",
+  "nutrition_estimate": {
+    "basis": "按两杯估算",
+    "calories_kcal": 216,
+    "protein_g": 5,
+    "fat_g": 7,
+    "carbs_g": 32,
+    "sodium_mg": 90,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "milk"
+  ],
+  "diet_tags": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "food_safety_notes": [
+    "茶汤含咖啡因，儿童与孕妇宜少量；含乳制品须冷藏保存，现调现饮不超过一天。"
+  ],
+  "origin_note": "Teh Tarik 在马来语里是「拉茶」的意思，指的是把茶汤在两个杯子之间来回倾倒的动作。新加坡咖啡店的师傅靠这一手把炼乳和红茶打成绵密泡沫，杯子举得越高、拉得越久，泡沫越细，一杯下去甜香直冲鼻腔。",
+  "tags": [
+    "新加坡",
+    "饮品",
+    "拉茶",
+    "炼乳"
+  ],
+  "related_ids": [
+    "singaporean-kopi",
+    "singaporean-lemon-tea",
+    "singaporean-bandung"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

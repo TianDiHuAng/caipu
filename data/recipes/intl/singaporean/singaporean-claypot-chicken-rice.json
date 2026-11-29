@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "singaporean-claypot-chicken-rice",
+  "name": {
+    "zh": "砂锅鸡饭",
+    "en": "Claypot Chicken Rice"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "singaporean"
+  },
+  "category": [
+    "staple-rice"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 20,
+    "cook_min": 34,
+    "total_min": 54
+  },
+  "servings": 3,
+  "flavor": [
+    "savory",
+    "rich",
+    "fragrant"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "泰国香米",
+          "name_en": "jasmine rice",
+          "amount": 400,
+          "unit": "g",
+          "note": "提前泡二十分钟",
+          "optional": false
+        },
+        {
+          "name": "鸡腿肉",
+          "name_en": "chicken thigh",
+          "amount": 450,
+          "unit": "g",
+          "note": "去骨切块",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "腊肠",
+          "name_en": "Cantonese sausage",
+          "amount": 80,
+          "unit": "g",
+          "note": "斜切薄片",
+          "optional": false
+        },
+        {
+          "name": "香菇",
+          "name_en": "shiitake mushroom",
+          "amount": 40,
+          "unit": "g",
+          "note": "温水泡软切丝",
+          "optional": false
+        },
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 15,
+          "unit": "g",
+          "note": "切细丝",
+          "optional": false
+        },
+        {
+          "name": "大蒜",
+          "name_en": "garlic",
+          "amount": 12,
+          "unit": "g",
+          "note": "切末",
+          "optional": false
+        },
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 15,
+          "unit": "g",
+          "note": "切葱花",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 25,
+          "unit": "ml",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "老抽",
+          "name_en": "dark soy sauce",
+          "amount": 8,
+          "unit": "ml",
+          "note": "上色",
+          "optional": false
+        },
+        {
+          "name": "香油",
+          "name_en": "sesame oil",
+          "amount": 10,
+          "unit": "ml",
+          "note": "增香",
+          "optional": false
+        },
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 20,
+          "unit": "ml",
+          "note": "炒料",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 1,
+          "unit": "g",
+          "note": "去腥",
+          "optional": false
+        },
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 480,
+          "unit": "ml",
+          "note": "焖饭用",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "砂锅",
+    "电饭锅",
+    "刀",
+    "砧板",
+    "锅铲"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "香米淘洗两遍后加清水泡二十分钟，捞出沥干摊在筛网里备用。",
+      "time_min": 10,
+      "heat": "无火",
+      "tip": "泡过的米焖出来才粒粒分明不会夹生。",
+      "visual_cue": "米粒饱满发白，筛网无积水"
+    },
+    {
+      "n": 2,
+      "text": "鸡腿肉切成三厘米见方的块，加生抽、白胡椒粉和盐抓匀腌十五分钟。",
+      "time_min": 6,
+      "heat": "无火",
+      "tip": "腌的时候抓出黏性，鸡块焖完才嫩不柴。",
+      "visual_cue": "鸡块表面泛黏，颜色转深"
+    },
+    {
+      "n": 3,
+      "text": "砂锅烧热倒植物油，中火炒香大蒜末、生姜丝和香菇丝两分钟。",
+      "time_min": 3,
+      "heat": "中火",
+      "tip": "砂锅要慢慢升温，骤热容易炸裂，先用小火烘两分钟。",
+      "visual_cue": "蒜末微黄，香菇丝卷曲出香"
+    },
+    {
+      "n": 4,
+      "text": "下鸡块和腊肠片翻炒三分钟，炒到鸡块表面变白边缘微焦。",
+      "time_min": 4,
+      "heat": "中火",
+      "tip": "炒到鸡块表面收紧，焖的时候才不出血水。",
+      "visual_cue": "鸡块变白，腊肠透亮出油"
+    },
+    {
+      "n": 5,
+      "text": "倒入沥干的香米，加老抽和剩下的生抽翻炒一分钟让米粒上色。",
+      "time_min": 2,
+      "heat": "中火",
+      "tip": "米要先和料一起炒过，香气才进得去。",
+      "visual_cue": "米粒均匀挂上酱色，油亮"
+    },
+    {
+      "n": 6,
+      "text": "加清水没过米面一厘米，大火烧开后转最小火盖盖焖二十分钟。",
+      "time_min": 22,
+      "heat": "小火",
+      "tip": "全程最小火，水一滚就转小不然锅底会糊。",
+      "visual_cue": "水面收干，锅边冒细密蒸汽"
+    },
+    {
+      "n": 7,
+      "text": "关火继续焖五分钟再开盖，淋芝麻油撒葱花，拌松后分碗装。",
+      "time_min": 7,
+      "heat": "无火",
+      "tip": "关火再焖五分钟，米饭口感才松软透心。",
+      "visual_cue": "米粒分明有锅巴，葱花翠绿"
+    }
+  ],
+  "tips": [
+    "香米提前泡二十分钟，焖出来才粒粒分明。",
+    "砂锅要小火慢升温，骤冷骤热都容易炸裂。",
+    "鸡块先炒到表面收紧，焖完才不会出腥水。",
+    "关火后再焖五分钟，米饭才松软透心。"
+  ],
+  "common_mistakes": [
+    "生米直接下锅不炒，焖出来酱色不均还发硬。",
+    "水加太多焖成一锅稠粥，锅巴全泡软了。",
+    "大火猛焖到底，锅底糊了一层黑焦洗不掉。",
+    "鸡块没炒直接焖，出血水把米饭泡成淡红色。"
+  ],
+  "substitutions": [
+    {
+      "original": "腊肠",
+      "substitute": "培根",
+      "ratio": "80克:80克",
+      "note": "咸香接近，烟熏味更重。"
+    },
+    {
+      "original": "香米",
+      "substitute": "糯米",
+      "ratio": "400克:350克",
+      "note": "口感更黏，水量减五十毫升。"
+    }
+  ],
+  "variations": [
+    "加几片咸鱼同焖，咸香更重更接近本地做法。",
+    "最后淋一勺花雕酒，酒香能把锅巴的焦味托起来。",
+    "把鸡腿换成排骨，焖的时间加到二十五分钟。"
+  ],
+  "serving_suggestion": "连砂锅端上桌，拌松后分碗，配一碟辣椒酱油和一碗清汤最标准。",
+  "storage": "冷藏可放两天，复热加一勺水用砂锅小火焖三分钟，微波会让米饭发硬。",
+  "nutrition_estimate": {
+    "basis": "按三人份估算",
+    "calories_kcal": 706,
+    "protein_g": 38,
+    "fat_g": 22,
+    "carbs_g": 88,
+    "sodium_mg": 980,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "gluten",
+    "sesame",
+    "soy"
+  ],
+  "diet_tags": [
+    "dairy-free"
+  ],
+  "food_safety_notes": [
+    "鸡肉须焖至中心完全熟透不见血水，砂锅离火后余温继续加热五分钟；剩饭冷藏不超过两天，复热须彻底加热。"
+  ],
+  "origin_note": "砂锅鸡饭是新加坡牛车水一带的老味道，香米泡过后和腌好的鸡腿、腊肠、香菇一起下砂锅焖，靠一锅到底把酱香逼进米粒里。锅底那层薄薄锅巴是精华，淋芝麻油拌开，一锅就是一餐。",
+  "tags": [
+    "新加坡",
+    "主食",
+    "砂锅",
+    "鸡饭"
+  ],
+  "related_ids": [
+    "singaporean-hainanese-chicken-rice",
+    "singaporean-garlic-prawn-rice",
+    "singaporean-salted-fish-fried-rice"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:07:58.093Z",
+  "generatedAt": "2026-11-29T04:13:25.303Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 659,
     "target": 3274,
-    "actual": 3074,
-    "coverage": 0.938912645082468
+    "actual": 3082,
+    "coverage": 0.9413561392791692
   },
   "regions": {
     "cn": [
@@ -5230,16 +5230,20 @@
         "en": "Singaporean",
         "tier": "B",
         "target": 38,
-        "actual": 35,
+        "actual": 43,
         "cells": [
           {
             "category": "staple-rice",
             "kind": "core",
             "target": 6,
-            "actual": 2,
+            "actual": 6,
             "ids": [
+              "singaporean-claypot-chicken-rice",
+              "singaporean-garlic-prawn-rice",
               "singaporean-hainanese-chicken-rice",
-              "singaporean-nasi-lemak"
+              "singaporean-nasi-lemak",
+              "singaporean-pineapple-fried-rice",
+              "singaporean-salted-fish-fried-rice"
             ]
           },
           {
@@ -5286,10 +5290,14 @@
             "category": "drink",
             "kind": "core",
             "target": 6,
-            "actual": 2,
+            "actual": 6,
             "ids": [
               "singaporean-bandung",
-              "singaporean-barley-water"
+              "singaporean-barley-water",
+              "singaporean-kopi",
+              "singaporean-lemon-tea",
+              "singaporean-lime-juice",
+              "singaporean-teh-tarik"
             ]
           },
           {

@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "singaporean-kopi",
+  "name": {
+    "zh": "新加坡咖啡乌",
+    "en": "Kopi O"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "singaporean"
+  },
+  "category": [
+    "drink"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 3,
+    "cook_min": 13,
+    "total_min": 16
+  },
+  "servings": 2,
+  "flavor": [
+    "sweet",
+    "fragrant",
+    "bitter"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 450,
+          "unit": "ml",
+          "note": "煮咖啡用",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "咖啡",
+          "name_en": "coffee",
+          "amount": 25,
+          "unit": "g",
+          "note": "粗研磨咖啡粉",
+          "optional": false
+        },
+        {
+          "name": "白糖",
+          "name_en": "sugar",
+          "amount": 20,
+          "unit": "g",
+          "note": "按甜度调整",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "小奶锅",
+    "滤网",
+    "量杯",
+    "玻璃杯"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "小奶锅倒清水烧到微微冒泡，水将开未开时倒入咖啡粉。",
+      "time_min": 5,
+      "heat": "中火",
+      "tip": "水不要滚到翻腾，太烫会把咖啡的苦味全逼出来。",
+      "visual_cue": "水面起细密小泡，未翻滚"
+    },
+    {
+      "n": 2,
+      "text": "转小火保持微沸煮四分钟，让咖啡渣沉到锅底不要搅动。",
+      "time_min": 5,
+      "heat": "小火",
+      "tip": "煮的时候别搅，搅了渣会浑汤还带涩味。",
+      "visual_cue": "液面浮一层油脂色泡沫"
+    },
+    {
+      "n": 3,
+      "text": "关火静置一分钟，用滤网把咖啡液滤进另一个杯子里。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "静置一分钟再滤，渣沉底过滤才干净。",
+      "visual_cue": "滤出的咖啡液深褐透亮"
+    },
+    {
+      "n": 4,
+      "text": "趁热加白糖搅到完全融化，尝一下再决定是否补糖。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "糖要在热的时候加，凉了化不开会沉底。",
+      "visual_cue": "糖完全化开，液面油亮"
+    },
+    {
+      "n": 5,
+      "text": "倒进玻璃杯，喜欢浓的可少兑一点热水，趁热饮用。",
+      "time_min": 1,
+      "heat": "无火",
+      "tip": "想喝冰的就提前把咖啡冷藏，别直接加冷水稀释。",
+      "visual_cue": "杯壁透出深褐色，香气浓"
+    }
+  ],
+  "tips": [
+    "咖啡粉用粗研磨，细粉会漏过筛网让汤发浑。",
+    "水将开未开时下粉，苦味才不会一下全出来。",
+    "煮的时候不要搅动，渣浑汤还带涩味。",
+    "白糖趁热加，放凉后加会沉底化不开。"
+  ],
+  "common_mistakes": [
+    "水滚到翻腾才下咖啡粉，苦味重到发涩。",
+    "边煮边搅，咖啡浑成一杯黑汤还带渣。",
+    "滤网太细或太粗，前者堵住后者漏渣。",
+    "糖等凉了才加，杯底积一层化不开的糖粒。"
+  ],
+  "substitutions": [
+    {
+      "original": "咖啡",
+      "substitute": "可可粉",
+      "ratio": "25克:20克",
+      "note": "做成可可饮，苦味更柔和不含咖啡因。"
+    },
+    {
+      "original": "白糖",
+      "substitute": "炼乳",
+      "ratio": "20克:40克",
+      "note": "口感更厚，做成南洋风味的甜咖啡。"
+    }
+  ],
+  "variations": [
+    "加一小块黄油同煮，香气更厚更像老咖啡店做法。",
+    "关火前加一段桂皮，尾韵带一点辛香。",
+    "冷藏后加冷水做成冰咖啡乌，夏天最合适。"
+  ],
+  "serving_suggestion": "配一份咖椰吐司和半熟蛋是新加坡最经典的早餐组合。",
+  "storage": "冷藏不超过一天，复热用奶锅小火加热，别用微波反复加热。",
+  "nutrition_estimate": {
+    "basis": "按两杯估算",
+    "calories_kcal": 88,
+    "protein_g": 3,
+    "fat_g": 3,
+    "carbs_g": 12,
+    "sodium_mg": 10,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [],
+  "diet_tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+  ],
+  "food_safety_notes": [
+    "咖啡含咖啡因，儿童、孕妇及心律不齐者宜少量；煮好的咖啡冷藏不超过一天。"
+  ],
+  "origin_note": "Kopi O 是新加坡咖啡店的点单术语，O 指不加奶只加糖。粗研磨咖啡粉在水将开时下锅，小火煮四分钟再滤，喝的是那股浓苦回甘。老一辈习惯配咖椰吐司和半熟蛋，一口咖啡一口蛋，才算正经早餐。",
+  "tags": [
+    "新加坡",
+    "饮品",
+    "咖啡",
+    "早餐"
+  ],
+  "related_ids": [
+    "singaporean-teh-tarik",
+    "singaporean-lemon-tea",
+    "singaporean-bandung"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}
