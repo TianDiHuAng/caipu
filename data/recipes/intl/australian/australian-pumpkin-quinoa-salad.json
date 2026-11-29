@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "australian-pumpkin-quinoa-salad",
+  "name": {
+    "zh": "澳式烤南瓜藜麦沙拉",
+    "en": "Australian Roast Pumpkin and Quinoa Salad"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "australian"
+  },
+  "category": [
+    "salad"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 30,
+    "cook_min": 30,
+    "total_min": 60
+  },
+  "servings": 2,
+  "flavor": [
+    "sweet",
+    "sour",
+    "fragrant",
+    "light"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "南瓜",
+          "name_en": "pumpkin",
+          "amount": 350,
+          "unit": "g",
+          "note": "去皮去瓤切两厘米块",
+          "optional": false
+        },
+        {
+          "name": "藜麦",
+          "name_en": "quinoa",
+          "amount": 120,
+          "unit": "g",
+          "note": "白藜麦，冲洗去浮沫",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "芝麻菜",
+          "name_en": "arugula",
+          "amount": 80,
+          "unit": "g",
+          "note": "洗净沥干",
+          "optional": false
+        },
+        {
+          "name": "羊乳酪",
+          "name_en": "feta cheese",
+          "amount": 60,
+          "unit": "g",
+          "note": "掰成小块",
+          "optional": false
+        },
+        {
+          "name": "核桃",
+          "name_en": "walnut",
+          "amount": 40,
+          "unit": "g",
+          "note": "烘香掰碎",
+          "optional": false
+        },
+        {
+          "name": "葡萄干",
+          "name_en": "raisin",
+          "amount": 30,
+          "unit": "g",
+          "note": "用温水泡软",
+          "optional": false
+        },
+        {
+          "name": "迷迭香",
+          "name_en": "rosemary",
+          "amount": 20,
+          "unit": "g",
+          "note": "取叶切碎",
+          "optional": false
+        },
+        {
+          "name": "柠檬",
+          "name_en": "lemon",
+          "amount": 15,
+          "unit": "g",
+          "note": "挤汁",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "橄榄油",
+          "name_en": "olive oil",
+          "amount": 30,
+          "unit": "ml",
+          "note": "烤南瓜与调汁",
+          "optional": false
+        },
+        {
+          "name": "蜂蜜",
+          "name_en": "honey",
+          "amount": 10,
+          "unit": "g",
+          "note": "刷南瓜助上色",
+          "optional": false
+        },
+        {
+          "name": "第戎芥末",
+          "name_en": "Dijon mustard",
+          "amount": 8,
+          "unit": "g",
+          "note": "调油醋汁",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 3,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "黑胡椒",
+          "name_en": "black pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "现磨",
+          "optional": false
+        },
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 300,
+          "unit": "ml",
+          "note": "煮藜麦用",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "烤箱",
+    "烤盘",
+    "汤锅",
+    "沙拉碗",
+    "小碗"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "烤箱预热到二百度；南瓜块铺在烤盘上，淋十五毫升橄榄油，撒一半盐、黑胡椒与迷迭香，刷一层蜂蜜。",
+      "time_min": 8,
+      "heat": "无火",
+      "tip": "南瓜块大小要一致，否则小块的烤焦、大块的还生。",
+      "visual_cue": "南瓜块均匀裹油、表面泛光"
+    },
+    {
+      "n": 2,
+      "text": "烤盘送进烤箱中层烤二十五分钟，中途翻一次面，烤到边缘焦糖色、叉子能轻松插透。",
+      "time_min": 25,
+      "heat": "中火",
+      "tip": "翻面时用铲子托住，南瓜烤软后容易散。",
+      "visual_cue": "南瓜边缘微焦、质地软糯"
+    },
+    {
+      "n": 3,
+      "text": "藜麦冲洗两遍后加清水煮开，转小火盖盖煮十五分钟，关火焖五分钟，用叉子拨松散热。",
+      "time_min": 20,
+      "heat": "小火",
+      "tip": "煮好必须马上用叉子拨松散热，堆着会闷成一整块。",
+      "visual_cue": "藜麦粒粒分明、白色胚芽圈清晰"
+    },
+    {
+      "n": 4,
+      "text": "剩下十五毫升橄榄油与柠檬汁、第戎芥末、剩余盐搅匀成油醋汁，尝起来酸味略重于咸味。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "油醋汁要调到酸味略压过咸味，拌上甜南瓜才平衡。",
+      "visual_cue": "酱汁乳化发白、无明显油水分层"
+    },
+    {
+      "n": 5,
+      "text": "沙拉碗底铺芝麻菜，放上温热藜麦与烤南瓜，撒羊乳酪、核桃和葡萄干，淋油醋汁轻轻拌开。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "南瓜带温拌入，能把奶酪和香草的味道带出来。",
+      "visual_cue": "色彩层次分明、菜叶裹上薄薄酱汁"
+    }
+  ],
+  "tips": [
+    "藜麦煮前一定冲洗，表面的皂苷会带苦味。",
+    "南瓜用日本南瓜或贝贝南瓜，水分少、甜度高。",
+    "羊乳酪本身有咸味，盐要少放，最后尝味再补。"
+  ],
+  "common_mistakes": [
+    "南瓜切得太小，烤二十分钟就干瘪成硬块。",
+    "藜麦煮好不拨松，闷成一坨，拌的时候成团。",
+    "油醋汁一次全浇上，菜叶泡软出水，沙拉失去脆感。"
+  ],
+  "substitutions": [
+    {
+      "original": "羊乳酪",
+      "substitute": "奶酪",
+      "ratio": "60克对60克",
+      "note": "咸度接近，掰碎方式相同。"
+    },
+    {
+      "original": "藜麦",
+      "substitute": "糙米",
+      "ratio": "120克对120克",
+      "note": "需煮三十五分钟，口感更实。"
+    },
+    {
+      "original": "核桃",
+      "substitute": "松子",
+      "ratio": "40克对35克",
+      "note": "更细腻，烘香时间缩短两分钟。"
+    }
+  ],
+  "variations": [
+    "鸡肉版：加煎鸡胸切片，做成主菜沙拉。",
+    "纯素版：去掉羊乳酪，用烤鹰嘴豆替代，蛋白质不减。",
+    "冬季版：南瓜换成烤红薯与甜菜根，甜味更浓。"
+  ],
+  "serving_suggestion": "装盘后趁南瓜温热吃，配一片烤酸面包，是澳洲夏末常见的一顿轻食。",
+  "storage": "拌好的沙拉当天吃完；南瓜与藜麦可分装冷藏两天，酱汁另存，吃前再拌。",
+  "nutrition_estimate": {
+    "basis": "按两份估算",
+    "calories_kcal": 486,
+    "protein_g": 16,
+    "fat_g": 24,
+    "carbs_g": 52,
+    "sodium_mg": 420,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "milk",
+    "mustard",
+    "sulfite",
+    "tree-nut"
+  ],
+  "diet_tags": [
+    "vegetarian"
+  ],
+  "food_safety_notes": [
+    "含乳制品与坚果，乳糖不耐与坚果过敏人群需替换配料。",
+    "藜麦需彻底煮熟，未熟的藜麦口感硬且不易消化。",
+    "烤箱取盘时戴隔热手套，烤盘温度高易烫伤。"
+  ],
+  "origin_note": "澳洲的沙拉文化受地中海移民影响很深，烤南瓜配藜麦是近二十年咖啡馆菜单上的常客。南瓜烤到焦糖化带出甜味，藜麦提供扎实的嚼感，再撒一把本地羊乳酪和核桃，酸甜咸香都有了。做法简单，却是澳洲人夏天最常点的一份午餐。",
+  "tags": [
+    "澳洲菜",
+    "沙拉",
+    "藜麦",
+    "南瓜",
+    "轻食"
+  ],
+  "related_ids": [
+    "australian-beetroot-salad",
+    "australian-muesli",
+    "australian-pumpkin-soup"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

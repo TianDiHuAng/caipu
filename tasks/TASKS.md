@@ -2,9 +2,9 @@
 
 > 本文件由 `scripts/sync-tasks.mjs` 自动生成，请勿直接编辑。
 > 工程任务源：`tasks/engineering.json`；内容任务源：`tasks/progress.json`。
-> 生成时间：2026-11-29T15:28:35.486Z
+> 生成时间：2026-11-29T15:49:33.293Z
 
-**总览**：工程任务 49/53；菜谱内容 3183/3274（97.2%），共 659 个「菜系 × 品类」格子，59 个菜系。
+**总览**：工程任务 49/53；菜谱内容 3194/3274（97.6%），共 660 个「菜系 × 品类」格子，59 个菜系。
 
 ## 阶段 0 文档与任务清单
 
@@ -83,9 +83,9 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 ## 阶段 4 内容批量生产（按 progress.json 格子推进，明细见下）
 
-### 中国菜系（1376/1339）
+### 中国菜系（1385/1339）
 
-<details><summary><b>川菜 sichuan</b> — A 级，134/107</summary>
+<details><summary><b>川菜 sichuan</b> — A 级，135/107</summary>
 
 - [x] `P4-sichuan/main-meat` 主菜·肉（Meat Main）目标 15，已完成 15
 - [ ] `P4-sichuan/main-poultry` 主菜·禽（Poultry Main）目标 15，已完成 14
@@ -94,7 +94,7 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 - [ ] `P4-sichuan/sauce` 酱汁与基础调味（Sauce）目标 15，已完成 13
 - [ ] `P4-sichuan/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 8，已完成 7
 - [x] `P4-sichuan/main-egg` 主菜·蛋（Egg Main）目标 8，已完成 9
-- [ ] `P4-sichuan/staple-noodle` 主食·面（Noodle Dish）目标 8，已完成 5
+- [ ] `P4-sichuan/staple-noodle` 主食·面（Noodle Dish）目标 8，已完成 6
 - [x] `P4-sichuan/staple-rice` 主食·饭（Rice Dish）目标 8，已完成 9
 - [x] `P4-sichuan/main-seafood` 主菜·海鲜（Seafood Main）目标 0，已完成 11
 - [x] `P4-sichuan/soup` 汤羹（Soup）目标 0，已完成 10
@@ -124,7 +124,7 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>粤菜 cantonese</b> — A 级，125/122</summary>
+<details><summary><b>粤菜 cantonese</b> — A 级，126/122</summary>
 
 - [x] `P4-cantonese/main-seafood` 主菜·海鲜（Seafood Main）目标 15，已完成 18
 - [x] `P4-cantonese/main-meat` 主菜·肉（Meat Main）目标 15，已完成 15
@@ -135,7 +135,7 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 - [ ] `P4-cantonese/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 8，已完成 7
 - [x] `P4-cantonese/main-egg` 主菜·蛋（Egg Main）目标 8，已完成 8
 - [x] `P4-cantonese/main-tofu` 主菜·豆制品（Tofu Main）目标 8，已完成 8
-- [ ] `P4-cantonese/staple-noodle` 主食·面（Noodle Dish）目标 8，已完成 5
+- [ ] `P4-cantonese/staple-noodle` 主食·面（Noodle Dish）目标 8，已完成 6
 - [x] `P4-cantonese/appetizer` 前菜（Appetizer）目标 0，已完成 3
 - [x] `P4-cantonese/snack` 小吃（Street Food）目标 0，已完成 2
 - [x] `P4-cantonese/banquet` 宴客菜（Banquet）目标 0，已完成 1
@@ -143,28 +143,29 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>苏菜 jiangsu</b> — A 级，103/107</summary>
+<details><summary><b>苏菜 jiangsu</b> — A 级，105/107</summary>
 
 - [ ] `P4-jiangsu/main-seafood` 主菜·海鲜（Seafood Main）目标 15，已完成 13
 - [ ] `P4-jiangsu/main-meat` 主菜·肉（Meat Main）目标 15，已完成 14
 - [ ] `P4-jiangsu/soup` 汤羹（Soup）目标 15，已完成 14
 - [ ] `P4-jiangsu/appetizer` 前菜（Appetizer）目标 15，已完成 12
-- [ ] `P4-jiangsu/snack` 小吃（Street Food）目标 15，已完成 12
+- [ ] `P4-jiangsu/snack` 小吃（Street Food）目标 15，已完成 13
 - [ ] `P4-jiangsu/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 8，已完成 7
 - [ ] `P4-jiangsu/main-tofu` 主菜·豆制品（Tofu Main）目标 8，已完成 6
 - [ ] `P4-jiangsu/staple-noodle` 主食·面（Noodle Dish）目标 8，已完成 6
 - [ ] `P4-jiangsu/staple-rice` 主食·饭（Rice Dish）目标 8，已完成 6
 - [x] `P4-jiangsu/cold-dish` 凉菜（Cold Dish）目标 0，已完成 7
 - [x] `P4-jiangsu/dessert` 甜点（Dessert）目标 0，已完成 4
+- [x] `P4-jiangsu/staple-bread` 主食·饼（Bread Staple）目标 0，已完成 1
 - [x] `P4-jiangsu/breakfast` 早餐（Breakfast）目标 0，已完成 1
 - [x] `P4-jiangsu/banquet` 宴客菜（Banquet）目标 0，已完成 1
 
 </details>
 
-<details><summary><b>浙菜 zhejiang</b> — A 级，106/107</summary>
+<details><summary><b>浙菜 zhejiang</b> — A 级，107/107</summary>
 
 - [ ] `P4-zhejiang/main-seafood` 主菜·海鲜（Seafood Main）目标 15，已完成 13
-- [ ] `P4-zhejiang/main-meat` 主菜·肉（Meat Main）目标 15，已完成 12
+- [ ] `P4-zhejiang/main-meat` 主菜·肉（Meat Main）目标 15，已完成 13
 - [ ] `P4-zhejiang/soup` 汤羹（Soup）目标 15，已完成 13
 - [ ] `P4-zhejiang/staple-rice` 主食·饭（Rice Dish）目标 15，已完成 12
 - [ ] `P4-zhejiang/dessert` 甜点（Dessert）目标 15，已完成 14
@@ -219,19 +220,19 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>徽菜 anhui</b> — A 级，106/107</summary>
+<details><summary><b>徽菜 anhui</b> — A 级，108/107</summary>
 
 - [x] `P4-anhui/main-meat` 主菜·肉（Meat Main）目标 15，已完成 15
 - [x] `P4-anhui/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 15，已完成 15
 - [x] `P4-anhui/soup` 汤羹（Soup）目标 15，已完成 15
 - [ ] `P4-anhui/fermented` 腌制发酵（Pickle & Ferment）目标 15，已完成 13
-- [ ] `P4-anhui/staple-bread` 主食·饼（Bread Staple）目标 15，已完成 12
+- [ ] `P4-anhui/staple-bread` 主食·饼（Bread Staple）目标 15，已完成 13
 - [x] `P4-anhui/main-egg` 主菜·蛋（Egg Main）目标 8，已完成 8
 - [x] `P4-anhui/main-tofu` 主菜·豆制品（Tofu Main）目标 8，已完成 8
 - [ ] `P4-anhui/staple-noodle` 主食·面（Noodle Dish）目标 8，已完成 5
 - [ ] `P4-anhui/staple-rice` 主食·饭（Rice Dish）目标 8，已完成 6
 - [x] `P4-anhui/main-seafood` 主菜·海鲜（Seafood Main）目标 0，已完成 3
-- [x] `P4-anhui/snack` 小吃（Street Food）目标 0，已完成 2
+- [x] `P4-anhui/snack` 小吃（Street Food）目标 0，已完成 3
 - [x] `P4-anhui/appetizer` 前菜（Appetizer）目标 0，已完成 2
 - [x] `P4-anhui/main-poultry` 主菜·禽（Poultry Main）目标 0，已完成 1
 - [x] `P4-anhui/breakfast` 早餐（Breakfast）目标 0，已完成 1
@@ -251,20 +252,20 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>沪菜 shanghai</b> — B 级，30/38</summary>
+<details><summary><b>沪菜 shanghai</b> — B 级，32/38</summary>
 
 - [ ] `P4-shanghai/main-meat` 主菜·肉（Meat Main）目标 6，已完成 4
 - [ ] `P4-shanghai/main-seafood` 主菜·海鲜（Seafood Main）目标 6，已完成 4
 - [ ] `P4-shanghai/appetizer` 前菜（Appetizer）目标 6，已完成 4
 - [ ] `P4-shanghai/snack` 小吃（Street Food）目标 6，已完成 4
-- [ ] `P4-shanghai/dessert` 甜点（Dessert）目标 6，已完成 3
+- [ ] `P4-shanghai/dessert` 甜点（Dessert）目标 6，已完成 4
 - [ ] `P4-shanghai/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 4，已完成 3
 - [ ] `P4-shanghai/main-egg` 主菜·蛋（Egg Main）目标 4，已完成 2
+- [x] `P4-shanghai/staple-rice` 主食·饭（Rice Dish）目标 0，已完成 2
 - [x] `P4-shanghai/staple-noodle` 主食·面（Noodle Dish）目标 0，已完成 1
 - [x] `P4-shanghai/soup` 汤羹（Soup）目标 0，已完成 1
 - [x] `P4-shanghai/main-poultry` 主菜·禽（Poultry Main）目标 0，已完成 1
 - [x] `P4-shanghai/cold-dish` 凉菜（Cold Dish）目标 0，已完成 1
-- [x] `P4-shanghai/staple-rice` 主食·饭（Rice Dish）目标 0，已完成 1
 - [x] `P4-shanghai/main-tofu` 主菜·豆制品（Tofu Main）目标 0，已完成 1
 
 </details>
@@ -430,7 +431,7 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-### 外国菜系（1807/1935）
+### 外国菜系（1809/1935）
 
 <details><summary><b>日本料理 japanese</b> — A 级，103/107</summary>
 
@@ -627,7 +628,7 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>印度菜 indian</b> — A 级，97/107</summary>
+<details><summary><b>印度菜 indian</b> — A 级，98/107</summary>
 
 - [ ] `P4-indian/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 15，已完成 14
 - [x] `P4-indian/main-poultry` 主菜·禽（Poultry Main）目标 15，已完成 15
@@ -636,7 +637,7 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 - [x] `P4-indian/dessert` 甜点（Dessert）目标 15，已完成 15
 - [ ] `P4-indian/main-egg` 主菜·蛋（Egg Main）目标 8，已完成 5
 - [ ] `P4-indian/main-tofu` 主菜·豆制品（Tofu Main）目标 8，已完成 5
-- [ ] `P4-indian/staple-noodle` 主食·面（Noodle Dish）目标 8，已完成 4
+- [ ] `P4-indian/staple-noodle` 主食·面（Noodle Dish）目标 8，已完成 5
 - [ ] `P4-indian/staple-rice` 主食·饭（Rice Dish）目标 8，已完成 5
 - [x] `P4-indian/snack` 小吃（Street Food）目标 0，已完成 2
 - [x] `P4-indian/main-seafood` 主菜·海鲜（Seafood Main）目标 0，已完成 1
@@ -1027,13 +1028,13 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>澳新菜 australian</b> — C 级，23/25</summary>
+<details><summary><b>澳新菜 australian</b> — C 级，24/25</summary>
 
 - [ ] `P4-australian/main-seafood` 主菜·海鲜（Seafood Main）目标 5，已完成 4
 - [x] `P4-australian/bakery` 烘焙面包（Bakery）目标 5，已完成 5
 - [ ] `P4-australian/breakfast` 早餐（Breakfast）目标 5，已完成 4
 - [ ] `P4-australian/dessert` 甜点（Dessert）目标 5，已完成 4
-- [ ] `P4-australian/salad` 沙拉（Salad）目标 5，已完成 1
+- [ ] `P4-australian/salad` 沙拉（Salad）目标 5，已完成 2
 - [x] `P4-australian/main-poultry` 主菜·禽（Poultry Main）目标 0，已完成 2
 - [x] `P4-australian/main-meat` 主菜·肉（Meat Main）目标 0，已完成 1
 - [x] `P4-australian/snack` 小吃（Street Food）目标 0，已完成 1

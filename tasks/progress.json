@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:28:35.416Z",
+  "generatedAt": "2026-11-29T15:49:33.224Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -10,10 +10,10 @@
   },
   "totals": {
     "cuisines": 59,
-    "cells": 659,
+    "cells": 660,
     "target": 3274,
-    "actual": 3183,
-    "coverage": 0.972205253512523
+    "actual": 3194,
+    "coverage": 0.9755650580329872
   },
   "regions": {
     "cn": [
@@ -23,7 +23,7 @@
         "en": "Sichuan",
         "tier": "A",
         "target": 107,
-        "actual": 134,
+        "actual": 135,
         "cells": [
           {
             "category": "main-meat",
@@ -170,11 +170,12 @@
             "category": "staple-noodle",
             "kind": "ext",
             "target": 8,
-            "actual": 5,
+            "actual": 6,
             "ids": [
               "dandan-mian",
               "sichuan-hongshao-niurou-mian",
               "sichuan-liangmian",
+              "sichuan-suanla-fen",
               "sichuan-xiaomian",
               "yibin-ranmian"
             ]
@@ -549,7 +550,7 @@
         "en": "Cantonese",
         "tier": "A",
         "target": 122,
-        "actual": 125,
+        "actual": 126,
         "cells": [
           {
             "category": "main-seafood",
@@ -740,11 +741,12 @@
             "category": "staple-noodle",
             "kind": "ext",
             "target": 8,
-            "actual": 5,
+            "actual": 6,
             "ids": [
               "cantonese-cha-siu-noodle",
               "cantonese-haoyou-chaomian",
               "cantonese-niunan-laomian",
+              "cantonese-wonton-noodle",
               "cantonese-xiaren-chaomian",
               "ganchao-niuhe"
             ]
@@ -796,7 +798,7 @@
         "en": "Jiangsu",
         "tier": "A",
         "target": 107,
-        "actual": 103,
+        "actual": 105,
         "cells": [
           {
             "category": "main-seafood",
@@ -887,7 +889,7 @@
             "category": "snack",
             "kind": "core",
             "target": 15,
-            "actual": 12,
+            "actual": 13,
             "ids": [
               "congyou-su-shaobing",
               "guotie",
@@ -897,6 +899,7 @@
               "jiangsu-luobosi-subing",
               "jiangsu-meihua-gao",
               "jiangsu-shengjian-mantou",
+              "jiangsu-yinsi-juan",
               "shengjian-bao",
               "suzhou-qianceng-yougao",
               "xiehuang-tangbao",
@@ -988,6 +991,15 @@
             ]
           },
           {
+            "category": "staple-bread",
+            "kind": "extra",
+            "target": 0,
+            "actual": 1,
+            "ids": [
+              "jiangsu-yinsi-juan"
+            ]
+          },
+          {
             "category": "breakfast",
             "kind": "extra",
             "target": 0,
@@ -1013,7 +1025,7 @@
         "en": "Zhejiang",
         "tier": "A",
         "target": 107,
-        "actual": 106,
+        "actual": 107,
         "cells": [
           {
             "category": "main-seafood",
@@ -1040,7 +1052,7 @@
             "category": "main-meat",
             "kind": "core",
             "target": 15,
-            "actual": 12,
+            "actual": 13,
             "ids": [
               "dongpo-rou",
               "meigancai-kourou",
@@ -1053,7 +1065,8 @@
               "zhejiang-meigan-cai-kourou-wan",
               "zhejiang-meigancai-zheng-rou",
               "zhejiang-shengchao-rousi",
-              "zhejiang-shizitou"
+              "zhejiang-shizitou",
+              "zhejiang-xihu-cuyu"
             ]
           },
           {
@@ -1732,7 +1745,7 @@
         "en": "Anhui",
         "tier": "A",
         "target": 107,
-        "actual": 106,
+        "actual": 108,
         "cells": [
           {
             "category": "main-meat",
@@ -1828,10 +1841,11 @@
             "category": "staple-bread",
             "kind": "core",
             "target": 15,
-            "actual": 12,
+            "actual": 13,
             "ids": [
               "anhui-congyou-bing",
               "anhui-huangshan-shaobing",
+              "anhui-shitou-guo",
               "huizhou-baofu-jiao",
               "huizhou-baolu-guo",
               "huizhou-caixian-bing",
@@ -1918,8 +1932,9 @@
             "category": "snack",
             "kind": "extra",
             "target": 0,
-            "actual": 2,
+            "actual": 3,
             "ids": [
+              "anhui-shitou-guo",
               "huizhou-baofu-jiao",
               "huizhou-shaobing"
             ]
@@ -2072,7 +2087,7 @@
         "en": "Shanghai",
         "tier": "B",
         "target": 38,
-        "actual": 30,
+        "actual": 32,
         "cells": [
           {
             "category": "main-meat",
@@ -2126,8 +2141,9 @@
             "category": "dessert",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
+              "shanghai-babaofan",
               "shanghai-guihua-tangou",
               "shanghai-hongdou-sugao",
               "tiaotou-gao"
@@ -2152,6 +2168,16 @@
             "ids": [
               "shanghai-egg-dumpling",
               "shanghai-hongshao-dan"
+            ]
+          },
+          {
+            "category": "staple-rice",
+            "kind": "extra",
+            "target": 0,
+            "actual": 2,
+            "ids": [
+              "shanghai-babaofan",
+              "shanghai-xianrou-caifan"
             ]
           },
           {
@@ -2188,15 +2214,6 @@
             "actual": 1,
             "ids": [
               "shanghai-jiang-ya"
-            ]
-          },
-          {
-            "category": "staple-rice",
-            "kind": "extra",
-            "target": 0,
-            "actual": 1,
-            "ids": [
-              "shanghai-xianrou-caifan"
             ]
           },
           {
@@ -5563,7 +5580,7 @@
         "en": "Indian",
         "tier": "A",
         "target": 107,
-        "actual": 97,
+        "actual": 98,
         "cells": [
           {
             "category": "main-vegetable",
@@ -5707,10 +5724,11 @@
             "category": "staple-noodle",
             "kind": "ext",
             "target": 8,
-            "actual": 4,
+            "actual": 5,
             "ids": [
               "indian-chilli-garlic-noodles",
               "indian-masala-macaroni",
+              "indian-veg-chowmein",
               "indian-veg-hakka-noodles",
               "indian-vermicelli-upma"
             ]
@@ -8965,7 +8983,7 @@
         "en": "Australian-NZ",
         "tier": "C",
         "target": 25,
-        "actual": 23,
+        "actual": 24,
         "cells": [
           {
             "category": "main-seafood",
@@ -9020,9 +9038,10 @@
             "category": "salad",
             "kind": "core",
             "target": 5,
-            "actual": 1,
+            "actual": 2,
             "ids": [
-              "australian-beetroot-salad"
+              "australian-beetroot-salad",
+              "australian-pumpkin-quinoa-salad"
             ]
           },
           {
