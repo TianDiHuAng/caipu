@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:09:29.420Z",
+  "generatedAt": "2026-11-29T17:25:42.878Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 660,
     "target": 3274,
-    "actual": 3238,
-    "coverage": 0.9890042761148442
+    "actual": 3246,
+    "coverage": 0.9914477703115455
   },
   "regions": {
     "cn": [
@@ -3794,7 +3794,7 @@
         "en": "Korean",
         "tier": "A",
         "target": 107,
-        "actual": 111,
+        "actual": 112,
         "cells": [
           {
             "category": "main-meat",
@@ -3890,7 +3890,7 @@
             "category": "snack",
             "kind": "core",
             "target": 15,
-            "actual": 12,
+            "actual": 13,
             "ids": [
               "haemul-pajeon",
               "hotteok",
@@ -3901,6 +3901,7 @@
               "korean-hotteok-ssiat",
               "korean-hotteok",
               "korean-kimchi-jeon",
+              "korean-mandu",
               "korean-ttangkong-gangjeong",
               "korean-tteokbokki",
               "korean-vegetable-jeon"
@@ -4273,7 +4274,7 @@
         "en": "Italian",
         "tier": "A",
         "target": 107,
-        "actual": 98,
+        "actual": 99,
         "cells": [
           {
             "category": "staple-bread",
@@ -4385,8 +4386,9 @@
             "category": "main-vegetable",
             "kind": "ext",
             "target": 8,
-            "actual": 5,
+            "actual": 6,
             "ids": [
+              "italian-broccoli-aglio-olio",
               "italian-caponata",
               "italian-ciambotta",
               "italian-parmigiana",
@@ -5613,7 +5615,7 @@
         "en": "Indian",
         "tier": "A",
         "target": 107,
-        "actual": 99,
+        "actual": 100,
         "cells": [
           {
             "category": "main-vegetable",
@@ -5771,10 +5773,11 @@
             "category": "staple-rice",
             "kind": "ext",
             "target": 8,
-            "actual": 5,
+            "actual": 6,
             "ids": [
               "indian-chicken-biryani",
               "indian-coconut-rice",
+              "indian-curd-rice",
               "indian-jeera-rice",
               "indian-lemon-rice",
               "indian-veg-pulao"
@@ -6482,7 +6485,7 @@
         "en": "Portuguese",
         "tier": "B",
         "target": 38,
-        "actual": 34,
+        "actual": 36,
         "cells": [
           {
             "category": "main-seafood",
@@ -6542,8 +6545,9 @@
             "category": "bakery",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
+              "portuguese-broa",
               "portuguese-cornbread",
               "portuguese-pao-de-lo",
               "portuguese-pastel-de-nata"
@@ -6553,8 +6557,9 @@
             "category": "main-vegetable",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
+              "portuguese-abobora-assada",
               "portuguese-couve-refogada"
             ]
           },
@@ -6959,7 +6964,7 @@
         "en": "Nordic",
         "tier": "B",
         "target": 38,
-        "actual": 33,
+        "actual": 34,
         "cells": [
           {
             "category": "main-seafood",
@@ -6991,11 +6996,12 @@
             "category": "fermented",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
               "nordic-gravlaks",
               "nordic-pickled-beetroot",
-              "nordic-surstromming"
+              "nordic-surstromming",
+              "nordic-sylteagurker"
             ]
           },
           {
@@ -7935,7 +7941,7 @@
         "en": "Mexican",
         "tier": "A",
         "target": 107,
-        "actual": 104,
+        "actual": 105,
         "cells": [
           {
             "category": "snack",
@@ -8098,13 +8104,14 @@
             "category": "staple-noodle",
             "kind": "ext",
             "target": 8,
-            "actual": 5,
+            "actual": 6,
             "ids": [
               "mexican-fideo-seco",
               "mexican-pasta-verde",
               "mexican-poblano-cream-pasta",
               "mexican-tallarines-con-pollo",
-              "mexican-tallarines-rojos"
+              "mexican-tallarines-rojos",
+              "mexican-tallarines-verdes"
             ]
           },
           {
@@ -8555,7 +8562,7 @@
         "en": "North African",
         "tier": "B",
         "target": 38,
-        "actual": 34,
+        "actual": 35,
         "cells": [
           {
             "category": "soup",
@@ -8624,8 +8631,9 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
+              "north-african-berber-omelette",
               "north-african-shakshuka"
             ]
           },

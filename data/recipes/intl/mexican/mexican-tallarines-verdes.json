@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "mexican-tallarines-verdes",
+  "name": {
+    "zh": "墨西哥青酱面",
+    "en": "Mexican Green Spaghetti (Tallarines Verdes)"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "mexican"
+  },
+  "category": [
+    "staple-noodle"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 15,
+    "cook_min": 25,
+    "total_min": 40
+  },
+  "servings": 3,
+  "flavor": [
+    "salty",
+    "fragrant",
+    "rich",
+    "sour"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "面条",
+          "name_en": "wheat noodles",
+          "amount": 300,
+          "unit": "g",
+          "note": "宽扁面或细面均可",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "菠菜",
+          "name_en": "spinach",
+          "amount": 150,
+          "unit": "g",
+          "note": "焯水后挤干",
+          "optional": false
+        },
+        {
+          "name": "洋葱",
+          "name_en": "onion",
+          "amount": 120,
+          "unit": "g",
+          "note": "切丝炒香",
+          "optional": false
+        },
+        {
+          "name": "奶酪",
+          "name_en": "cheese",
+          "amount": 80,
+          "unit": "g",
+          "note": "擦丝，偏咸香的熟成款",
+          "optional": false
+        },
+        {
+          "name": "核桃",
+          "name_en": "walnut",
+          "amount": 60,
+          "unit": "g",
+          "note": "去壳取仁，略烤香",
+          "optional": false
+        },
+        {
+          "name": "大蒜",
+          "name_en": "garlic",
+          "amount": 2,
+          "unit": "clove",
+          "note": "剁末",
+          "optional": false
+        },
+        {
+          "name": "香菜",
+          "name_en": "cilantro",
+          "amount": 20,
+          "unit": "g",
+          "note": "取叶",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "牛奶",
+          "name_en": "milk",
+          "amount": 200,
+          "unit": "ml",
+          "note": "调稀酱体",
+          "optional": false
+        },
+        {
+          "name": "橄榄油",
+          "name_en": "olive oil",
+          "amount": 30,
+          "unit": "ml",
+          "note": "炒香与拌面",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "煮面与调味",
+          "optional": false
+        },
+        {
+          "name": "黑胡椒",
+          "name_en": "black pepper",
+          "amount": 1,
+          "unit": "g",
+          "note": "现磨",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "搅拌机",
+    "汤锅",
+    "平底锅",
+    "锅铲",
+    "漏勺"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "菠菜洗净入沸水烫三十秒，捞出过冷水挤干，切段备用。",
+      "time_min": 5,
+      "heat": "大火",
+      "tip": "烫三十秒够去涩，久了颜色发暗，做出来的酱不绿。",
+      "visual_cue": "菠菜鲜绿软塌、挤干后成团"
+    },
+    {
+      "n": 2,
+      "text": "核桃放干锅小火烘三分钟到出香，掰成小块，留一撮最后撒面。",
+      "time_min": 4,
+      "heat": "小火",
+      "tip": "烘过的核桃香气翻倍，但一焦就苦，见颜色变深立刻离火。",
+      "visual_cue": "核桃表面微亮、闻到坚果香"
+    },
+    {
+      "n": 3,
+      "text": "搅拌机放菠菜、核桃、香菜、大蒜与牛奶，高速打成细腻的绿色酱汁。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "打久一点才顺滑，颗粒感太强会显得酱没打好。",
+      "visual_cue": "酱体均匀浓绿、无明显颗粒"
+    },
+    {
+      "n": 4,
+      "text": "平底锅倒橄榄油，中火炒洋葱丝四分钟到软塌透明，加盐与黑胡椒调味。",
+      "time_min": 5,
+      "heat": "中火",
+      "tip": "洋葱炒软再下酱，甜味出来才托得住菠菜的青气。",
+      "visual_cue": "洋葱透明发软、锅底微甜香"
+    },
+    {
+      "n": 5,
+      "text": "倒入绿色酱汁小火煮五分钟，边煮边搅，加奶酪丝拌到融化挂勺。",
+      "time_min": 7,
+      "heat": "小火",
+      "tip": "全程小火，牛奶一滚就分层，酱会变成絮状。",
+      "visual_cue": "酱汁浓稠挂勺、颜色翠绿带光泽"
+    },
+    {
+      "n": 6,
+      "text": "汤锅宽水烧开加两克盐，面条按包装时间煮熟，留半碗面汤再捞出。",
+      "time_min": 8,
+      "heat": "大火",
+      "tip": "留面汤是关键，酱太稠时加两勺就能救回来。",
+      "visual_cue": "面条有弹性、煮面水微浑"
+    },
+    {
+      "n": 7,
+      "text": "面条直接下锅与酱拌匀，视稠度加面汤调开，装盘撒剩下的核桃碎。",
+      "time_min": 3,
+      "heat": "小火",
+      "tip": "在锅里拌比在盘里拌匀得多，每根面都能挂上酱。",
+      "visual_cue": "面条均匀裹绿酱、盘底不留水"
+    }
+  ],
+  "tips": [
+    "加一个烤过的波布拉诺辣椒，烟熏味更接近墨西哥本地版。",
+    "奶酪用帕玛森替代更易买到，咸度更高要减盐。",
+    "酱可以提前做好冷藏，吃前小火加牛奶调稀。"
+  ],
+  "common_mistakes": [
+    "菠菜不挤干就打酱，水分太多，酱稀得挂不住面。",
+    "牛奶大火煮滚，蛋白质分层，酱变成颗粒絮状。",
+    "面条煮好不拌油直接放着等酱，粘成一坨再拌就断。"
+  ],
+  "substitutions": [
+    {
+      "original": "核桃",
+      "substitute": "松子",
+      "ratio": "60克对50克",
+      "note": "更香更贵，烘的时间减一分钟。"
+    },
+    {
+      "original": "菠菜",
+      "substitute": "羽衣甘蓝",
+      "ratio": "150克对150克",
+      "note": "需焯水一分钟去苦。"
+    },
+    {
+      "original": "牛奶",
+      "substitute": "淡奶油",
+      "ratio": "200毫升对150毫升",
+      "note": "更浓稠，需多加面汤调稀。"
+    }
+  ],
+  "variations": [
+    "辣味版：加一个青辣椒同打，做成微辣青酱面。",
+    "纯素版：省掉奶酪，改用营养酵母与少量盐。",
+    "冷食版：酱不打热，拌凉面吃，夏天更清爽。"
+  ],
+  "serving_suggestion": "装盘后撒核桃碎与奶酪碎，配一份简单的蔬菜沙拉。",
+  "storage": "酱冷藏可存两天，面条现煮现拌；剩面复热加一勺牛奶小火翻匀。",
+  "nutrition_estimate": {
+    "basis": "按三份估算",
+    "calories_kcal": 598,
+    "protein_g": 20,
+    "fat_g": 30,
+    "carbs_g": 62,
+    "sodium_mg": 620,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "gluten",
+    "milk",
+    "tree-nut"
+  ],
+  "diet_tags": [
+    "vegetarian"
+  ],
+  "food_safety_notes": [
+    "含奶制品与坚果，乳糖不耐或坚果过敏者不宜食用。",
+    "搅拌热酱时先放凉片刻，热液体在密闭杯内会因蒸汽顶开盖子烫伤人。",
+    "煮面水温度高，倒水时沿池壁缓倒，避免蒸汽烫手。"
+  ],
+  "origin_note": "Tallarines verdes 是墨西哥版的青酱面，源头在秘鲁的意大利移民，再传进墨西哥家庭。酱里除了罗勒那样的香草，还放菠菜和核桃，加牛奶与奶酪打成浓绿，口感比意大利青酱更柔。当地人常配牛排一起吃，一勺酱裹面，一勺酱配肉。",
+  "tags": [
+    "墨西哥菜",
+    "面条",
+    "菠菜",
+    "核桃",
+    "奶酪"
+  ],
+  "related_ids": [
+    "mexican-pasta-verde",
+    "mexican-poblano-cream-pasta",
+    "mexican-tallarines-rojos"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}
