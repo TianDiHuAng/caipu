@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:12:06.237Z",
+  "generatedAt": "2026-11-29T05:25:33.424Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 659,
     "target": 3274,
-    "actual": 3130,
-    "coverage": 0.9560171044593769
+    "actual": 3138,
+    "coverage": 0.9584605986560782
   },
   "regions": {
     "cn": [
@@ -23,7 +23,7 @@
         "en": "Sichuan",
         "tier": "A",
         "target": 107,
-        "actual": 132,
+        "actual": 134,
         "cells": [
           {
             "category": "main-meat",
@@ -117,9 +117,10 @@
             "category": "sauce",
             "kind": "core",
             "target": 15,
-            "actual": 11,
+            "actual": 13,
             "ids": [
               "guaiwei-jiang",
+              "sichuan-fuzhi-jiangyou",
               "sichuan-gan-die",
               "sichuan-guaiwei-zhi",
               "sichuan-hong-tang-zhan-shui",
@@ -127,6 +128,7 @@
               "sichuan-jiaoma-jiang",
               "sichuan-jiaoma-zhi",
               "sichuan-majiang-die",
+              "sichuan-suanrong-jiang",
               "sichuan-tangcu-zhi",
               "sichuan-yuxiang-zhi",
               "yuxiang-jiang"
@@ -2449,7 +2451,7 @@
         "en": "Yunnan-Guizhou",
         "tier": "B",
         "target": 38,
-        "actual": 36,
+        "actual": 38,
         "cells": [
           {
             "category": "main-vegetable",
@@ -2507,10 +2509,12 @@
             "category": "fermented",
             "kind": "core",
             "target": 6,
-            "actual": 2,
+            "actual": 4,
             "ids": [
+              "guizhou-suanluobo",
               "guizhou-zaolajiao",
-              "yunguai-zaocai-suan"
+              "yunguai-zaocai-suan",
+              "yunnan-douchi-jiang"
             ]
           },
           {
@@ -4672,7 +4676,7 @@
         "en": "Spanish",
         "tier": "A",
         "target": 107,
-        "actual": 102,
+        "actual": 106,
         "cells": [
           {
             "category": "main-seafood",
@@ -4701,16 +4705,20 @@
             "category": "appetizer",
             "kind": "core",
             "target": 15,
-            "actual": 10,
+            "actual": 14,
             "ids": [
               "calamares-fritos",
               "champinones-al-ajillo",
+              "spanish-aceitunas-alinadas",
+              "spanish-ajoblanco",
               "spanish-almejas-vino-blanco",
               "spanish-croquetas",
               "spanish-gambas-al-ajillo",
+              "spanish-garbanzos-fritos",
               "spanish-huevos-rotos",
               "spanish-pan-con-tomate",
               "spanish-patatas-bravas",
+              "spanish-pimientos-asados",
               "spanish-pimientos-rellenos",
               "tortilla-espanola"
             ]

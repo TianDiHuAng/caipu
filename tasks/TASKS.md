@@ -2,9 +2,9 @@
 
 > 本文件由 `scripts/sync-tasks.mjs` 自动生成，请勿直接编辑。
 > 工程任务源：`tasks/engineering.json`；内容任务源：`tasks/progress.json`。
-> 生成时间：2026-11-29T05:12:06.309Z
+> 生成时间：2026-11-29T05:25:33.494Z
 
-**总览**：工程任务 49/53；菜谱内容 3130/3274（95.6%），共 659 个「菜系 × 品类」格子，59 个菜系。
+**总览**：工程任务 49/53；菜谱内容 3138/3274（95.8%），共 659 个「菜系 × 品类」格子，59 个菜系。
 
 ## 阶段 0 文档与任务清单
 
@@ -83,15 +83,15 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 ## 阶段 4 内容批量生产（按 progress.json 格子推进，明细见下）
 
-### 中国菜系（1356/1339）
+### 中国菜系（1360/1339）
 
-<details><summary><b>川菜 sichuan</b> — A 级，132/107</summary>
+<details><summary><b>川菜 sichuan</b> — A 级，134/107</summary>
 
 - [x] `P4-sichuan/main-meat` 主菜·肉（Meat Main）目标 15，已完成 15
 - [ ] `P4-sichuan/main-poultry` 主菜·禽（Poultry Main）目标 15，已完成 14
 - [ ] `P4-sichuan/main-tofu` 主菜·豆制品（Tofu Main）目标 15，已完成 13
 - [ ] `P4-sichuan/appetizer` 前菜（Appetizer）目标 15，已完成 14
-- [ ] `P4-sichuan/sauce` 酱汁与基础调味（Sauce）目标 15，已完成 11
+- [ ] `P4-sichuan/sauce` 酱汁与基础调味（Sauce）目标 15，已完成 13
 - [ ] `P4-sichuan/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 8，已完成 7
 - [x] `P4-sichuan/main-egg` 主菜·蛋（Egg Main）目标 8，已完成 9
 - [ ] `P4-sichuan/staple-noodle` 主食·面（Noodle Dish）目标 8，已完成 5
@@ -298,13 +298,13 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>云贵菜 yunguai</b> — B 级，36/38</summary>
+<details><summary><b>云贵菜 yunguai</b> — B 级，38/38</summary>
 
 - [x] `P4-yunguai/main-vegetable` 主菜·蔬菜（Vegetable Main）目标 6，已完成 6
 - [x] `P4-yunguai/soup` 汤羹（Soup）目标 6，已完成 6
 - [ ] `P4-yunguai/main-meat` 主菜·肉（Meat Main）目标 6，已完成 5
 - [ ] `P4-yunguai/snack` 小吃（Street Food）目标 6，已完成 3
-- [ ] `P4-yunguai/fermented` 腌制发酵（Pickle & Ferment）目标 6，已完成 2
+- [ ] `P4-yunguai/fermented` 腌制发酵（Pickle & Ferment）目标 6，已完成 4
 - [x] `P4-yunguai/main-egg` 主菜·蛋（Egg Main）目标 4，已完成 4
 - [ ] `P4-yunguai/main-tofu` 主菜·豆制品（Tofu Main）目标 4，已完成 1
 - [x] `P4-yunguai/staple-noodle` 主食·面（Noodle Dish）目标 0，已完成 5
@@ -430,7 +430,7 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-### 外国菜系（1774/1935）
+### 外国菜系（1778/1935）
 
 <details><summary><b>日本料理 japanese</b> — A 级，103/107</summary>
 
@@ -531,10 +531,10 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>西班牙菜 spanish</b> — A 级，102/107</summary>
+<details><summary><b>西班牙菜 spanish</b> — A 级，106/107</summary>
 
 - [x] `P4-spanish/main-seafood` 主菜·海鲜（Seafood Main）目标 15，已完成 15
-- [ ] `P4-spanish/appetizer` 前菜（Appetizer）目标 15，已完成 10
+- [ ] `P4-spanish/appetizer` 前菜（Appetizer）目标 15，已完成 14
 - [ ] `P4-spanish/staple-rice` 主食·饭（Rice Dish）目标 15，已完成 12
 - [x] `P4-spanish/dessert` 甜点（Dessert）目标 15，已完成 15
 - [x] `P4-spanish/sauce` 酱汁与基础调味（Sauce）目标 15，已完成 15
