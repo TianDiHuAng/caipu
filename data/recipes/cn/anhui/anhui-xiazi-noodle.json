@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "anhui-xiazi-noodle",
+  "name": {
+    "zh": "芜湖虾子面",
+    "en": "Wuhu Shrimp Roe Noodles"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "anhui"
+  },
+  "category": [
+    "staple-noodle"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 10,
+    "cook_min": 15,
+    "total_min": 25
+  },
+  "servings": 2,
+  "flavor": [
+    "salty",
+    "fragrant",
+    "light"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "面条",
+          "name_en": "wheat noodles",
+          "amount": 250,
+          "unit": "g",
+          "note": "细面，煮后爽滑",
+          "optional": false
+        },
+        {
+          "name": "虾米",
+          "name_en": "dried shrimp",
+          "amount": 40,
+          "unit": "g",
+          "note": "小虾干，温水泡十分钟",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 60,
+          "unit": "g",
+          "note": "葱白葱绿分开切末",
+          "optional": false
+        },
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 20,
+          "unit": "g",
+          "note": "切细丝",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 30,
+          "unit": "ml",
+          "note": "调味提鲜",
+          "optional": false
+        },
+        {
+          "name": "香油",
+          "name_en": "sesame oil",
+          "amount": 20,
+          "unit": "ml",
+          "note": "出锅前淋",
+          "optional": false
+        },
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 25,
+          "unit": "ml",
+          "note": "煸虾米用",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "煮面用三克，调味一克",
+          "optional": false
+        },
+        {
+          "name": "白糖",
+          "name_en": "sugar",
+          "amount": 3,
+          "unit": "g",
+          "note": "提鲜不甜",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "汤锅",
+    "炒锅",
+    "小碗",
+    "漏勺",
+    "锅铲"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "虾米用温水泡十分钟，捞出挤干水分，泡虾米的水留着当汤底备用。",
+      "time_min": 10,
+      "heat": "无火",
+      "tip": "泡虾米的水有鲜味，别倒掉，滤一遍就是最省事的汤底。",
+      "visual_cue": "虾米变软、泡水呈浅琥珀色"
+    },
+    {
+      "n": 2,
+      "text": "炒锅倒植物油，中小火下虾米与姜丝煸三分钟，煸到虾米酥脆出香。",
+      "time_min": 4,
+      "heat": "中小火",
+      "tip": "虾米要煸到边缘卷起发脆，鲜味才全释放到油里。",
+      "visual_cue": "虾米边缘卷曲、油带橙红色"
+    },
+    {
+      "n": 3,
+      "text": "下葱白末炒半分钟出香，加生抽、白糖与两百毫升泡虾米的水，小火煮两分钟。",
+      "time_min": 3,
+      "heat": "小火",
+      "tip": "汤不要煮太久，鲜味靠虾米撑着，久煮反而发浑。",
+      "visual_cue": "汤汁微稠、闻到葱香与虾米鲜香"
+    },
+    {
+      "n": 4,
+      "text": "汤锅宽水烧开加三克盐，细面下锅煮两分钟到刚断生，捞起过一遍凉开水。",
+      "time_min": 5,
+      "heat": "大火",
+      "tip": "细面最怕煮过头，两分钟足够，捞出过水能洗掉表面糊层。",
+      "visual_cue": "面条透亮有弹性、水不浑"
+    },
+    {
+      "n": 5,
+      "text": "面条沥干装碗，浇上虾米汤与煸好的虾米，撒葱绿末。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "面装碗前先烫一下碗，热碗能让香气多留一会儿。",
+      "visual_cue": "碗中汤色清亮、虾米铺在面上"
+    },
+    {
+      "n": 6,
+      "text": "淋香油与剩下的一克盐，趁热拌开，让每根面都挂上虾油。",
+      "time_min": 1,
+      "heat": "无火",
+      "tip": "香油要关火之后再淋，高温会把芝麻的香气烧跑，只剩一股油味。",
+      "visual_cue": "面条泛油光、闻着鲜香不腥"
+    }
+  ],
+  "tips": [
+    "没有虾米可用小海米代替，鲜味更浓但咸度也高，盐要减。",
+    "加一勺猪油替换一半植物油，汤会更香，这是老芜湖的做法。",
+    "面汤别太多，拌面要的是虾油裹面，汤多就成汤面了。"
+  ],
+  "common_mistakes": [
+    "虾米不泡直接下锅煸，外焦里硬，咬着硌牙还不鲜。",
+    "面条煮好后不沥干就装碗，汤被稀释成白水。",
+    "虾米煸的时间过长，颜色转黑发焦，整碗面都带着苦味。"
+  ],
+  "substitutions": [
+    {
+      "original": "虾米",
+      "substitute": "虾仁",
+      "ratio": "40克对120克",
+      "note": "鲜虾仁切碎煸，鲜味更清亮。"
+    },
+    {
+      "original": "细面",
+      "substitute": "挂面",
+      "ratio": "250克对200克",
+      "note": "煮三分钟，汤量略加。"
+    },
+    {
+      "original": "香油",
+      "substitute": "植物油",
+      "ratio": "20毫升对20毫升",
+      "note": "香气弱，可加几滴葱油补。"
+    }
+  ],
+  "variations": [
+    "汤面版：汤量加到六百毫升，做成清汤虾子面。",
+    "葱油版：不用虾米，改用大量葱段熬葱油，成本更低。",
+    "加蛋版：煎一个荷包蛋铺在面上，更顶饱。"
+  ],
+  "serving_suggestion": "趁热拌开吃，配一小碟腌萝卜或一筷子清炒青菜，解腻又爽口。",
+  "storage": "现做现吃，虾米油可冷藏三天，面条不宜隔夜。",
+  "nutrition_estimate": {
+    "basis": "按两份估算",
+    "calories_kcal": 536,
+    "protein_g": 20,
+    "fat_g": 16,
+    "carbs_g": 76,
+    "sodium_mg": 960,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "crustacean",
+    "gluten",
+    "sesame",
+    "soy"
+  ],
+  "diet_tags": [],
+  "food_safety_notes": [
+    "虾米属水产干货，泡发后须当天用完，泡水浑浊有异味即弃。",
+    "虾类属常见过敏原，对甲壳类过敏者不宜食用。",
+    "煸虾米时油温较高，下锅时水分会爆，手臂保持距离。"
+  ],
+  "origin_note": "虾子面是芜湖早点摊的招牌，讲究一个鲜字：小虾干煸出虾油，连油带汤浇在细面上，撒一把葱花。老芜湖吃面讲「三烫」——碗烫、面烫、汤烫，端上桌还在冒气。当地老店每天凌晨就开始煸虾米，一锅虾油就是整天的底气。",
+  "tags": [
+    "安徽菜",
+    "面条",
+    "虾米",
+    "拌面",
+    "芜湖"
+  ],
+  "related_ids": [
+    "anhui-banmian",
+    "anhui-caifan",
+    "anhui-doufu-geng-tang"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

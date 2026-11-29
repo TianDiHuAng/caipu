@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "hakka-egg-dumpling",
+  "name": {
+    "zh": "客家蛋饺",
+    "en": "Hakka Egg Dumplings"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "hakka"
+  },
+  "category": [
+    "main-egg"
+  ],
+  "difficulty": 3,
+  "time": {
+    "prep_min": 25,
+    "cook_min": 28,
+    "total_min": 53
+  },
+  "servings": 3,
+  "flavor": [
+    "salty",
+    "fragrant",
+    "rich"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "鸡蛋",
+          "name_en": "egg",
+          "amount": 5,
+          "unit": "piece",
+          "note": "约二百五十克，打散",
+          "optional": false
+        },
+        {
+          "name": "五花肉",
+          "name_en": "pork belly",
+          "amount": 250,
+          "unit": "g",
+          "note": "剁成细末做馅",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "荸荠",
+          "name_en": "water chestnut",
+          "amount": 100,
+          "unit": "g",
+          "note": "切细丁，增脆",
+          "optional": false
+        },
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 40,
+          "unit": "g",
+          "note": "切末",
+          "optional": false
+        },
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 15,
+          "unit": "g",
+          "note": "剁末",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 30,
+          "unit": "ml",
+          "note": "摊蛋皮用",
+          "optional": false
+        },
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 15,
+          "unit": "ml",
+          "note": "调馅",
+          "optional": false
+        },
+        {
+          "name": "香油",
+          "name_en": "sesame oil",
+          "amount": 10,
+          "unit": "ml",
+          "note": "馅料增香",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 5,
+          "unit": "g",
+          "note": "分两次",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 3,
+          "unit": "g",
+          "note": "去腥",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "平底锅",
+    "汤勺",
+    "小碗",
+    "刀",
+    "锅铲"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "五花肉剁成细末，荸荠切三毫米小丁，葱姜切末，一起放进大碗。",
+      "time_min": 12,
+      "heat": "无火",
+      "tip": "五花肉剁得越细越黏，蛋皮才不会一包就破。",
+      "visual_cue": "馅料黏连成团、荸荠丁大小均匀"
+    },
+    {
+      "n": 2,
+      "text": "馅料加生抽、香油、白胡椒与三克盐，顺一个方向搅五分钟到起胶。",
+      "time_min": 5,
+      "heat": "无火",
+      "tip": "一定要顺一个方向搅，方向一乱馅料就散，包不住汁水。",
+      "visual_cue": "馅料黏稠有拉丝、按压回弹"
+    },
+    {
+      "n": 3,
+      "text": "鸡蛋打散，加两克盐与一勺清水搅匀，用细筛过滤掉蛋筋和泡沫。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "过筛这一步别省，蛋液细腻摊出来才圆润不裂。",
+      "visual_cue": "蛋液顺滑无泡沫、色泽均匀"
+    },
+    {
+      "n": 4,
+      "text": "平底锅小火刷薄薄一层植物油，舀一勺蛋液摊成直径十厘米的圆皮，凝固即离火。",
+      "time_min": 8,
+      "heat": "小火",
+      "tip": "蛋皮只要表面凝固就够，煎老了边缘发硬，包起来裂口。",
+      "visual_cue": "蛋皮圆整、中心微微湿润"
+    },
+    {
+      "n": 5,
+      "text": "在蛋皮一侧放一勺馅料，用锅铲把另一侧翻折盖住，边缘轻压粘合。",
+      "time_min": 10,
+      "heat": "小火",
+      "tip": "趁蛋皮还热的时候折，冷了就粘不住了。",
+      "visual_cue": "饺子呈半月形、边缘闭合无缝"
+    },
+    {
+      "n": 6,
+      "text": "做好的蛋饺排进盘里，上锅大火蒸十二分钟至馅料熟透。",
+      "time_min": 14,
+      "heat": "大火",
+      "tip": "蒸的时候盘底垫一片菜叶，蛋饺不粘盘也不碎。",
+      "visual_cue": "蛋皮金黄鼓胀、筷子戳馅不出血水"
+    }
+  ],
+  "tips": [
+    "蛋液里加一小勺水，蛋皮更嫩更不易裂。",
+    "馅里加一勺虾米碎，鲜味更足，是客家老做法。",
+    "蒸好的蛋饺可以冷冻，下次与白菜同炖更方便。"
+  ],
+  "common_mistakes": [
+    "蛋皮摊得太薄，翻折时一碰就破，馅全漏出来。",
+    "馅料调得太稀，包的时候渗水，蛋皮边缘合不上。",
+    "火太大煎蛋皮，底面焦黄带黑斑，包出来卖相差。"
+  ],
+  "substitutions": [
+    {
+      "original": "荸荠",
+      "substitute": "莲藕",
+      "ratio": "100克对100克",
+      "note": "切更小的丁，脆感接近。"
+    },
+    {
+      "original": "五花肉",
+      "substitute": "猪梅花肉",
+      "ratio": "250克对250克",
+      "note": "脂肪少，需加一勺油拌馅。"
+    },
+    {
+      "original": "小葱",
+      "substitute": "韭菜",
+      "ratio": "40克对40克",
+      "note": "香气更冲，切后不要久放。"
+    }
+  ],
+  "variations": [
+    "炖煮版：蛋饺与白菜、粉丝同炖二十分钟，做成汤菜。",
+    "煎香版：蒸前先用平底锅两面煎定型，再蒸更香。",
+    "大蛋饺版：用较大蛋皮包成大号蛋饺，切开分享。"
+  ],
+  "serving_suggestion": "蒸好直接上桌，或放进砂锅与白菜同炖，汤鲜肉嫩。",
+  "storage": "冷藏可存两天，冷冻一个月，复蒸或下汤加热皆可。",
+  "nutrition_estimate": {
+    "basis": "按三份估算",
+    "calories_kcal": 396,
+    "protein_g": 24,
+    "fat_g": 30,
+    "carbs_g": 8,
+    "sodium_mg": 720,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "egg",
+    "gluten",
+    "sesame",
+    "soy"
+  ],
+  "diet_tags": [],
+  "food_safety_notes": [
+    "鸡蛋与猪馅料均须彻底加热，蛋皮凝固、馅料中心达到七十一摄氏度。",
+    "摊蛋皮时锅内温度较高，舀蛋液不要溅出，避免烫伤手腕。",
+    "生馅料接触过的碗筷须与熟食分开，操作后及时洗手。"
+  ],
+  "origin_note": "蛋饺是客家人过年的必备，用蛋皮代替面皮包馅料，金黄半月的形状像元宝，图个吉利。旧时没有好锅，用铁勺在炭火上转一圈摊出小蛋皮，一勺一个，最考验手上功夫。做好的蛋饺常与白菜、粉丝同炖，一锅端上桌，热气里全是年味。",
+  "tags": [
+    "客家菜",
+    "鸡蛋",
+    "五花肉",
+    "蒸菜",
+    "年菜"
+  ],
+  "related_ids": [
+    "hakka-egg-pocket-braise",
+    "hakka-hongshao-doufu",
+    "hakka-meicai-kourou"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

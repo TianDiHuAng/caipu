@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "korean-tofu-jorim",
+  "name": {
+    "zh": "韩式酱豆腐",
+    "en": "Korean Braised Tofu (Dubu Jorim)"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "korean"
+  },
+  "category": [
+    "main-tofu"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 10,
+    "cook_min": 18,
+    "total_min": 28
+  },
+  "servings": 3,
+  "flavor": [
+    "salty",
+    "spicy",
+    "fragrant",
+    "sweet"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "北豆腐",
+          "name_en": "firm tofu",
+          "amount": 450,
+          "unit": "g",
+          "note": "切一厘米厚片，压干水分",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 60,
+          "unit": "g",
+          "note": "切末，留少许最后撒",
+          "optional": false
+        },
+        {
+          "name": "大蒜",
+          "name_en": "garlic",
+          "amount": 4,
+          "unit": "clove",
+          "note": "剁成蒜末",
+          "optional": false
+        },
+        {
+          "name": "小米辣",
+          "name_en": "bird's eye chili",
+          "amount": 15,
+          "unit": "g",
+          "note": "切圈",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 40,
+          "unit": "ml",
+          "note": "酱汁主体",
+          "optional": false
+        },
+        {
+          "name": "辣椒粉",
+          "name_en": "chili powder",
+          "amount": 20,
+          "unit": "g",
+          "note": "韩式粗辣椒粉，偏香",
+          "optional": false
+        },
+        {
+          "name": "白糖",
+          "name_en": "sugar",
+          "amount": 12,
+          "unit": "g",
+          "note": "平衡咸辣",
+          "optional": false
+        },
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 35,
+          "unit": "ml",
+          "note": "煎豆腐用",
+          "optional": false
+        },
+        {
+          "name": "香油",
+          "name_en": "sesame oil",
+          "amount": 10,
+          "unit": "ml",
+          "note": "出锅前淋",
+          "optional": false
+        },
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 100,
+          "unit": "ml",
+          "note": "调酱汁用",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "平底锅",
+    "小碗",
+    "刀",
+    "锅铲",
+    "厨房纸"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "北豆腐切一厘米厚片，铺厨房纸压十分钟吸干表面水分，两面都擦一遍。",
+      "time_min": 10,
+      "heat": "无火",
+      "tip": "豆腐片压得越干，煎出的皮越结实，后面裹酱也不容易破。",
+      "visual_cue": "豆腐片表面干爽、纸上留下明显水痕"
+    },
+    {
+      "n": 2,
+      "text": "小碗放生抽、辣椒粉、白糖、蒜末与清水，搅到糖完全化开成酱汁。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "酱汁先调好再开火，煎豆腐时手忙脚乱最容易糊底。",
+      "visual_cue": "酱汁呈深红褐色、糖粒不见"
+    },
+    {
+      "n": 3,
+      "text": "平底锅倒植物油，中火烧热后排入豆腐片，每面煎三分钟到两面金黄。",
+      "time_min": 8,
+      "heat": "中火",
+      "tip": "豆腐之间留一指宽，挤在一起会粘连，翻面就破。",
+      "visual_cue": "豆腐两面金黄结皮、边缘挺立"
+    },
+    {
+      "n": 4,
+      "text": "把调好的酱汁沿锅边倒入，中小火煮三分钟，中途用勺把酱汁反复淋在豆腐上。",
+      "time_min": 4,
+      "heat": "中小火",
+      "tip": "用淋不用翻，豆腐保住整片形状，卖相才像样。",
+      "visual_cue": "酱汁收浓挂住豆腐、锅里咕嘟冒小泡"
+    },
+    {
+      "n": 5,
+      "text": "撒葱末与小米辣圈，转小火再焖一分钟让辣味融进酱汁。",
+      "time_min": 2,
+      "heat": "小火",
+      "tip": "小米辣后放，辣味清爽；早放会让整锅发呛。",
+      "visual_cue": "酱汁红亮、葱末翠绿不塌"
+    },
+    {
+      "n": 6,
+      "text": "关火淋香油，撒剩下的葱末，连酱汁一起盛盘，配米饭上桌。",
+      "time_min": 1,
+      "heat": "无火",
+      "tip": "香油必须关火后淋，高温会把芝麻香烧散。",
+      "visual_cue": "表面油亮、酱汁浓稠不流散"
+    }
+  ],
+  "tips": [
+    "用老豆腐比嫩豆腐好煎，翻面不容易碎。",
+    "酱汁里加一勺辣酱，味道更接近韩式小菜的重口版。",
+    "剩下的酱汁不要倒掉，拌饭或者拌面条都很香，冷藏可放两天。"
+  ],
+  "common_mistakes": [
+    "豆腐不压水直接煎，油花四溅还煎不成皮。",
+    "酱汁倒太早，豆腐还没煎定型就下锅，一煮全散。",
+    "大火收汁，糖分糊在锅底，整锅带焦苦味。"
+  ],
+  "substitutions": [
+    {
+      "original": "北豆腐",
+      "substitute": "豆腐干",
+      "ratio": "450克对350克",
+      "note": "更硬更耐煮，煎的时间减两分钟。"
+    },
+    {
+      "original": "小米辣",
+      "substitute": "青椒",
+      "ratio": "15克对40克",
+      "note": "不辣，只留清香味。"
+    },
+    {
+      "original": "白糖",
+      "substitute": "蜂蜜",
+      "ratio": "12克对10克",
+      "note": "甜味更柔，须小火防糊。"
+    }
+  ],
+  "variations": [
+    "小菜版：豆腐切小块煎好后浸在酱汁里冷藏，当常备小菜。",
+    "加肉版：先炒猪肉末再下豆腐，做成更下饭的荤版。",
+    "凉拌版：豆腐煎好放凉，淋生酱汁拌匀，夏天吃。"
+  ],
+  "serving_suggestion": "连酱汁盛盘，配一碗白米饭和泡菜，就是完整的韩式家常饭。",
+  "storage": "冷藏可存两天，复热用平底锅小火加一勺水焖两分钟。",
+  "nutrition_estimate": {
+    "basis": "按三份估算",
+    "calories_kcal": 318,
+    "protein_g": 17,
+    "fat_g": 22,
+    "carbs_g": 14,
+    "sodium_mg": 880,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "gluten",
+    "sesame",
+    "soy"
+  ],
+  "diet_tags": [
+    "vegetarian",
+    "vegan"
+  ],
+  "food_safety_notes": [
+    "煎豆腐时含水会爆油，须吸干水分并保持手臂距离。",
+    "酱汁含糖，收汁时容易溅起，用中小火并加盖防溅。",
+    "豆制品易变质，冷藏不超过两天，闻到酸味即弃。"
+  ],
+  "origin_note": "Dubu jorim 是韩国家常小菜里最常见的一道，豆腐煎到两面金黄，再用酱油、辣椒粉、蒜末调成的酱汁收进去。韩国主妇常一次做一大盘放冰箱，配饭配粥都合适。酱汁里那点糖是点睛之笔，把咸辣拉得圆润，吃起来一片接一片。",
+  "tags": [
+    "韩国菜",
+    "豆腐",
+    "辣椒粉",
+    "小菜",
+    "煎制"
+  ],
+  "related_ids": [
+    "korean-gyeran-jjim",
+    "kimchi-jjigae",
+    "korean-bibim-guksu"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "dongbei-suan-cai-bai-rou",
+  "name": {
+    "zh": "东北酸菜白肉",
+    "en": "Northeast Pickled Cabbage with Pork Belly"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "dongbei"
+  },
+  "category": [
+    "banquet",
+    "main-meat"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 20,
+    "cook_min": 66,
+    "total_min": 86
+  },
+  "servings": 4,
+  "flavor": [
+    "sour",
+    "salty",
+    "rich",
+    "fragrant"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "五花肉",
+          "name_en": "pork belly",
+          "amount": 400,
+          "unit": "g",
+          "note": "整块，带皮",
+          "optional": false
+        },
+        {
+          "name": "酸菜",
+          "name_en": "pickled mustard green",
+          "amount": 500,
+          "unit": "g",
+          "note": "挤干水分，切细丝",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "粉丝",
+          "name_en": "glass noodles",
+          "amount": 80,
+          "unit": "g",
+          "note": "温水泡软",
+          "optional": false
+        },
+        {
+          "name": "大葱",
+          "name_en": "Welsh onion",
+          "amount": 30,
+          "unit": "g",
+          "note": "切段",
+          "optional": false
+        },
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 20,
+          "unit": "g",
+          "note": "切片",
+          "optional": false
+        },
+        {
+          "name": "大蒜",
+          "name_en": "garlic",
+          "amount": 6,
+          "unit": "clove",
+          "note": "拍裂",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "料酒",
+          "name_en": "cooking wine",
+          "amount": 20,
+          "unit": "ml",
+          "note": "焯水去腥",
+          "optional": false
+        },
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 25,
+          "unit": "ml",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 6,
+          "unit": "g",
+          "note": "分两次",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 3,
+          "unit": "g",
+          "note": "出锅前撒",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "砂锅",
+    "汤锅",
+    "刀",
+    "砧板",
+    "漏勺"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "五花肉整块冷水下锅，加料酒与姜片，大火煮开撇沫后转中小火煮三十分钟。",
+      "time_min": 35,
+      "heat": "中小火",
+      "tip": "煮到筷子能穿透皮但肉还带弹性，太烂切片就散。",
+      "visual_cue": "筷子能插入皮面、肉块按压回弹"
+    },
+    {
+      "n": 2,
+      "text": "煮好的五花肉捞出放凉，切成两毫米薄片，肉汤撇净浮油留用。",
+      "time_min": 8,
+      "heat": "无火",
+      "tip": "肉完全凉透再切，热的时候切必然厚薄不匀。",
+      "visual_cue": "肉片透光、肥瘦分明不散"
+    },
+    {
+      "n": 3,
+      "text": "酸菜挤干水分切成细丝，用手再抓一遍挤去多余酸水，装盘备用。",
+      "time_min": 6,
+      "heat": "无火",
+      "tip": "酸菜要挤到抓一把不出水，酸味才不冲，汤也不会发涩。",
+      "visual_cue": "酸菜丝干爽蓬松、抓握不留水"
+    },
+    {
+      "n": 4,
+      "text": "砂锅下葱段、姜片与大蒜垫底，铺一层酸菜丝，再把白肉片码在上面。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "酸菜垫底防糊，肉在上面靠蒸汽焖熟，油脂自然渗下去。",
+      "visual_cue": "层次分明、酸菜在底肉片在上"
+    },
+    {
+      "n": 5,
+      "text": "倒入肉汤没过食材，加生抽与一半盐，大火烧开后转小火炖二十五分钟。",
+      "time_min": 27,
+      "heat": "小火",
+      "tip": "汤要一次加足量，中途添冷水会冲淡酸香，肉也会紧住发柴。",
+      "visual_cue": "汤色转乳白、酸菜软塌"
+    },
+    {
+      "n": 6,
+      "text": "放入泡软的粉丝再煮五分钟，尝咸淡补盐，关火撒白胡椒粉与葱末。",
+      "time_min": 7,
+      "heat": "小火",
+      "tip": "粉丝最后五分钟才放，煮久了会糊成一段一段的，夹都夹不起来。",
+      "visual_cue": "粉丝透明入味、汤面浮薄油"
+    }
+  ],
+  "tips": [
+    "自己渍的酸菜酸度不稳，下锅前尝一根再决定盐量。",
+    "肉汤若太油，冷藏后撇掉凝固的白油再用。",
+    "加一把血肠同炖，就是更地道的东北杀猪菜。"
+  ],
+  "common_mistakes": [
+    "酸菜不挤水直接下锅，汤酸得发涩，喝一口倒牙。",
+    "五花肉煮过头再切，片一夹就碎，摆不成型。",
+    "全程大火猛炖，酸菜烂成泥，汤也浑得不见底。"
+  ],
+  "substitutions": [
+    {
+      "original": "五花肉",
+      "substitute": "猪梅花肉",
+      "ratio": "400克对400克",
+      "note": "瘦一些，油脂少但更清爽。"
+    },
+    {
+      "original": "酸菜",
+      "substitute": "包菜酸菜",
+      "ratio": "500克对500克",
+      "note": "酸度更柔和，盐可略加。"
+    },
+    {
+      "original": "粉丝",
+      "substitute": "粉条",
+      "ratio": "80克对80克",
+      "note": "需提前泡两小时，煮的时间加五分钟。"
+    }
+  ],
+  "variations": [
+    "砂锅版：改小火慢炖一小时，汤更浓，适合冬天。",
+    "白汤版：不加生抽，只用盐调味，汤色奶白更清爽。",
+    "蘸料版：白肉蘸蒜泥酱油吃，酸菜单独炖汤。"
+  ],
+  "serving_suggestion": "砂锅连汤端上桌，配一碗米饭或玉米面饼子，蘸蒜泥吃。",
+  "storage": "冷藏可存两天，复热加少量水小火慢炖，别用大火翻滚。",
+  "nutrition_estimate": {
+    "basis": "按四份估算",
+    "calories_kcal": 528,
+    "protein_g": 22,
+    "fat_g": 40,
+    "carbs_g": 18,
+    "sodium_mg": 890,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "gluten",
+    "soy"
+  ],
+  "diet_tags": [],
+  "food_safety_notes": [
+    "自制酸菜腌制不足二十天亚硝酸盐偏高，须腌足时间再食用。",
+    "五花肉须煮至中心熟透，切片后回锅再炖，确保彻底加热。",
+    "砂锅离火后余温很髙，端锅请用厚布垫手，避免烫伤。"
+  ],
+  "origin_note": "酸菜白肉是东北冬天的家常硬菜，一缸酸菜、一块五花肉就能撑起一桌。肉先白煮去腥，切片后与酸菜同炖，酸味解了肥肉的腻，油脂又养了酸菜的寡淡。东北人过年杀猪后，这道菜常与血肠、白肉一起上桌，热气腾腾一大锅。",
+  "tags": [
+    "东北菜",
+    "酸菜",
+    "五花肉",
+    "炖菜",
+    "宴席"
+  ],
+  "related_ids": [
+    "dongbei-ba-rou",
+    "dongbei-bairou-xuechang",
+    "dongbei-gedatang"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

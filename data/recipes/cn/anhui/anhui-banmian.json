@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "anhui-banmian",
+  "name": {
+    "zh": "安徽牛肉板面",
+    "en": "Anhui Beef Banmian"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "anhui"
+  },
+  "category": [
+    "staple-noodle"
+  ],
+  "difficulty": 3,
+  "time": {
+    "prep_min": 15,
+    "cook_min": 70,
+    "total_min": 85
+  },
+  "servings": 3,
+  "flavor": [
+    "spicy",
+    "salty",
+    "fragrant",
+    "rich"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "面条",
+          "name_en": "wheat noodles",
+          "amount": 600,
+          "unit": "g",
+          "note": "宽面，手擀或机制均可",
+          "optional": false
+        },
+        {
+          "name": "牛肉",
+          "name_en": "beef",
+          "amount": 300,
+          "unit": "g",
+          "note": "牛肩肉切两厘米块",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "小白菜",
+          "name_en": "bok choy",
+          "amount": 150,
+          "unit": "g",
+          "note": "洗净掰成单叶",
+          "optional": false
+        },
+        {
+          "name": "干辣椒",
+          "name_en": "dried chili",
+          "amount": 40,
+          "unit": "g",
+          "note": "剪段，去籽可减辣",
+          "optional": false
+        },
+        {
+          "name": "八角",
+          "name_en": "star anise",
+          "amount": 10,
+          "unit": "piece",
+          "note": "整颗",
+          "optional": false
+        },
+        {
+          "name": "大蒜",
+          "name_en": "garlic",
+          "amount": 8,
+          "unit": "clove",
+          "note": "拍裂",
+          "optional": false
+        },
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 30,
+          "unit": "g",
+          "note": "切片",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "豆瓣酱",
+          "name_en": "doubanjiang",
+          "amount": 40,
+          "unit": "g",
+          "note": "剁细，炒底料用",
+          "optional": false
+        },
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 30,
+          "unit": "ml",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "冰糖",
+          "name_en": "rock sugar",
+          "amount": 15,
+          "unit": "g",
+          "note": "炒糖色",
+          "optional": false
+        },
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 80,
+          "unit": "ml",
+          "note": "炒底料与泼辣油",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 7,
+          "unit": "g",
+          "note": "分两次",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "汤锅",
+    "炒锅",
+    "锅铲",
+    "刀",
+    "砧板"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "牛肉切两厘米见方的块，冷水下锅煮三分钟撇净浮沫，捞出用温水冲掉表面血沫。",
+      "time_min": 8,
+      "heat": "大火",
+      "tip": "冷水下锅才能把血水逼出来，热水下锅肉表面立刻收紧，腥味锁在里面。",
+      "visual_cue": "水面浮起褐色沫、牛肉块颜色转灰白"
+    },
+    {
+      "n": 2,
+      "text": "炒锅倒一半植物油，下冰糖小火炒到化开冒褐色小泡，倒入牛肉块翻裹上色。",
+      "time_min": 5,
+      "heat": "小火",
+      "tip": "糖色炒到枣红色就下肉，再炒十几秒就是焦苦味，救不回来。",
+      "visual_cue": "糖化成褐红油亮液体、肉块均匀上色"
+    },
+    {
+      "n": 3,
+      "text": "加姜片、八角、大蒜与豆瓣酱，中小火炒两分钟到红油渗出、香气扑鼻。",
+      "time_min": 4,
+      "heat": "中小火",
+      "tip": "豆瓣酱要炒透才不腥，铲子推过锅底见到红油就对了。",
+      "visual_cue": "锅底泛红油、酱香明显"
+    },
+    {
+      "n": 4,
+      "text": "加一千二百毫升开水与生抽，大火烧开后转小火炖五十分钟到牛肉软烂。",
+      "time_min": 52,
+      "heat": "小火",
+      "tip": "中途别加冷水，肉遇冷收缩，纤维一下变紧就炖不烂了。",
+      "visual_cue": "牛肉用筷子一戳即透、汤色深红"
+    },
+    {
+      "n": 5,
+      "text": "另起锅倒剩下的植物油，下干辣椒小火炸两分钟到枣红发脆，连油拨进小碗成辣油。",
+      "time_min": 4,
+      "heat": "小火",
+      "tip": "辣椒炸到发脆就起锅，颜色变黑整碗油都发苦。",
+      "visual_cue": "辣椒转为枣红色、油色橙红透亮"
+    },
+    {
+      "n": 6,
+      "text": "汤锅宽水烧开加三克盐，面条下锅煮熟，起锅前三十秒放小白菜同烫。",
+      "time_min": 7,
+      "heat": "大火",
+      "tip": "水里加盐面条才有底味，宽面煮的时间比细面多一分钟。",
+      "visual_cue": "面条无硬芯、菜叶转为翠绿"
+    },
+    {
+      "n": 7,
+      "text": "面条与小白菜捞进大碗，舀入牛肉与汤，按口味淋辣油，撒剩下的盐调咸淡。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "辣油最后淋在面上而不是拌进汤里，香气才冲得出来。",
+      "visual_cue": "碗里红油浮面、面条裹着酱色汤"
+    }
+  ],
+  "tips": [
+    "牛肉提前一晚炖好冷藏，第二天热汤下面更快。",
+    "板面的辣油是灵魂，怕辣就把辣椒籽去掉再炸。",
+    "加一把黄豆芽同烫，脆口能解汤的厚重。"
+  ],
+  "common_mistakes": [
+    "牛肉不焯水直接炖，汤色浑浊还带腥味。",
+    "糖色炒过头，整锅汤发苦，辣味也压不住焦味。",
+    "面条煮好泡在锅里等汤，捞出来时已经坨成一团。"
+  ],
+  "substitutions": [
+    {
+      "original": "牛肉",
+      "substitute": "牛腩",
+      "ratio": "300克对300克",
+      "note": "肥瘦相间更香，炖的时间加十分钟。"
+    },
+    {
+      "original": "面条",
+      "substitute": "挂面",
+      "ratio": "600克对450克",
+      "note": "干面吸水多，汤量要加两百毫升。"
+    },
+    {
+      "original": "豆瓣酱",
+      "substitute": "辣椒酱",
+      "ratio": "40克对40克",
+      "note": "咸度更低，盐可略加。"
+    }
+  ],
+  "variations": [
+    "清汤版：不放豆瓣酱与辣椒，只留姜与八角，做成清炖牛肉面。",
+    "宽汤版：汤量加到两倍，配一碟小菜当下饭菜。",
+    "拌面版：汤收干一半，直接与面条拌成干拌板面。"
+  ],
+  "serving_suggestion": "盛在大碗里汤面齐平，先喝一口汤再拌开辣油，配蒜瓣吃更正宗。",
+  "storage": "牛肉汤冷藏可存三天，冷冻一个月；面条现煮现吃，不冷藏。",
+  "nutrition_estimate": {
+    "basis": "按三份估算",
+    "calories_kcal": 712,
+    "protein_g": 32,
+    "fat_g": 26,
+    "carbs_g": 86,
+    "sodium_mg": 1080,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "gluten",
+    "soy"
+  ],
+  "diet_tags": [],
+  "food_safety_notes": [
+    "炸辣椒油时油温很高，辣椒下锅前先离火十秒，避免炸糊起烟。",
+    "牛肉须炖至完全软烂熟透，中心温度达到七十一摄氏度以上。",
+    "剩汤复热须彻底滚沸三分钟，反复加热不宜超过两次。"
+  ],
+  "origin_note": "板面源自安徽太和，早年是码头工人吃的实惠面食，面条宽厚耐煮，浇一勺炖到酥烂的牛肉和一层红亮辣油。当地人讲究面要宽、汤要浓、辣油要香，一碗下肚额头冒汗。街边小店常把辣椒油放在桌上让客人自己加，加多少全看个人胆量。",
+  "tags": [
+    "安徽菜",
+    "面条",
+    "牛肉",
+    "辣油",
+    "汤面"
+  ],
+  "related_ids": [
+    "anhui-caifan",
+    "anhui-banli-shaoji",
+    "anhui-doufu-bao"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}
