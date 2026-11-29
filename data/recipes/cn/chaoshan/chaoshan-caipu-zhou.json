@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "chaoshan-caipu-zhou",
+  "name": {
+    "zh": "潮汕菜脯粥",
+    "en": "Chaoshan Dried Radish Congee"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "chaoshan"
+  },
+  "category": [
+    "staple-congee"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 50,
+    "cook_min": 55,
+    "total_min": 105
+  },
+  "servings": 3,
+  "flavor": [
+    "savory",
+    "umami",
+    "fragrant"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "大米",
+          "name_en": "rice",
+          "amount": 200,
+          "unit": "g",
+          "note": "提前泡半小时",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "猪里脊",
+          "name_en": "pork tenderloin",
+          "amount": 150,
+          "unit": "g",
+          "note": "切薄片",
+          "optional": false
+        },
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 10,
+          "unit": "g",
+          "note": "切丝",
+          "optional": false
+        },
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 10,
+          "unit": "g",
+          "note": "切葱花",
+          "optional": false
+        },
+        {
+          "name": "香菇",
+          "name_en": "shiitake mushroom",
+          "amount": 20,
+          "unit": "g",
+          "note": "泡软切丝",
+          "optional": false
+        },
+        {
+          "name": "萝卜干",
+          "name_en": "dried radish",
+          "amount": 60,
+          "unit": "g",
+          "note": "切细粒",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 3,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "去腥增香",
+          "optional": false
+        },
+        {
+          "name": "花生油",
+          "name_en": "peanut oil",
+          "amount": 15,
+          "unit": "ml",
+          "note": "炒料用",
+          "optional": false
+        },
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 8,
+          "unit": "ml",
+          "note": "给肉片上色",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "砂锅",
+    "刀",
+    "砧板",
+    "汤勺",
+    "碗"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "大米淘洗两遍后加清水泡三十分钟，泡到米粒一捏就碎。",
+      "time_min": 32,
+      "heat": "无火",
+      "tip": "泡过的米更容易开花，粥底也更绵稠。",
+      "visual_cue": "米粒发白饱满，手指一捏即碎"
+    },
+    {
+      "n": 2,
+      "text": "萝卜干切细粒用清水泡五分钟，挤干水分去掉过重的咸味。",
+      "time_min": 7,
+      "heat": "无火",
+      "tip": "泡去多余咸味，粥才不会一入口就齁。",
+      "visual_cue": "萝卜干粒松散，咸味明显减弱"
+    },
+    {
+      "n": 3,
+      "text": "砂锅倒花生油，下萝卜干粒和香菇丝小火炒三分钟出香。",
+      "time_min": 4,
+      "heat": "小火",
+      "tip": "先把萝卜干炒香，粥的味道才有骨架。",
+      "visual_cue": "萝卜干粒收缩发亮，香气扑出"
+    },
+    {
+      "n": 4,
+      "text": "倒入两升清水和泡好的大米，大火煮开后转小火煮四十分钟。",
+      "time_min": 44,
+      "heat": "小火",
+      "tip": "中途顺着一个方向搅两三次，米才不粘底。",
+      "visual_cue": "米粒开花，粥面浮起米油"
+    },
+    {
+      "n": 5,
+      "text": "猪里脊片加生抽和白胡椒粉抓匀，静置十分钟入味。",
+      "time_min": 10,
+      "heat": "无火",
+      "tip": "肉片提前抓味，下粥才不带生腥气，别省这一步。",
+      "visual_cue": "肉片均匀上色，手感滑顺"
+    },
+    {
+      "n": 6,
+      "text": "粥转中火保持微沸，把肉片抖散下锅煮三分钟至完全变色。",
+      "time_min": 4,
+      "heat": "中火",
+      "tip": "肉片抖散下锅，才不会粘成一块，别省这一步。",
+      "visual_cue": "肉片转褐白，粥面轻沸"
+    },
+    {
+      "n": 7,
+      "text": "加盐调味，撒姜丝和葱花搅匀，关火焖两分钟即可盛碗。",
+      "time_min": 3,
+      "heat": "小火",
+      "tip": "关火焖两分钟，粥体更稠也更融合，别省这一步。",
+      "visual_cue": "粥体稠滑，勺子立着能缓慢倒下"
+    }
+  ],
+  "tips": [
+    "大米提前泡半小时，煮出来才容易开花。",
+    "萝卜干先泡去咸味，粥才不会过咸，别偷懒。",
+    "萝卜干先炒香再下米，粥底味道才立体。",
+    "肉片抖散下锅，煮三分钟就够别久煮。"
+  ],
+  "common_mistakes": [
+    "米不泡直接煮，米粒硬心粥也不稠，只能重做。",
+    "萝卜干不泡就下锅，整锅粥咸得发齁。",
+    "煮粥不搅动，锅底糊一层还带焦味，只能重做。",
+    "肉片整把下粥，粘成团外面老里面生。"
+  ],
+  "substitutions": [
+    {
+      "original": "猪里脊",
+      "substitute": "鸡腿肉",
+      "ratio": "150克:150克",
+      "note": "更嫩，煮的时间减一分钟，可放心替换。"
+    },
+    {
+      "original": "萝卜干",
+      "substitute": "咸菜",
+      "ratio": "60克:60克",
+      "note": "更酸，需多泡两遍水，可放心替换。"
+    }
+  ],
+  "variations": [
+    "加几只虾仁同煮，鲜味更上一层，风味更足。",
+    "把肉片换成皮蛋粒，风味更绵厚，风味更足。",
+    "出锅前加一把炸花生，口感更丰富，风味更足。"
+  ],
+  "serving_suggestion": "配一碟普宁豆酱或者一点鱼露，潮汕人早餐就这么一碗粥配几样小菜。",
+  "storage": "冷藏可放一天，复热须加少量清水小火煮开并不停搅动，防止糊底。",
+  "nutrition_estimate": {
+    "basis": "按三人份估算",
+    "calories_kcal": 402,
+    "protein_g": 18,
+    "fat_g": 10,
+    "carbs_g": 60,
+    "sodium_mg": 780,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "gluten",
+    "peanut",
+    "soy"
+  ],
+  "diet_tags": [
+    "dairy-free"
+  ],
+  "food_safety_notes": [
+    "猪肉片须煮至完全变色、中心熟透，含猪肉不可半生；粥品含米制品易变质，冷藏不超过一天，复热须彻底煮滚。"
+  ],
+  "origin_note": "菜脯粥是潮汕人从小吃到大的早餐，靠的就是那一把萝卜干。萝卜干切细粒泡去咸味，先用花生油炒香再下米，小火熬四十分钟到米油浮面。肉片最后烫熟，粥稠而不糊，咸香里带一点萝卜干的回甘。",
+  "tags": [
+    "潮汕菜",
+    "粥",
+    "萝卜干",
+    "砂锅"
+  ],
+  "related_ids": [
+    "chaoshan-haozi-zhou",
+    "chaoshan-shaguozhou",
+    "chaoshan-yufan"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

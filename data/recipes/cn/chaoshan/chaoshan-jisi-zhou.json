@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "chaoshan-jisi-zhou",
+  "name": {
+    "zh": "潮汕鸡丝粥",
+    "en": "Chaoshan Shredded Chicken Congee"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "chaoshan"
+  },
+  "category": [
+    "staple-congee"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 64,
+    "cook_min": 60,
+    "total_min": 124
+  },
+  "servings": 3,
+  "flavor": [
+    "savory",
+    "umami",
+    "light"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "大米",
+          "name_en": "rice",
+          "amount": 200,
+          "unit": "g",
+          "note": "提前泡半小时",
+          "optional": false
+        },
+        {
+          "name": "鸡腿肉",
+          "name_en": "chicken thigh",
+          "amount": 300,
+          "unit": "g",
+          "note": "带皮去骨",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 15,
+          "unit": "g",
+          "note": "切片与切丝",
+          "optional": false
+        },
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 12,
+          "unit": "g",
+          "note": "切葱花",
+          "optional": false
+        },
+        {
+          "name": "香菇",
+          "name_en": "shiitake mushroom",
+          "amount": 20,
+          "unit": "g",
+          "note": "泡软切丝",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "鱼露",
+          "name_en": "fish sauce",
+          "amount": 8,
+          "unit": "ml",
+          "note": "提鲜",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "去腥",
+          "optional": false
+        },
+        {
+          "name": "花生油",
+          "name_en": "peanut oil",
+          "amount": 10,
+          "unit": "ml",
+          "note": "炒香菇用",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "砂锅",
+    "汤锅",
+    "刀",
+    "砧板",
+    "汤勺"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "大米淘洗两遍后加水泡三十分钟，泡到米粒一捏就碎。",
+      "time_min": 32,
+      "heat": "无火",
+      "tip": "泡过的米煮出来更绵，也省火省时间。",
+      "visual_cue": "米粒发白饱满，手捏即碎"
+    },
+    {
+      "n": 2,
+      "text": "鸡腿肉冷水下锅加姜片，中火煮十八分钟至筷子能插透。",
+      "time_min": 22,
+      "heat": "中火",
+      "tip": "煮到筷子插最厚处无血水渗出才算熟透。",
+      "visual_cue": "肉质收紧，插孔无血水"
+    },
+    {
+      "n": 3,
+      "text": "鸡腿捞出放凉，撕成细丝，煮鸡的汤撇油留着当粥底。",
+      "time_min": 10,
+      "heat": "无火",
+      "tip": "汤别倒，鸡味全在里面，粥底才够鲜。",
+      "visual_cue": "鸡丝细匀，鸡汤清亮，一眼可辨"
+    },
+    {
+      "n": 4,
+      "text": "砂锅倒花生油，下香菇丝小火炒两分钟至香味散出。",
+      "time_min": 3,
+      "heat": "小火",
+      "tip": "香菇先炒出香，粥底才有厚度不发寡。",
+      "visual_cue": "香菇丝变软，油香混着菌香"
+    },
+    {
+      "n": 5,
+      "text": "倒入鸡汤和补足到两升的清水，加泡好的大米大火煮开。",
+      "time_min": 6,
+      "heat": "大火",
+      "tip": "水量一次加够，中途添水粥会散不绵。",
+      "visual_cue": "水面翻滚，米粒翻动，一眼可辨"
+    },
+    {
+      "n": 6,
+      "text": "转小火熬四十分钟，每十分钟顺一个方向搅一次防粘底。",
+      "time_min": 42,
+      "heat": "小火",
+      "tip": "只朝一个方向搅，米粒开花快也更绵。",
+      "visual_cue": "米粒开花，粥面浮米油"
+    },
+    {
+      "n": 7,
+      "text": "放鸡丝搅散再煮三分钟，加盐和鱼露调味，撒胡椒粉。",
+      "time_min": 4,
+      "heat": "小火",
+      "tip": "鸡丝后放，久煮会散成渣失去口感，别省这一步。",
+      "visual_cue": "鸡丝浮在粥面，粥体稠滑"
+    },
+    {
+      "n": 8,
+      "text": "关火撒葱花和姜丝，焖两分钟让香气融进粥里再盛碗。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "关火焖两分钟，粥更稠也更香，别省这一步。",
+      "visual_cue": "葱花翠绿，粥面泛亮，一眼可辨"
+    }
+  ],
+  "tips": [
+    "大米先泡半小时，煮出来才绵稠开花。",
+    "煮鸡的汤留着当粥底，鲜味才够足，别偷懒。",
+    "香菇先炒出香，粥底才有厚度，别偷懒。",
+    "鸡丝最后三分钟下，久煮会散成渣，别偷懒。"
+  ],
+  "common_mistakes": [
+    "鸡汤倒掉另用清水，粥寡淡无味，只能重做。",
+    "鸡肉没煮透就撕，带血色还有腥味，只能重做。",
+    "全程大火滚，粥溢锅还发糊，只能重做。",
+    "鸡丝早早下锅熬，最后全散成碎末，只能重做。"
+  ],
+  "substitutions": [
+    {
+      "original": "鸡腿肉",
+      "substitute": "鸡胸肉",
+      "ratio": "300克:300克",
+      "note": "更瘦，煮的时间减三分钟，可放心替换。"
+    },
+    {
+      "original": "鱼露",
+      "substitute": "盐",
+      "ratio": "8毫升:3克",
+      "note": "咸度相近，鲜味略淡，可放心替换。"
+    }
+  ],
+  "variations": [
+    "加一把玉米粒同煮，甜味更足，风味更足。",
+    "把鸡丝换成鸡皮脆片，口感更香，风味更足。",
+    "出锅前打个蛋花，粥更滑更养人，风味更足。"
+  ],
+  "serving_suggestion": "配一小碟普宁豆酱或者沙茶酱，早餐吃一碗暖胃又顶饱。",
+  "storage": "冷藏不超过一天，复热须加少量清水小火煮开并搅动，鸡肉不宜反复加热。",
+  "nutrition_estimate": {
+    "basis": "按三人份估算",
+    "calories_kcal": 428,
+    "protein_g": 27,
+    "fat_g": 11,
+    "carbs_g": 55,
+    "sodium_mg": 720,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "fish",
+    "peanut"
+  ],
+  "diet_tags": [
+    "dairy-free",
+    "high-protein"
+  ],
+  "food_safety_notes": [
+    "鸡腿肉须煮至中心熟透、插孔无血水，禽肉不可半生；粥品冷藏不超过一天，复热须彻底煮滚至中心滚热。"
+  ],
+  "origin_note": "鸡丝粥是潮汕粥铺里最温和的一碗，老人小孩都合适。鸡腿先煮透取汤，汤当粥底，米泡开后小火熬四十分钟，香菇炒香提味，鸡丝最后三分钟才下。粥绵、汤鲜、鸡丝不柴，撒一把葱花就好。",
+  "tags": [
+    "潮汕菜",
+    "粥",
+    "鸡丝",
+    "砂锅"
+  ],
+  "related_ids": [
+    "chaoshan-caipu-zhou",
+    "chaoshan-nanjiang-ji",
+    "chaoshan-yupian-zhou"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

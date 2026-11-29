@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "chaoshan-yupian-zhou",
+  "name": {
+    "zh": "潮汕鱼片粥",
+    "en": "Chaoshan Fish Fillet Congee"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "chaoshan"
+  },
+  "category": [
+    "staple-congee"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 55,
+    "cook_min": 56,
+    "total_min": 111
+  },
+  "servings": 3,
+  "flavor": [
+    "umami",
+    "light",
+    "savory"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "大米",
+          "name_en": "rice",
+          "amount": 200,
+          "unit": "g",
+          "note": "提前泡半小时",
+          "optional": false
+        },
+        {
+          "name": "草鱼",
+          "name_en": "grass carp",
+          "amount": 350,
+          "unit": "g",
+          "note": "取净肉斜切薄片",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 15,
+          "unit": "g",
+          "note": "一半切丝一半切片",
+          "optional": false
+        },
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 12,
+          "unit": "g",
+          "note": "切葱花",
+          "optional": false
+        },
+        {
+          "name": "香菜",
+          "name_en": "cilantro",
+          "amount": 15,
+          "unit": "g",
+          "note": "切小段",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "鱼露",
+          "name_en": "fish sauce",
+          "amount": 10,
+          "unit": "ml",
+          "note": "提鲜",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "去腥",
+          "optional": false
+        },
+        {
+          "name": "花生油",
+          "name_en": "peanut oil",
+          "amount": 10,
+          "unit": "ml",
+          "note": "封鱼片",
+          "optional": false
+        },
+        {
+          "name": "玉米淀粉",
+          "name_en": "cornstarch",
+          "amount": 8,
+          "unit": "g",
+          "note": "抓鱼片上浆",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "砂锅",
+    "刀",
+    "砧板",
+    "碗",
+    "汤勺"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "大米淘净后加清水泡三十分钟，泡到米粒发白一捏就碎。",
+      "time_min": 32,
+      "heat": "无火",
+      "tip": "泡过的米煮起来省火，粥也更绵，别省这一步。",
+      "visual_cue": "米粒发白饱满，捏一下即碎"
+    },
+    {
+      "n": 2,
+      "text": "砂锅加两升清水和姜片，倒入泡好的大米大火煮开。",
+      "time_min": 8,
+      "heat": "大火",
+      "tip": "水要一次加足，中途添水粥就散不绵。",
+      "visual_cue": "水面翻滚，米粒上下翻动"
+    },
+    {
+      "n": 3,
+      "text": "转小火煮四十分钟，每十分钟顺一个方向搅一次防粘底。",
+      "time_min": 42,
+      "heat": "小火",
+      "tip": "只朝一个方向搅，米粒才容易开花出米油。",
+      "visual_cue": "米粒开花，粥面浮起米油"
+    },
+    {
+      "n": 4,
+      "text": "草鱼取净肉斜刀切半厘米薄片，挑掉细刺放进碗里。",
+      "time_min": 12,
+      "heat": "无火",
+      "tip": "鱼刺一定要挑干净，粥里吃出刺最麻烦。",
+      "visual_cue": "鱼片完整透光，无细刺残留"
+    },
+    {
+      "n": 5,
+      "text": "鱼片加盐、白胡椒粉和淀粉抓匀，最后淋花生油封住表面。",
+      "time_min": 10,
+      "heat": "无火",
+      "tip": "淋油封浆，鱼片下粥不散也不粘连，别省这一步。",
+      "visual_cue": "鱼片表面发亮，裹浆均匀"
+    },
+    {
+      "n": 6,
+      "text": "粥转中火微沸，鱼片一片片摊开下锅，煮两分钟至变白。",
+      "time_min": 3,
+      "heat": "中火",
+      "tip": "鱼片一片片下，整把倒会粘成一坨，别省这一步。",
+      "visual_cue": "鱼片通体雪白，粥体稠滑"
+    },
+    {
+      "n": 7,
+      "text": "加鱼露和盐调味，撒姜丝、葱花和香菜段，关火焖一分钟上桌。",
+      "time_min": 3,
+      "heat": "小火",
+      "tip": "香菜关火后撒，香气才不被煮散，别省这一步。",
+      "visual_cue": "粥面翠绿点缀，鱼片完整不碎"
+    }
+  ],
+  "tips": [
+    "大米先泡半小时，煮粥更省火也更绵。",
+    "搅粥只朝一个方向，米粒才容易开花。",
+    "鱼片用油封浆，下粥不散也不粘，别偷懒。",
+    "香菜关火后再撒，香气才留得住，别偷懒。"
+  ],
+  "common_mistakes": [
+    "粥不搅动，锅底结一层焦糊还带苦味。",
+    "鱼片没挑净刺，吃起来要小心卡喉，只能重做。",
+    "鱼片整把下锅，粘成团外熟里生，只能重做。",
+    "粥大滚时下鱼片，肉冲散还发柴，只能重做。"
+  ],
+  "substitutions": [
+    {
+      "original": "草鱼",
+      "substitute": "鲈鱼",
+      "ratio": "350克:350克",
+      "note": "刺少，更适合老人小孩，可放心替换。"
+    },
+    {
+      "original": "鱼露",
+      "substitute": "盐",
+      "ratio": "10毫升:4克",
+      "note": "咸度相近，鲜味略淡，可放心替换。"
+    }
+  ],
+  "variations": [
+    "加一小把干贝丝同煮，粥底更鲜甜，风味更足。",
+    "加两片姜黄同煮，颜色微黄更暖胃，风味更足。",
+    "出锅前打个蛋花，口感更滑更饱，风味更足。"
+  ],
+  "serving_suggestion": "趁热吃，鱼片嫩、粥底稠，配一碟酸菜或者普宁豆酱刚好解腻。",
+  "storage": "现煮现吃最好，冷藏不超过一天，复热须加少量水小火煮开并搅动防糊底。",
+  "nutrition_estimate": {
+    "basis": "按三人份估算",
+    "calories_kcal": 396,
+    "protein_g": 26,
+    "fat_g": 9,
+    "carbs_g": 55,
+    "sodium_mg": 700,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "fish",
+    "peanut"
+  ],
+  "diet_tags": [
+    "dairy-free",
+    "pescatarian"
+  ],
+  "food_safety_notes": [
+    "鱼片须煮至通体雪白不透明，淡水鱼绝不可生食，须彻底加热熟透；粥品冷藏不超过一天，复热须煮滚并搅匀。"
+  ],
+  "origin_note": "鱼片粥是潮汕粥铺的招牌，讲究粥底绵、鱼片嫩。米先泡开，砂锅小火熬四十分钟到米油浮面，鱼片薄切上浆后一片片下锅，两分钟就起。撒一把姜丝和香菜，粥清鲜不腥，鱼片滑得能抿开。",
+  "tags": [
+    "潮汕菜",
+    "粥",
+    "鱼片",
+    "砂锅"
+  ],
+  "related_ids": [
+    "chaoshan-caipu-zhou",
+    "chaoshan-haozi-zhou",
+    "chaoshan-zicai-yupian-tang"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}
