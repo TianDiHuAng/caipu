@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:13:25.303Z",
+  "generatedAt": "2026-11-29T04:19:08.924Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 659,
     "target": 3274,
-    "actual": 3082,
-    "coverage": 0.9413561392791692
+    "actual": 3090,
+    "coverage": 0.9437996334758705
   },
   "regions": {
     "cn": [
@@ -2323,7 +2323,7 @@
         "en": "Northwestern",
         "tier": "B",
         "target": 38,
-        "actual": 31,
+        "actual": 35,
         "cells": [
           {
             "category": "staple-noodle",
@@ -2398,8 +2398,13 @@
             "category": "main-vegetable",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 4,
+            "ids": [
+              "xibei-cu-liu-baicai",
+              "xibei-ganbian-doujiao",
+              "xibei-qincai-chao-xianggu",
+              "xibei-suan-ni-qiezi"
+            ]
           },
           {
             "category": "main-egg",
@@ -2427,7 +2432,7 @@
         "en": "Yunnan-Guizhou",
         "tier": "B",
         "target": 38,
-        "actual": 32,
+        "actual": 36,
         "cells": [
           {
             "category": "main-vegetable",
@@ -2495,8 +2500,13 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 4,
+            "ids": [
+              "yunguai-fanqie-chao-dan",
+              "yunguai-jiucai-chao-dan",
+              "yunguai-muer-chao-dan",
+              "yunguai-qingjiao-chao-dan"
+            ]
           },
           {
             "category": "main-tofu",
