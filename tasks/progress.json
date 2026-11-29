@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:38:32.527Z",
+  "generatedAt": "2026-11-29T06:00:16.762Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 659,
     "target": 3274,
-    "actual": 3146,
-    "coverage": 0.9609040928527794
+    "actual": 3154,
+    "coverage": 0.9633475870494808
   },
   "regions": {
     "cn": [
@@ -6135,7 +6135,7 @@
         "en": "Mediterranean",
         "tier": "B",
         "target": 38,
-        "actual": 34,
+        "actual": 35,
         "cells": [
           {
             "category": "salad",
@@ -6219,8 +6219,10 @@
             "category": "main-tofu",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 1,
+            "ids": [
+              "mediterranean-grilled-tofu-skewers"
+            ]
           },
           {
             "category": "cold-dish",
@@ -6879,7 +6881,7 @@
         "en": "Nordic",
         "tier": "B",
         "target": 38,
-        "actual": 29,
+        "actual": 31,
         "cells": [
           {
             "category": "main-seafood",
@@ -6947,15 +6949,19 @@
             "category": "main-vegetable",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 1,
+            "ids": [
+              "nordic-roasted-root-vegetables"
+            ]
           },
           {
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 1,
+            "ids": [
+              "nordic-eggs-dill"
+            ]
           },
           {
             "category": "main-meat",
@@ -6988,7 +6994,7 @@
         "en": "Eastern European",
         "tier": "B",
         "target": 38,
-        "actual": 28,
+        "actual": 29,
         "cells": [
           {
             "category": "soup",
@@ -7069,8 +7075,10 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 1,
+            "ids": [
+              "eastern-european-baked-eggs"
+            ]
           },
           {
             "category": "snack",
@@ -7459,7 +7467,7 @@
         "en": "Southern US",
         "tier": "B",
         "target": 38,
-        "actual": 30,
+        "actual": 32,
         "cells": [
           {
             "category": "main-poultry",
@@ -7530,15 +7538,19 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 1,
+            "ids": [
+              "southern-deviled-eggs"
+            ]
           },
           {
             "category": "main-tofu",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 1,
+            "ids": [
+              "southern-black-eyed-pea-tofu"
+            ]
           },
           {
             "category": "snack",
@@ -7593,7 +7605,7 @@
         "en": "Tex-Mex",
         "tier": "B",
         "target": 38,
-        "actual": 32,
+        "actual": 33,
         "cells": [
           {
             "category": "main-meat",
@@ -7670,8 +7682,10 @@
             "category": "main-tofu",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 1,
+            "ids": [
+              "tex-mex-tofu-tacos"
+            ]
           },
           {
             "category": "staple-rice",
@@ -8450,7 +8464,7 @@
         "en": "North African",
         "tier": "B",
         "target": 38,
-        "actual": 33,
+        "actual": 34,
         "cells": [
           {
             "category": "soup",
@@ -8528,8 +8542,10 @@
             "category": "main-tofu",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 1,
+            "ids": [
+              "moroccan-tofu-tagine"
+            ]
           },
           {
             "category": "main-meat",

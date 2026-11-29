@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "tex-mex-tofu-tacos",
+  "name": {
+    "zh": "墨西哥豆腐塔可",
+    "en": "Tex-Mex Tofu Tacos"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "tex-mex"
+  },
+  "category": [
+    "main-tofu"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 24,
+    "cook_min": 21,
+    "total_min": 45
+  },
+  "servings": 3,
+  "flavor": [
+    "spicy",
+    "savory",
+    "tangy"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "北豆腐",
+          "name_en": "firm tofu",
+          "amount": 450,
+          "unit": "g",
+          "note": "老豆腐压碎",
+          "optional": false
+        },
+        {
+          "name": "玉米饼",
+          "name_en": "corn tortilla",
+          "amount": 150,
+          "unit": "g",
+          "note": "六张小饼",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "洋葱",
+          "name_en": "onion",
+          "amount": 80,
+          "unit": "g",
+          "note": "切小丁",
+          "optional": false
+        },
+        {
+          "name": "青椒",
+          "name_en": "green bell pepper",
+          "amount": 80,
+          "unit": "g",
+          "note": "切小丁",
+          "optional": false
+        },
+        {
+          "name": "番茄",
+          "name_en": "tomato",
+          "amount": 100,
+          "unit": "g",
+          "note": "切丁去籽",
+          "optional": false
+        },
+        {
+          "name": "切达奶酪",
+          "name_en": "cheddar cheese",
+          "amount": 60,
+          "unit": "g",
+          "note": "擦丝",
+          "optional": false
+        },
+        {
+          "name": "香菜",
+          "name_en": "cilantro",
+          "amount": 10,
+          "unit": "g",
+          "note": "切碎",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 45,
+          "unit": "ml",
+          "note": "煎豆腐用",
+          "optional": false
+        },
+        {
+          "name": "孜然",
+          "name_en": "cumin",
+          "amount": 3,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "红椒粉",
+          "name_en": "paprika",
+          "amount": 3,
+          "unit": "g",
+          "note": "增色",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "青柠",
+          "name_en": "lime",
+          "amount": 30,
+          "unit": "g",
+          "note": "挤汁提酸",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "平底锅",
+    "刀",
+    "砧板",
+    "碗",
+    "压板"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "老豆腐用厨房纸包住，压上重物静置十五分钟挤出多余水分。",
+      "time_min": 17,
+      "heat": "无火",
+      "tip": "水分挤得越干，煎的时候越能吸住香料不出水。",
+      "visual_cue": "豆腐体积缩小，纸湿透"
+    },
+    {
+      "n": 2,
+      "text": "压好的豆腐用手掰成不规则小块，边缘粗糙比刀切更挂味。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "掰出的粗糙断面能挂住更多香料，别切太整齐。",
+      "visual_cue": "块状大小不一，断面毛糙"
+    },
+    {
+      "n": 3,
+      "text": "平底锅中火烧热植物油，豆腐块铺平煎五分钟到底面起金壳。",
+      "time_min": 7,
+      "heat": "中火",
+      "tip": "铺平别堆叠，堆起来只会互相压碎出不了脆边。",
+      "visual_cue": "底面金黄，边缘卷起微焦"
+    },
+    {
+      "n": 4,
+      "text": "翻面再煎三分钟，下洋葱丁和青椒丁一起炒到洋葱变透明。",
+      "time_min": 5,
+      "heat": "中火",
+      "tip": "蔬菜后下才能保持脆口，早下会炒成泥。",
+      "visual_cue": "洋葱透明，青椒颜色转深绿"
+    },
+    {
+      "n": 5,
+      "text": "撒孜然粉、甜椒粉和盐翻炒一分钟，让香料均匀裹住豆腐。",
+      "time_min": 2,
+      "heat": "中火",
+      "tip": "香料跟着油炒才出香，干撒只有干涩的香料味。",
+      "visual_cue": "豆腐块裹上红褐香料层"
+    },
+    {
+      "n": 6,
+      "text": "下番茄丁炒两分钟到微微出汁，关火挤入青柠汁拌匀。",
+      "time_min": 3,
+      "heat": "小火",
+      "tip": "青柠汁关火后再挤，久煮酸香会挥发掉。",
+      "visual_cue": "汁水微稠，酸香冲鼻很诱人"
+    },
+    {
+      "n": 7,
+      "text": "玉米饼干锅两面各烙二十秒，趁热铺上豆腐馅和切达奶酪丝。",
+      "time_min": 4,
+      "heat": "中火",
+      "tip": "饼要烙出焦斑才香，凉饼一卷就开裂。",
+      "visual_cue": "饼面起斑点，奶酪开始融化"
+    },
+    {
+      "n": 8,
+      "text": "撒香菜碎再对折，一人两张趁热吃，手上会滴汁才够味。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "香菜最后撒，热气一激香气最足也不变色。",
+      "visual_cue": "香菜翠绿，馅料饱满欲滴"
+    }
+  ],
+  "tips": [
+    "豆腐一定要压水，水分多就煎不出焦壳。",
+    "用手掰不用刀切，粗糙断面才挂得住香料。",
+    "香料跟着油炒一下，干撒只有生香料的干涩味。",
+    "青柠汁关火后再挤，酸香才留得住。"
+  ],
+  "common_mistakes": [
+    "豆腐不压水直接下锅，煎出来软塌出水。",
+    "堆叠着煎，豆腐互相压碎锅里全是渣。",
+    "香料和菜一起下，炒到最后只剩苦味。",
+    "饼提前烙好叠放，上桌已经回软发韧。"
+  ],
+  "substitutions": [
+    {
+      "original": "豆腐",
+      "substitute": "鹰嘴豆",
+      "ratio": "450克:400克",
+      "note": "压碎后口感更松散，需多煎两分钟。"
+    },
+    {
+      "original": "切达奶酪",
+      "substitute": "奶酪",
+      "ratio": "60克:60克",
+      "note": "风味更淡，拉丝稍弱。"
+    }
+  ],
+  "variations": [
+    "加一勺酸奶油，酸香能压住香料的燥感。",
+    "换成小米辣切碎同炒，辣度更直接也更冲。",
+    "加一勺烟熏甜椒粉，做出近似烤肉的香气。"
+  ],
+  "serving_suggestion": "一人两张饼现包现吃，配青柠角和一杯冰饮，作为轻食晚餐或素食墨西哥之夜的主菜。",
+  "storage": "馅料冷藏可放两天，饼单独密封；复热馅料用平底锅干炒恢复脆边，饼现烙现吃。",
+  "nutrition_estimate": {
+    "basis": "按三人份估算",
+    "calories_kcal": 486,
+    "protein_g": 22,
+    "fat_g": 26,
+    "carbs_g": 34,
+    "sodium_mg": 720,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "milk",
+    "soy"
+  ],
+  "diet_tags": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "food_safety_notes": [
+    "豆腐须煎至表面金黄、中心热透；含乳制品为过敏原，乳糖不耐者慎食；剩馅冷藏不超过两天并彻底复热。"
+  ],
+  "origin_note": "豆腐塔可是德州墨西哥餐里的素食新经典，靠香料把豆腐做出肉感。老豆腐压水后手掰成小块，中火煎出金脆边缘，洋葱青椒同炒，孜然与甜椒粉裹匀，番茄下锅收出微稠汁水，关火挤青柠提酸。趁热包进现烙的玉米饼，撒奶酪和香菜。",
+  "tags": [
+    "墨西哥菜",
+    "素菜",
+    "塔可",
+    "豆腐"
+  ],
+  "related_ids": [
+    "tex-mex-breakfast-tacos",
+    "tex-mex-migas"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}
