@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:00:28.192Z",
+  "generatedAt": "2026-11-29T05:12:06.237Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 659,
     "target": 3274,
-    "actual": 3123,
-    "coverage": 0.9538790470372633
+    "actual": 3130,
+    "coverage": 0.9560171044593769
   },
   "regions": {
     "cn": [
@@ -6123,16 +6123,18 @@
         "en": "Mediterranean",
         "tier": "B",
         "target": 38,
-        "actual": 27,
+        "actual": 34,
         "cells": [
           {
             "category": "salad",
             "kind": "core",
             "target": 6,
-            "actual": 4,
+            "actual": 6,
             "ids": [
               "mediterranean-fattoush",
+              "mediterranean-greek-lentil-salad",
               "mediterranean-greek-salad",
+              "mediterranean-millet-tabbouleh",
               "mediterranean-octopus-salad",
               "mediterranean-panzanella"
             ]
@@ -6141,23 +6143,26 @@
             "category": "main-seafood",
             "kind": "core",
             "target": 6,
-            "actual": 4,
+            "actual": 6,
             "ids": [
               "mediterranean-baked-cod",
+              "mediterranean-baked-sea-bass",
               "mediterranean-grilled-sardines",
               "mediterranean-grilled-squid",
-              "mediterranean-shrimp-saganaki"
+              "mediterranean-shrimp-saganaki",
+              "mediterranean-tuna-white-bean-stew"
             ]
           },
           {
             "category": "appetizer",
             "kind": "core",
             "target": 6,
-            "actual": 5,
+            "actual": 6,
             "ids": [
               "mediterranean-baba-ganoush",
               "mediterranean-feta-dip",
               "mediterranean-hummus",
+              "mediterranean-muhammara",
               "mediterranean-spanakopita",
               "mediterranean-tzatziki"
             ]
@@ -6166,11 +6171,12 @@
             "category": "main-vegetable",
             "kind": "core",
             "target": 6,
-            "actual": 4,
+            "actual": 5,
             "ids": [
               "mediterranean-briam",
               "mediterranean-ratatouille",
               "mediterranean-stuffed-eggplant",
+              "mediterranean-stuffed-peppers",
               "mediterranean-stuffed-zucchini"
             ]
           },
@@ -6178,9 +6184,10 @@
             "category": "sauce",
             "kind": "core",
             "target": 6,
-            "actual": 5,
+            "actual": 6,
             "ids": [
               "mediterranean-hummus",
+              "mediterranean-lemon-herb-dressing",
               "mediterranean-olive-tapenade",
               "mediterranean-skhug",
               "mediterranean-toum",
