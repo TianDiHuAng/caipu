@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "american-pumpkin-bread",
+  "name": {
+    "zh": "美式南瓜面包",
+    "en": "American Pumpkin Bread"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "american"
+  },
+  "category": [
+    "bakery"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 75,
+    "cook_min": 57,
+    "total_min": 132
+  },
+  "servings": 8,
+  "flavor": [
+    "sweet",
+    "fragrant",
+    "rich"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "南瓜",
+          "name_en": "pumpkin",
+          "amount": 400,
+          "unit": "g",
+          "note": "去皮切块蒸熟取泥",
+          "optional": false
+        },
+        {
+          "name": "面粉",
+          "name_en": "all-purpose flour",
+          "amount": 250,
+          "unit": "g",
+          "note": "中筋",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "鸡蛋",
+          "name_en": "egg",
+          "amount": 100,
+          "unit": "g",
+          "note": "约两个",
+          "optional": false
+        },
+        {
+          "name": "核桃",
+          "name_en": "walnut",
+          "amount": 50,
+          "unit": "g",
+          "note": "切碎",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "红糖",
+          "name_en": "brown sugar",
+          "amount": 100,
+          "unit": "g",
+          "note": "主甜味",
+          "optional": false
+        },
+        {
+          "name": "白糖",
+          "name_en": "sugar",
+          "amount": 40,
+          "unit": "g",
+          "note": "辅助上色",
+          "optional": false
+        },
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 80,
+          "unit": "ml",
+          "note": "无味油",
+          "optional": false
+        },
+        {
+          "name": "肉桂粉",
+          "name_en": "ground cinnamon",
+          "amount": 3,
+          "unit": "g",
+          "note": "增香",
+          "optional": false
+        },
+        {
+          "name": "泡打粉",
+          "name_en": "baking powder",
+          "amount": 6,
+          "unit": "g",
+          "note": "膨松",
+          "optional": false
+        },
+        {
+          "name": "小苏打",
+          "name_en": "baking soda",
+          "amount": 2,
+          "unit": "g",
+          "note": "膨松",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 3,
+          "unit": "g",
+          "note": "提味",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "烤箱",
+    "打蛋盆",
+    "刮刀",
+    "长条模",
+    "冷却架",
+    "蒸锅"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "南瓜去皮去籽切两厘米块，上蒸锅大火蒸十五分钟至能压成泥。",
+      "time_min": 20,
+      "heat": "大火",
+      "tip": "蒸到筷子一插就透，压泥才够细腻顺滑。",
+      "visual_cue": "南瓜块软塌，筷子一压即烂"
+    },
+    {
+      "n": 2,
+      "text": "蒸好的南瓜倒进滤网压成泥，静置十分钟沥掉多余水分称重。",
+      "time_min": 12,
+      "heat": "无火",
+      "tip": "水多了面糊变稀，成成品心会发黏发沉。",
+      "visual_cue": "南瓜泥厚稠不流动，勺挖能立"
+    },
+    {
+      "n": 3,
+      "text": "烤箱预热到一百七十五度，长条模内壁抹油并铺一张油纸。",
+      "time_min": 12,
+      "heat": "中火",
+      "tip": "铺纸留出两边提手，脱模一拉就完整出来。",
+      "visual_cue": "模具内壁油亮，纸边齐整"
+    },
+    {
+      "n": 4,
+      "text": "鸡蛋加红糖和白糖打散，打到糖基本化开、糊体略发白。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "这一步不用打发，把糖打化就行别过度搅拌。",
+      "visual_cue": "蛋糊浅褐顺滑，碗底没有糖粒"
+    },
+    {
+      "n": 5,
+      "text": "倒入南瓜泥和植物油，用刮刀搅拌到完全顺滑无颗粒。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "南瓜泥要一点点拌进，一次全倒容易分离。",
+      "visual_cue": "糊体橙亮顺滑，无油水分离"
+    },
+    {
+      "n": 6,
+      "text": "面粉、泡打粉、小苏打、肉桂粉和盐过筛加入，切拌到无干粉。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "切拌手法别画圈，搅拌过度口感会发韧。",
+      "visual_cue": "面糊浓稠光滑，能缓慢流动"
+    },
+    {
+      "n": 7,
+      "text": "拌入核桃碎，倒进长条模抹平表面，轻震两下排出气泡。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "表面抹平烤出来顶才整齐，不会裂成山脊。",
+      "visual_cue": "面糊表面平整，占模七分满"
+    },
+    {
+      "n": 8,
+      "text": "送入烤箱中下层烤五十五分钟，竹签插入中心拔出干净即熟。",
+      "time_min": 57,
+      "heat": "中火",
+      "tip": "四十五分钟时盖锡纸，防顶部烤得过深。",
+      "visual_cue": "表面深橙褐，裂纹细密均匀"
+    },
+    {
+      "n": 9,
+      "text": "出炉连模晾十分钟再脱模，放冷却架上彻底放凉后切片。",
+      "time_min": 15,
+      "heat": "无火",
+      "tip": "彻底凉透再切，热切会拉断面筋发黏粘刀。",
+      "visual_cue": "切片平整，切面湿润不塌"
+    }
+  ],
+  "tips": [
+    "南瓜蒸后沥水称重，水分多了成品发黏。",
+    "鸡蛋只把糖打化就行，不用打到打发。",
+    "面粉加入后切拌，画圈搅拌会起筋发韧。",
+    "出炉彻底凉透再切片，热切容易拉断。"
+  ],
+  "common_mistakes": [
+    "南瓜泥带水直接拌，烤完中间黏成一坨。",
+    "面糊反复搅拌，成品又硬又有嚼劲。",
+    "模具不铺纸，脱模时底部整片粘住。",
+    "热的时候就切片，切面全被压塌变形。"
+  ],
+  "substitutions": [
+    {
+      "original": "南瓜",
+      "substitute": "红薯",
+      "ratio": "400克:400克",
+      "note": "颜色更黄，甜度更高糖减二十克。"
+    },
+    {
+      "original": "核桃",
+      "substitute": "南瓜籽",
+      "ratio": "50克:50克",
+      "note": "口感更脆，香气更清。"
+    }
+  ],
+  "variations": [
+    "加一把葡萄干，酸甜层次更明显。",
+    "表面撒一层粗糖再烤，顶部带脆壳。",
+    "加一小勺姜粉和丁香粉，秋日香料味更足。"
+  ],
+  "serving_suggestion": "早餐切厚片配牛奶，下午配咖啡也好，抹一点黄油回烤更香。",
+  "storage": "常温密封可放三天，冷藏可放一周，切片冷冻可存一个月，回温或回烤后食用。",
+  "nutrition_estimate": {
+    "basis": "按八份估算",
+    "calories_kcal": 348,
+    "protein_g": 6,
+    "fat_g": 16,
+    "carbs_g": 44,
+    "sodium_mg": 280,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "egg",
+    "gluten",
+    "tree-nut"
+  ],
+  "diet_tags": [
+    "vegetarian",
+    "dairy-free"
+  ],
+  "food_safety_notes": [
+    "含鸡蛋的烘焙品须烤至中心竹签拔出无湿糊；成品常温密封不超过三天，含南瓜湿度高易霉，久存须冷藏。"
+  ],
+  "origin_note": "南瓜面包是美国秋天的固定节目，几乎每家咖啡馆十月都会上架。南瓜蒸软压泥，拌进红糖蛋糊和肉桂粉，烤到表面裂出细纹。切面橙黄湿润，香料味温和，抹黄油回烤两分钟最好吃。",
+  "tags": [
+    "美式菜",
+    "烘焙",
+    "南瓜",
+    "面包"
+  ],
+  "related_ids": [
+    "american-carrot-cake",
+    "american-banana-bread",
+    "american-zucchini-bread"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

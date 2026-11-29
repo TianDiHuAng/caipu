@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "american-breakfast-sandwich",
+  "name": {
+    "zh": "美式早餐三明治",
+    "en": "American Breakfast Sandwich"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "american"
+  },
+  "category": [
+    "breakfast"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 16,
+    "cook_min": 20,
+    "total_min": 36
+  },
+  "servings": 2,
+  "flavor": [
+    "savory",
+    "rich",
+    "smoky"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "鸡蛋",
+          "name_en": "egg",
+          "amount": 120,
+          "unit": "g",
+          "note": "约两个半，煎蛋用",
+          "optional": false
+        },
+        {
+          "name": "面包",
+          "name_en": "bread",
+          "amount": 120,
+          "unit": "g",
+          "note": "圆形餐包两个，横剖",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "培根",
+          "name_en": "bacon",
+          "amount": 60,
+          "unit": "g",
+          "note": "两片",
+          "optional": false
+        },
+        {
+          "name": "切达奶酪",
+          "name_en": "cheddar cheese",
+          "amount": 40,
+          "unit": "g",
+          "note": "两片",
+          "optional": false
+        },
+        {
+          "name": "番茄",
+          "name_en": "tomato",
+          "amount": 60,
+          "unit": "g",
+          "note": "切厚片",
+          "optional": false
+        },
+        {
+          "name": "生菜",
+          "name_en": "lettuce",
+          "amount": 30,
+          "unit": "g",
+          "note": "洗净沥干",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "黄油",
+          "name_en": "butter",
+          "amount": 15,
+          "unit": "g",
+          "note": "煎包用",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 2,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "黑胡椒",
+          "name_en": "black pepper",
+          "amount": 1,
+          "unit": "g",
+          "note": "现磨",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "平底锅",
+    "刀",
+    "砧板",
+    "锅铲",
+    "小碗"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "面包横剖成上下两半，切面朝上放在一边备用别提前抹黄油。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "先剖开再下锅煎，切面接触锅才够焦香。",
+      "visual_cue": "两半切面平整，厚度一致"
+    },
+    {
+      "n": 2,
+      "text": "平底锅小火加热，放培根慢慢煎五分钟至出油变脆后盛出。",
+      "time_min": 6,
+      "heat": "小火",
+      "tip": "冷锅下培根，油才逼得出来也煎得均匀。",
+      "visual_cue": "培根卷边深红，锅底一层油"
+    },
+    {
+      "n": 3,
+      "text": "用锅里的培根油把面包切面朝下煎两分钟至金黄微脆。",
+      "time_min": 3,
+      "heat": "小火",
+      "tip": "面包只要煎切面，边缘不用管免得太干。",
+      "visual_cue": "切面金黄平整，按下去有脆感"
+    },
+    {
+      "n": 4,
+      "text": "锅里补一点黄油，打入鸡蛋，小火煎三分钟至蛋白凝固。",
+      "time_min": 4,
+      "heat": "小火",
+      "tip": "蛋白定住以后才撒盐，蛋黄才不容易破。",
+      "visual_cue": "蛋白完全转白，蛋黄表面结薄膜"
+    },
+    {
+      "n": 5,
+      "text": "蛋黄上用铲尖轻戳一下，铺上切达奶酪片盖锅焖一分钟化开。",
+      "time_min": 2,
+      "heat": "小火",
+      "tip": "戳个小孔让热气散出，切达奶酪才不会鼓包。",
+      "visual_cue": "奶酪软塌流动，与蛋黄贴合"
+    },
+    {
+      "n": 6,
+      "text": "面包下半放生菜和番茄片，摆上培根和煎蛋，撒黑胡椒。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "生菜垫底隔一层，面包才不会被汁泡软。",
+      "visual_cue": "层次分明，配料不往外溢出"
+    },
+    {
+      "n": 7,
+      "text": "盖上上半片面包轻压两下，对半切开即刻上桌食用最香。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "刀要快、一次切到底，切面才整齐不散。",
+      "visual_cue": "切面平整分层，蛋黄微微流心"
+    }
+  ],
+  "tips": [
+    "面包只煎切面，整片煎会太干太硬。",
+    "培根冷锅小火慢煎，油逼得净也更脆。",
+    "蛋黄上戳一个小孔再焖，奶酪不鼓包。",
+    "生菜垫在最下层，隔开汁水防止面包变软。"
+  ],
+  "common_mistakes": [
+    "面包提前抹黄油，煎的时候糊底发黑。",
+    "大火煎蛋，边缘焦了蛋黄还是生的。",
+    "生菜铺在最上面，一压就全滑出去。",
+    "切的时候来回拉刀，层次全被压塌。"
+  ],
+  "substitutions": [
+    {
+      "original": "培根",
+      "substitute": "火腿片",
+      "ratio": "60克:60克",
+      "note": "咸度更低，盐可省略。"
+    },
+    {
+      "original": "切达奶酪",
+      "substitute": "马苏里拉奶酪",
+      "ratio": "40克:40克",
+      "note": "拉丝更强，风味更淡。"
+    }
+  ],
+  "variations": [
+    "加一片煎土豆饼，饱腹感直接翻倍。",
+    "把煎蛋换成松软的黄油炒蛋，口感更柔更润。",
+    "抹一勺蛋黄酱再夹，风味更浓更润。"
+  ],
+  "serving_suggestion": "趁热吃蛋黄还带流心，配一杯黑咖啡或者橙汁就是标准美式早餐。",
+  "storage": "建议现做现吃，冷藏不超过一天，复热须用平底锅小火两面各烘一分钟。",
+  "nutrition_estimate": {
+    "basis": "按两人份估算",
+    "calories_kcal": 486,
+    "protein_g": 24,
+    "fat_g": 30,
+    "carbs_g": 30,
+    "sodium_mg": 980,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "egg",
+    "gluten",
+    "milk"
+  ],
+  "diet_tags": [],
+  "food_safety_notes": [
+    "鸡蛋须煎至蛋白完全凝固、蛋黄中心受热熟透，老人儿童与孕妇建议煎至全熟；含猪肉培根须煎透，成品不宜隔夜反复加热，复热须彻底加热至滚热。"
+  ],
+  "origin_note": "早餐三明治是美国通勤族的日常，从街角餐车到连锁咖啡店都有。面包切面煎到焦脆，培根煎出油，鸡蛋上面盖一片奶酪焖化。生菜垫底隔开汁水，切开时蛋黄刚好流出来，一手拿着就能走。",
+  "tags": [
+    "美式菜",
+    "早餐",
+    "鸡蛋",
+    "三明治"
+  ],
+  "related_ids": [
+    "american-eggs-benedict",
+    "american-scrambled-eggs",
+    "american-hash-browns"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}
