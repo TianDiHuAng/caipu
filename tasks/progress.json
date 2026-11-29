@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:08:25.411Z",
+  "generatedAt": "2026-11-29T04:07:58.093Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 659,
     "target": 3274,
-    "actual": 3066,
-    "coverage": 0.9364691508857667
+    "actual": 3074,
+    "coverage": 0.938912645082468
   },
   "regions": {
     "cn": [
@@ -5230,7 +5230,7 @@
         "en": "Singaporean",
         "tier": "B",
         "target": 38,
-        "actual": 27,
+        "actual": 35,
         "cells": [
           {
             "category": "staple-rice",
@@ -5296,15 +5296,25 @@
             "category": "main-vegetable",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 4,
+            "ids": [
+              "singaporean-bean-sprouts-garlic",
+              "singaporean-garlic-eggplant",
+              "singaporean-steamed-ladyfinger",
+              "singaporean-stir-fried-kailan"
+            ]
           },
           {
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 0,
-            "ids": []
+            "actual": 4,
+            "ids": [
+              "singaporean-cabbage-egg",
+              "singaporean-corn-egg",
+              "singaporean-onion-omelette",
+              "singaporean-steamed-egg"
+            ]
           },
           {
             "category": "staple-noodle",
