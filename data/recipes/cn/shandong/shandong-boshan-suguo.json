@@ -1,0 +1,324 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "shandong-boshan-suguo",
+  "name": {
+    "zh": "博山酥锅",
+    "en": "Boshan Layered Vinegar Pot"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "shandong"
+  },
+  "category": [
+    "banquet"
+  ],
+  "difficulty": 3,
+  "time": {
+    "prep_min": 40,
+    "cook_min": 100,
+    "total_min": 140
+  },
+  "servings": 4,
+  "flavor": [
+    "savory",
+    "sour",
+    "fragrant",
+    "umami"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "五花肉",
+          "name_en": "pork belly",
+          "amount": 400,
+          "unit": "g",
+          "note": "切三厘米见方块",
+          "optional": false
+        },
+        {
+          "name": "带鱼",
+          "name_en": "hairtail fish",
+          "amount": 400,
+          "unit": "g",
+          "note": "去头尾斩六厘米段",
+          "optional": false
+        },
+        {
+          "name": "莲藕",
+          "name_en": "lotus root",
+          "amount": 300,
+          "unit": "g",
+          "note": "削皮切一厘米厚片",
+          "optional": false
+        },
+        {
+          "name": "大白菜",
+          "name_en": "napa cabbage",
+          "amount": 400,
+          "unit": "g",
+          "note": "掰大片留菜帮垫底",
+          "optional": false
+        },
+        {
+          "name": "北豆腐",
+          "name_en": "firm tofu",
+          "amount": 300,
+          "unit": "g",
+          "note": "切两厘米厚片",
+          "optional": false
+        },
+        {
+          "name": "海带",
+          "name_en": "kelp",
+          "amount": 200,
+          "unit": "g",
+          "note": "洗净打结备用",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 50,
+          "unit": "g",
+          "note": "切长段",
+          "optional": false
+        },
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 30,
+          "unit": "g",
+          "note": "切厚片",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 60,
+          "unit": "ml",
+          "note": "调底味",
+          "optional": false
+        },
+        {
+          "name": "老抽",
+          "name_en": "dark soy sauce",
+          "amount": 15,
+          "unit": "ml",
+          "note": "上色用",
+          "optional": false
+        },
+        {
+          "name": "米醋",
+          "name_en": "rice vinegar",
+          "amount": 120,
+          "unit": "ml",
+          "note": "酥锅的酸香来源",
+          "optional": false
+        },
+        {
+          "name": "料酒",
+          "name_en": "cooking wine",
+          "amount": 50,
+          "unit": "ml",
+          "note": "去腥",
+          "optional": false
+        },
+        {
+          "name": "白糖",
+          "name_en": "sugar",
+          "amount": 60,
+          "unit": "g",
+          "note": "中和酸味",
+          "optional": false
+        },
+        {
+          "name": "八角",
+          "name_en": "star anise",
+          "amount": 2,
+          "unit": "piece",
+          "note": "拍裂出香",
+          "optional": false
+        },
+        {
+          "name": "花生油",
+          "name_en": "peanut oil",
+          "amount": 100,
+          "unit": "ml",
+          "note": "煎带鱼与豆腐",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 6,
+          "unit": "g",
+          "note": "按汤汁咸度微调",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "砂锅",
+    "炒锅",
+    "刀",
+    "砧板",
+    "漏勺"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "五花肉整块冷水下锅，加一半葱段和姜片，中火煮十二分钟逼出血沫，捞出用温水冲净再切成三厘米块。",
+      "time_min": 10,
+      "heat": "中火",
+      "tip": "肉块先整块焯再切，形状更挺括不易散，焯水浮沫要撇干净。",
+      "visual_cue": "水面浮起灰褐浮沫，筷子能轻松插透肉皮"
+    },
+    {
+      "n": 2,
+      "text": "带鱼段用厨房纸吸干表面水分，花生油烧到六成热逐段下锅，两面煎到浅金黄捞出沥油。",
+      "time_min": 12,
+      "heat": "中火",
+      "tip": "带鱼一定要吸干水再下锅，带着水下油锅会炸得满灶台都是。",
+      "visual_cue": "鱼段两面泛浅金色，边缘微微卷起"
+    },
+    {
+      "n": 3,
+      "text": "豆腐厚片下同一锅油煎到两面起薄壳，藕削皮切厚片，海带结清水反复搓洗两遍去掉沙粒。",
+      "time_min": 10,
+      "heat": "中小火",
+      "tip": "豆腐煎出硬壳再炖才不碎，海带结要把结缝里的沙彻底冲掉。",
+      "visual_cue": "豆腐表面结成淡黄薄壳，按压有弹性"
+    },
+    {
+      "n": 4,
+      "text": "大白菜掰成巴掌大的片，菜帮和菜叶分开码放，砂锅底部先铺一层白菜帮垫住防止糊底。",
+      "time_min": 8,
+      "heat": "无火",
+      "tip": "菜帮垫底能托住上面的肉和鱼，炖久了也不粘锅底。",
+      "visual_cue": "砂锅底部铺满一层厚菜帮，看不到锅底"
+    },
+    {
+      "n": 5,
+      "text": "依次把五花肉、煎带鱼、藕片、豆腐片、海带结一层层码进砂锅，每层之间夹几片白菜叶。",
+      "time_min": 8,
+      "heat": "无火",
+      "tip": "码得紧实一点，层与层之间留缝会让汤汁下渗不均。",
+      "visual_cue": "各层食材码放整齐，砂锅口沿留两指空隙"
+    },
+    {
+      "n": 6,
+      "text": "生抽、老抽、米醋、料酒、白糖、盐和八角在小碗里搅匀，顺着砂锅边缘慢慢淋进去。",
+      "time_min": 6,
+      "heat": "无火",
+      "tip": "汁从边上淋不要直接浇在食材上，免得把码好的层冲散。",
+      "visual_cue": "汤汁沿锅壁渗到底部，液面到食材三分之一高"
+    },
+    {
+      "n": 7,
+      "text": "砂锅坐大火烧到锅边冒白汽，转最小火盖严盖子焖六十分钟，中途不要掀盖也不用加水。",
+      "time_min": 60,
+      "heat": "小火",
+      "tip": "全程小火慢焖，白菜自身出水足够，中途加水会把酸香冲淡。",
+      "visual_cue": "锅盖边缘持续冒细白汽，室内满是醋香"
+    },
+    {
+      "n": 8,
+      "text": "关火后不开盖让砂锅自然晾到温热，靠余温把汤汁再收回食材里，吃前重新加热到滚。",
+      "time_min": 20,
+      "heat": "无火",
+      "tip": "关火焖这一小时是酥锅入味的关键，急着吃味道只在表面。",
+      "visual_cue": "锅体温度降到不烫手，汤汁明显变稠挂勺"
+    }
+  ],
+  "tips": [
+    "米醋的用量决定酥锅的骨相，酸香要能压住油腻又不能刺鼻，按四份量给一百二十毫升比较稳。",
+    "砂锅一定要垫足白菜帮，全程小火，锅底干烧一次整锅就带焦苦味救不回来。",
+    "食材码放按耐煮程度从下往上排，肉和藕在下、豆腐和带鱼在上，成品才不会全糊成一层。"
+  ],
+  "common_mistakes": [
+    "带鱼不吸干水就下油锅，油花四溅还煎不出完整鱼皮，鱼段一翻就碎成小块。",
+    "用大火猛炖，锅底白菜帮先焦糊，整锅汤汁带上焦苦味，酸香全被盖住。",
+    "中途嫌干加水，汤汁被稀释，酸味变淡肉也不酥，只能靠收汁勉强补救。"
+  ],
+  "substitutions": [
+    {
+      "original": "带鱼",
+      "substitute": "小黄鱼",
+      "ratio": "400克:400克",
+      "note": "同样先煎定型，肉质更细嫩但腥味略轻。"
+    },
+    {
+      "original": "米醋",
+      "substitute": "陈醋",
+      "ratio": "120毫升:100毫升",
+      "note": "陈醋颜色深香气厚，用量要减两成避免过酸。"
+    },
+    {
+      "original": "五花肉",
+      "substitute": "猪前腿肉",
+      "ratio": "400克:400克",
+      "note": "脂肪少一些，成品清爽但酥润感下降。"
+    }
+  ],
+  "variations": [
+    "加几只泡发的干香菇同焖，菌香混进酸汤里层次更足，香菇要放在藕片上一层。",
+    "喜辣的人可以在调料里加三只干辣椒，辣味只在回味里出现，不影响酸香主体。",
+    "把带鱼换成炸过的藕盒或豆腐泡，做成全素的酥锅，酸香一样成立但少了鱼鲜。"
+  ],
+  "serving_suggestion": "砂锅原锅端上桌，配一碗白米饭或刚出锅的馒头，汤汁浇饭最香，凉透后当冷盘切块也别有风味。",
+  "storage": "连汤汁一起冷藏可放五天，每次取用干净勺子，复热时小火加热到滚，反复冻融会让藕片发绵失去脆感。",
+  "nutrition_estimate": {
+    "basis": "按四人份估算",
+    "calories_kcal": 486,
+    "protein_g": 26,
+    "fat_g": 32,
+    "carbs_g": 22,
+    "sodium_mg": 1180,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "fish",
+    "gluten",
+    "peanut",
+    "soy"
+  ],
+  "diet_tags": [
+    "dairy-free"
+  ],
+  "food_safety_notes": [
+    "砂锅从火上取下时锅体极烫，要垫厚布或木垫再端，避免直接接触台面炸裂。",
+    "带鱼务必煎透炖足，鱼肉中心要完全变白不透明，生鱼段易带寄生虫风险。"
+  ],
+  "origin_note": "酥锅是淄博博山一带过年的当家菜，讲究一层一层码进砂锅、靠醋和糖在慢火里把骨头都焖酥。过去没有冰箱，人们把肉、鱼、藕、豆腐、海带全塞进一口砂锅，用大量醋和盐当天然防腐，凉透后能吃上一整个正月。如今酥锅成了宴席上的开席冷盘，酸香开胃，越放越入味。",
+  "tags": [
+    "鲁菜",
+    "宴席菜",
+    "砂锅菜",
+    "酸香",
+    "博山"
+  ],
+  "related_ids": [
+    "shandong-boshan-zharou",
+    "shandong-hongshao-tijin"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

@@ -1,0 +1,274 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "hakka-hongmen-rou",
+  "name": {
+    "zh": "客家红焖肉",
+    "en": "Hakka Braised Pork Belly"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "hakka"
+  },
+  "category": [
+    "banquet"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 20,
+    "cook_min": 85,
+    "total_min": 105
+  },
+  "servings": 4,
+  "flavor": [
+    "savory",
+    "rich",
+    "umami",
+    "sweet"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "五花肉",
+          "name_en": "pork belly",
+          "amount": 800,
+          "unit": "g",
+          "note": "切四厘米方块",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "大蒜",
+          "name_en": "garlic",
+          "amount": 30,
+          "unit": "g",
+          "note": "整瓣拍扁",
+          "optional": false
+        },
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 20,
+          "unit": "g",
+          "note": "切厚片",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "腐乳",
+          "name_en": "fermented tofu",
+          "amount": 40,
+          "unit": "g",
+          "note": "压成泥带汁",
+          "optional": false
+        },
+        {
+          "name": "米酒",
+          "name_en": "rice wine",
+          "amount": 60,
+          "unit": "ml",
+          "note": "客家米酒更香",
+          "optional": false
+        },
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 40,
+          "unit": "ml",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "老抽",
+          "name_en": "dark soy sauce",
+          "amount": 10,
+          "unit": "ml",
+          "note": "上色",
+          "optional": false
+        },
+        {
+          "name": "冰糖",
+          "name_en": "rock sugar",
+          "amount": 30,
+          "unit": "g",
+          "note": "炒糖色",
+          "optional": false
+        },
+        {
+          "name": "八角",
+          "name_en": "star anise",
+          "amount": 2,
+          "unit": "piece",
+          "note": "整颗",
+          "optional": false
+        },
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 20,
+          "unit": "ml",
+          "note": "炒糖色用",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "最后校味",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "砂锅",
+    "炒锅",
+    "刀",
+    "砧板",
+    "漏勺"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "五花肉切四厘米见方的块，冷水下锅加两片姜，中火煮开后再煮六分钟撇净浮沫，捞出用温水冲洗干净控干。",
+      "time_min": 10,
+      "heat": "中火",
+      "tip": "肉块要控干水再下锅炒糖色，带水下锅糖色会溅得满灶台都是。",
+      "visual_cue": "肉块表面灰白紧实，锅面浮起一层油沫"
+    },
+    {
+      "n": 2,
+      "text": "蒜整瓣拍扁去皮，姜切厚片，南乳连汁用勺子压成细泥，米酒、生抽、老抽在小碗里先兑匀备用。",
+      "time_min": 5,
+      "heat": "无火",
+      "tip": "液体调料先兑匀再下锅，分次倒容易让咸淡不均。",
+      "visual_cue": "南乳成顺滑红褐泥状，调料碗中液体混匀"
+    },
+    {
+      "n": 3,
+      "text": "炒锅烧热下植物油和冰糖，小火慢慢搅到糖化开并转成枣红色起小泡，立刻倒入五花肉大火翻炒上色。",
+      "time_min": 8,
+      "heat": "小火",
+      "tip": "糖色从枣红到发黑只有几秒，看到密集小泡就要马上下肉。",
+      "visual_cue": "糖浆呈枣红色并冒细密小泡，肉块通体泛红亮"
+    },
+    {
+      "n": 4,
+      "text": "下蒜瓣、姜片和八角炒出香味，加南乳泥翻匀，沿锅边淋米酒和调料汁，翻炒到每块肉都裹满酱色。",
+      "time_min": 8,
+      "heat": "中火",
+      "tip": "南乳下锅后要快速翻动，它含糖容易粘锅发黑。",
+      "visual_cue": "肉块表面油亮酱色，锅底酱汁黏稠起泡"
+    },
+    {
+      "n": 5,
+      "text": "全部倒进砂锅，加开水到刚好没过肉面，大火烧开后转最小火盖严盖子焖六十分钟，中途翻动两次。",
+      "time_min": 60,
+      "heat": "小火",
+      "tip": "必须加开水，冷水会让肉纤维骤然收紧，焖再久也发柴。",
+      "visual_cue": "汤面只微微冒泡，筷子能插透肉皮"
+    },
+    {
+      "n": 6,
+      "text": "开盖转中大火收汁，边收边用勺把汤汁浇在肉上，收到汤汁浓稠挂勺、肉块油亮发红时尝味补盐。",
+      "time_min": 10,
+      "heat": "中火",
+      "tip": "收汁要不断浇淋，只靠翻动容易把肉块翻散。",
+      "visual_cue": "汤汁挂勺成线，肉块表面亮得能反光"
+    },
+    {
+      "n": 7,
+      "text": "关火后静置两分钟让油浮起，用勺撇掉表面多余油脂，连汁一起装深盘上桌。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "撇掉浮油不是浪费，留着会让整盘菜入口发腻。",
+      "visual_cue": "表面浮油被撇净，酱汁透明红亮"
+    }
+  ],
+  "tips": [
+    "五花肉挑三层分明、肥瘦各半的，太瘦焖完发干，全靠肥肉出油才有那股润。",
+    "南乳本身很咸，生抽和盐都要减量，先尝汤汁再决定加不加。",
+    "砂锅焖比铁锅稳，受热均匀肉不粘底，赶时间用高压锅上汽后二十分钟也行。"
+  ],
+  "common_mistakes": [
+    "糖色炒到发黑才下肉，整锅带明显焦苦味，加多少糖都盖不住。",
+    "中途加冷水，肉块骤缩变硬，焖足一小时仍然嚼不动。",
+    "大火收汁时走开，汤汁烧干粘锅，肉块表面糊成一层黑壳。"
+  ],
+  "substitutions": [
+    {
+      "original": "米酒",
+      "substitute": "绍兴酒",
+      "ratio": "60毫升:55毫升",
+      "note": "香气更醇厚，甜度略高，冰糖可以减少五克。"
+    },
+    {
+      "original": "南乳",
+      "substitute": "红腐乳",
+      "ratio": "40克:45克",
+      "note": "颜色更红亮，咸度略低，盐可稍加一点。"
+    },
+    {
+      "original": "五花肉",
+      "substitute": "猪前腿肉",
+      "ratio": "800克:800克",
+      "note": "脂肪少更清爽，但需缩短焖制时间以免发柴。"
+    }
+  ],
+  "variations": [
+    "加一把泡发的干鱿鱼同焖，海味渗进肉里，是沿海客家村的常见做法。",
+    "把一半米酒换成客家黄酒，酒香更浓回甘更长，适合冬天做来暖身。",
+    "焖到一半加几块炸过的芋头，芋头吸饱肉汁，软糯得比肉还抢手。"
+  ],
+  "serving_suggestion": "整锅端上桌配白米饭，汤汁浇饭最下饭，宴席上配一碟清炒时蔬和一碗咸菜汤解腻。",
+  "storage": "连汁冷藏可放四天，冷冻一个月；复热时加两勺水小火慢煮，隔水蒸十五分钟口感更接近现做。",
+  "nutrition_estimate": {
+    "basis": "按四人份估算",
+    "calories_kcal": 726,
+    "protein_g": 28,
+    "fat_g": 58,
+    "carbs_g": 16,
+    "sodium_mg": 1240,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "gluten",
+    "soy"
+  ],
+  "diet_tags": [
+    "dairy-free"
+  ],
+  "food_safety_notes": [
+    "炒糖色和收汁时油温很高，糖浆溅到皮肤会造成烫伤，操作时保持距离并备好锅盖遮挡。",
+    "五花肉须焖到中心完全熟透，大块猪肉中心温度不足存在寄生虫与细菌风险。"
+  ],
+  "origin_note": "客家红焖肉是客家人逢年过节和婚宴上的硬菜，讲究一块肉能看出三层肥瘦。客家聚居的山区潮湿，南乳与米酒既能去腥又能防腐，慢火焖到油脂化开、酱汁裹住肉块，端上桌红亮油润。旧时只有摆酒才吃得到，如今成了客家菜馆里最能代表待客诚意的一道。",
+  "tags": [
+    "客家菜",
+    "宴席菜",
+    "五花肉",
+    "南乳",
+    "砂锅"
+  ],
+  "related_ids": [
+    "hakka-meicai-kourou",
+    "hakka-huangjiu-ji"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

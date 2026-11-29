@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "hongkong-yuanyang",
+  "name": {
+    "zh": "港式鸳鸯",
+    "en": "Hong Kong Yuanyang Coffee Tea"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "hongkong"
+  },
+  "category": [
+    "drink"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 10,
+    "cook_min": 15,
+    "total_min": 25
+  },
+  "servings": 2,
+  "flavor": [
+    "sweet",
+    "bitter",
+    "fragrant",
+    "rich"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "红茶",
+          "name_en": "black tea",
+          "amount": 12,
+          "unit": "g",
+          "note": "粗拼配茶碎更出味",
+          "optional": false
+        },
+        {
+          "name": "咖啡",
+          "name_en": "coffee",
+          "amount": 24,
+          "unit": "g",
+          "note": "中深焙细研磨",
+          "optional": false
+        },
+        {
+          "name": "炼乳",
+          "name_en": "condensed milk",
+          "amount": 100,
+          "unit": "g",
+          "note": "甜度与奶香来源",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "白糖",
+          "name_en": "sugar",
+          "amount": 20,
+          "unit": "g",
+          "note": "按口味增减",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "茶壶",
+    "咖啡壶",
+    "滤网",
+    "量杯",
+    "马克杯"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "红茶装进滤网放进茶壶，冲入三百毫升刚烧开的滚水，盖上盖子焖五分钟让茶味完全析出。",
+      "time_min": 5,
+      "heat": "无火",
+      "tip": "水必须是滚开的，温度不够茶香出不来，只会剩下涩口的单宁。",
+      "visual_cue": "茶汤呈深红褐色，掀盖有明显麦芽茶香"
+    },
+    {
+      "n": 2,
+      "text": "咖啡粉倒进咖啡壶，用九十度左右的热水缓缓注入两百四十毫升，静置四分钟后轻轻压滤出咖啡液。",
+      "time_min": 5,
+      "heat": "无火",
+      "tip": "咖啡粉磨得细一点味道更浓，鸳鸯要压得住茶味才立得住。",
+      "visual_cue": "咖啡液黑亮浓稠，表面浮一层浅褐油脂"
+    },
+    {
+      "n": 3,
+      "text": "把红茶汤和咖啡液按三比二的比例兑进马克杯，加入炼乳和白糖搅到完全化开，尝味后微调甜度。",
+      "time_min": 5,
+      "heat": "无火",
+      "tip": "茶多咖啡少是港式标准比例，咖啡一多就把茶香整个压掉。",
+      "visual_cue": "液体呈深奶茶色，杯壁不留未化的炼乳沉淀"
+    },
+    {
+      "n": 4,
+      "text": "把兑好的鸳鸯在两个杯子间来回倾倒六次，撞击出细密奶泡，趁热上桌或加冰块做成冻鸳鸯。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "来回倒这几下就是茶餐厅说的撞茶，能让奶和茶彻底融合不分层。",
+      "visual_cue": "表面浮一层均匀细泡，倾倒时液流顺滑不断"
+    }
+  ],
+  "tips": [
+    "茶要浓、咖啡要厚，两者都偏重口才撑得住炼乳的甜，清淡的豆子做出来只有奶味。",
+    "炼乳既有甜味又有奶香，用它就不必再加牛奶，全程不加一滴水稀释才够醇。",
+    "冻饮版本要用浓一倍的比例兑，冰块融化后甜度和厚度才不会被冲淡。"
+  ],
+  "common_mistakes": [
+    "用温水泡茶，茶香寡淡只剩涩味，加了炼乳也像糖水。",
+    "咖啡和茶按一比一兑，咖啡的苦整个盖住茶香，喝不出鸳鸯的层次。",
+    "炼乳最后才倒进去不搅匀，第一口极甜、喝到底又发苦发涩。"
+  ],
+  "substitutions": [
+    {
+      "original": "炼乳",
+      "substitute": "牛奶",
+      "ratio": "60克:100毫升",
+      "note": "奶香清爽但甜度不足，白糖要加到三十五克左右。"
+    },
+    {
+      "original": "咖啡",
+      "substitute": "速溶咖啡粉",
+      "ratio": "20克:12克",
+      "note": "方便快捷，但厚度和回甘都弱于现磨咖啡液。"
+    },
+    {
+      "original": "红茶",
+      "substitute": "锡兰红茶包",
+      "ratio": "10克:2包",
+      "note": "风味更清亮，茶味稍薄，需延长焖泡到七分钟。"
+    }
+  ],
+  "variations": [
+    "加一小勺可可粉一起搅匀，做成带巧克力尾韵的鸳鸯，年轻人更爱这一口。",
+    "把炼乳减半换成淡奶，甜度降下来，茶和咖啡的本味更清楚。",
+    "热饮改为隔冰摇匀的冻鸳鸯，杯壁挂满奶泡，夏天配菠萝包是标配。"
+  ],
+  "serving_suggestion": "热饮装厚壁马克杯，配一只刚出炉的菠萝包或蛋挞当下午茶；冻饮装高杯加满冰，用吸管喝到底都够浓。",
+  "storage": "现调现喝风味最好，冷藏不超过一天，复热用小火加热到温热，煮沸会让奶味发闷、咖啡变酸。",
+  "nutrition_estimate": {
+    "basis": "按两杯估算",
+    "calories_kcal": 196,
+    "protein_g": 5,
+    "fat_g": 6,
+    "carbs_g": 30,
+    "sodium_mg": 78,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "milk"
+  ],
+  "diet_tags": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "food_safety_notes": [
+    "冲茶与冲咖啡都用接近沸腾的热水，倾倒时杯口朝外并避开手部，避免烫伤。",
+    "咖啡因含量较高，一杯约含一百五十毫克，睡前六小时不宜饮用，孕妇与儿童要减量。"
+  ],
+  "origin_note": "鸳鸯是香港茶餐厅的招牌，据说是早年码头工人既想喝咖啡又舍不得奶茶，索性把两样兑在一起，一浓一滑像极了成对的鸳鸯，名字就这么叫开了。港式做法讲究茶三咖啡二的黄金比例，再靠炼乳把两股苦味收成一股顺滑，最后从高处来回撞出奶泡。如今它是茶餐厅里点单率最高的热饮之一。",
+  "tags": [
+    "港式",
+    "饮品",
+    "咖啡",
+    "红茶",
+    "茶餐厅"
+  ],
+  "related_ids": [
+    "hongkong-iced-lemon-tea",
+    "mongolian-milk-tea"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}
