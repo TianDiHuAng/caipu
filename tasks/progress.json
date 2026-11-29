@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:02:44.099Z",
+  "generatedAt": "2026-11-29T16:16:21.029Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 660,
     "target": 3274,
-    "actual": 3202,
-    "coverage": 0.9780085522296884
+    "actual": 3210,
+    "coverage": 0.9804520464263897
   },
   "regions": {
     "cn": [
@@ -1025,7 +1025,7 @@
         "en": "Zhejiang",
         "tier": "A",
         "target": 107,
-        "actual": 107,
+        "actual": 109,
         "cells": [
           {
             "category": "main-seafood",
@@ -1094,7 +1094,7 @@
             "category": "staple-rice",
             "kind": "core",
             "target": 15,
-            "actual": 12,
+            "actual": 13,
             "ids": [
               "jiaxing-zongzi",
               "ningbo-xiechao-niangao",
@@ -1106,6 +1106,7 @@
               "zhejiang-hongzao-nuomifan",
               "zhejiang-meigancai-chaofan",
               "zhejiang-paigu-fan",
+              "zhejiang-xianrou-caifan",
               "zhejiang-xianrou-wandou-fan",
               "zhejiang-xianrou-zongzi"
             ]
@@ -1181,8 +1182,9 @@
             "category": "staple-noodle",
             "kind": "ext",
             "target": 8,
-            "actual": 5,
+            "actual": 6,
             "ids": [
+              "pianerchuan",
               "zhejiang-congyou-bamian",
               "zhejiang-dongyang-womian",
               "zhejiang-pianerchuan",
@@ -2233,7 +2235,7 @@
         "en": "Northeastern",
         "tier": "B",
         "target": 38,
-        "actual": 40,
+        "actual": 41,
         "cells": [
           {
             "category": "main-vegetable",
@@ -2305,9 +2307,10 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
-              "dongbei-chive-egg-pancake"
+              "dongbei-chive-egg-pancake",
+              "dongbei-jidan-menzi"
             ]
           },
           {
@@ -2480,7 +2483,7 @@
         "en": "Yunnan-Guizhou",
         "tier": "B",
         "target": 38,
-        "actual": 38,
+        "actual": 39,
         "cells": [
           {
             "category": "main-vegetable",
@@ -2562,9 +2565,10 @@
             "category": "main-tofu",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
-              "yunguai-doufu-tang"
+              "yunguai-doufu-tang",
+              "yunnan-baojiang-doufu"
             ]
           },
           {
@@ -3019,7 +3023,7 @@
         "en": "Hong Kong-Macau",
         "tier": "B",
         "target": 38,
-        "actual": 33,
+        "actual": 34,
         "cells": [
           {
             "category": "main-seafood",
@@ -3065,10 +3069,11 @@
             "category": "dessert",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
               "hongkong-hongdou-shami",
               "hongkong-mango-pudding",
+              "hongkong-red-bean-ice",
               "hongkong-yangzhi-ganlu"
             ]
           },
@@ -3142,7 +3147,7 @@
         "en": "Xinjiang",
         "tier": "B",
         "target": 38,
-        "actual": 28,
+        "actual": 29,
         "cells": [
           {
             "category": "main-meat",
@@ -3221,8 +3226,9 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
+              "xinjiang-cumin-egg",
               "xinjiang-yangcong-chaodan"
             ]
           },
@@ -4944,7 +4950,7 @@
         "en": "Vietnamese",
         "tier": "B",
         "target": 38,
-        "actual": 35,
+        "actual": 37,
         "cells": [
           {
             "category": "soup",
@@ -5013,17 +5019,19 @@
             "category": "main-vegetable",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
-              "vietnamese-rau-muong-xao"
+              "vietnamese-rau-muong-xao",
+              "vietnamese-water-spinach"
             ]
           },
           {
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
+              "vietnamese-tomato-egg",
               "vietnamese-trung-chien"
             ]
           },

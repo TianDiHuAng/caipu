@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "zhejiang-xianrou-caifan",
+  "name": {
+    "zh": "浙江咸肉菜饭",
+    "en": "Zhejiang Salted Pork and Greens Rice"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "zhejiang"
+  },
+  "category": [
+    "staple-rice"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 26,
+    "cook_min": 42,
+    "total_min": 68
+  },
+  "servings": 3,
+  "flavor": [
+    "salty",
+    "umami",
+    "fragrant",
+    "light"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "大米",
+          "name_en": "rice",
+          "amount": 300,
+          "unit": "g",
+          "note": "淘洗后浸泡二十分钟",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "咸肉",
+          "name_en": "salt-cured pork belly",
+          "amount": 120,
+          "unit": "g",
+          "note": "切小丁，温水泡十分钟去咸",
+          "optional": false
+        },
+        {
+          "name": "雪菜",
+          "name_en": "pickled potherb mustard",
+          "amount": 250,
+          "unit": "g",
+          "note": "挤干切细末",
+          "optional": false
+        },
+        {
+          "name": "香菇",
+          "name_en": "shiitake mushroom",
+          "amount": 80,
+          "unit": "g",
+          "note": "切小丁",
+          "optional": false
+        },
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 20,
+          "unit": "g",
+          "note": "切葱花",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "花生油",
+          "name_en": "peanut oil",
+          "amount": 20,
+          "unit": "ml",
+          "note": "煸咸肉",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 3,
+          "unit": "g",
+          "note": "按咸肉咸度调整",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "提香",
+          "optional": false
+        },
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 420,
+          "unit": "ml",
+          "note": "焖饭",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "砂锅",
+    "平底锅",
+    "木铲",
+    "刀",
+    "砧板"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "大米淘洗两遍后用清水泡二十分钟，捞出沥干；咸肉丁用温水泡十分钟，沥干备用。",
+      "time_min": 22,
+      "heat": "无火",
+      "tip": "咸肉泡水去掉多余盐分，后面调味才好控制。",
+      "visual_cue": "米粒发白略涨、咸肉丁颜色变浅"
+    },
+    {
+      "n": 2,
+      "text": "平底锅倒花生油烧热，下咸肉丁小火煸到出油、边缘微焦，盛出留油待用。",
+      "time_min": 7,
+      "heat": "小火",
+      "tip": "咸肉要小火煸出油，饭才有那股咸肉香，火大只会焦边不发香。",
+      "visual_cue": "咸肉丁卷边微黄、锅底汪出一层清油"
+    },
+    {
+      "n": 3,
+      "text": "原锅下香菇丁炒软，再放雪菜末炒到水汽散尽、菜香透出，撒白胡椒拌匀。",
+      "time_min": 5,
+      "heat": "中火",
+      "tip": "雪菜必须炒干水汽，不然焖出来的饭发酸。",
+      "visual_cue": "雪菜由鲜绿转深绿、锅底不见水"
+    },
+    {
+      "n": 4,
+      "text": "大米倒进砂锅，加入炒好的咸肉、雪菜与香菇，放盐，倒清水搅匀摊平。",
+      "time_min": 4,
+      "heat": "中火",
+      "tip": "水面高过米一指半，砂锅吃水比电饭锅多一点。",
+      "visual_cue": "料与米拌匀、水面平整无起伏"
+    },
+    {
+      "n": 5,
+      "text": "大火烧开后转最小火，盖盖焖十八分钟，中途转动砂锅让受热均匀，别开盖。",
+      "time_min": 19,
+      "heat": "小火",
+      "tip": "砂锅底薄，转锅是为了不让一边先焦。",
+      "visual_cue": "锅边冒出细密白汽、闻得到咸肉香"
+    },
+    {
+      "n": 6,
+      "text": "关火再焖八分钟，开盖撒葱花，用木铲从锅底翻松，连锅巴一起盛碗。",
+      "time_min": 9,
+      "heat": "无火",
+      "tip": "关火焖的那几分钟，米芯才真正走透。",
+      "visual_cue": "米粒油亮分明、锅底结一层浅黄锅巴"
+    }
+  ],
+  "tips": [
+    "咸肉与雪菜本身带咸，盐先少放，尝过再加。",
+    "雪菜换成上海青也行，切碎先炒断生再下锅。",
+    "想吃锅巴，最后三分钟把砂锅斜放，让火苗集中在一侧。"
+  ],
+  "common_mistakes": [
+    "雪菜不挤水就下锅，焖出的饭水汪汪还带酸味。",
+    "全程大火焖，锅底焦黑、上层米粒还是硬的。",
+    "咸肉不泡水直接用，饭咸得发苦，只能加水救成粥。"
+  ],
+  "substitutions": [
+    {
+      "original": "咸肉",
+      "substitute": "腊肉",
+      "ratio": "120克对120克",
+      "note": "烟熏味更重，泡水时间加倍。"
+    },
+    {
+      "original": "雪菜",
+      "substitute": "梅干菜",
+      "ratio": "250克对120克",
+      "note": "更咸，用量减半并延长泡水。"
+    },
+    {
+      "original": "香菇",
+      "substitute": "口蘑",
+      "ratio": "80克对80克",
+      "note": "鲜味稍淡，可加五毫升生抽。"
+    }
+  ],
+  "variations": [
+    "电饭锅版：全部材料放进电饭锅，水量减三十毫升，按标准煮饭键。",
+    "加笋版：加五十克笋丁同焖，口感更脆。",
+    "素版：去掉咸肉，用香菇与雪菜加一勺生抽，做成素菜饭。"
+  ],
+  "serving_suggestion": "连锅端上桌，配一碗紫菜蛋花汤，冬天最舒服。",
+  "storage": "冷藏可存两天，复热撒一勺清水盖盖小火焖五分钟；锅巴单独存放更脆。",
+  "nutrition_estimate": {
+    "basis": "按三份估算",
+    "calories_kcal": 468,
+    "protein_g": 14,
+    "fat_g": 14,
+    "carbs_g": 70,
+    "sodium_mg": 920,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "mustard",
+    "peanut",
+    "sulfite"
+  ],
+  "diet_tags": [],
+  "food_safety_notes": [
+    "腌腊肉制品含盐与亚硝酸盐较高，不宜长期大量食用。",
+    "砂锅烧热后锅体与锅耳温度很高，端锅须垫厚布，避免烫伤。",
+    "剩饭冷藏不超过两天，复热需中心滚烫，避免久置米饭带来的不适。"
+  ],
+  "origin_note": "咸肉菜饭是浙江与上海一带冬天的家常饭，家里腌了咸肉、坛里存着雪菜，配上新米一锅焖熟，饭粒吸了腊油，锅底还有一层锅巴。农忙时一锅就能当一顿，讲究的人家会在饭上淋一勺猪油，香得能多吃两碗。",
+  "tags": [
+    "浙江菜",
+    "主食",
+    "咸肉",
+    "雪菜",
+    "焖饭"
+  ],
+  "related_ids": [
+    "meigancai-kourou",
+    "jiaxing-zongzi",
+    "dongpo-rou"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

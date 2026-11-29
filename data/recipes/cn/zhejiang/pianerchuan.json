@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "pianerchuan",
+  "name": {
+    "zh": "杭州片儿川",
+    "en": "Hangzhou Pian Er Chuan Noodles"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "zhejiang"
+  },
+  "category": [
+    "staple-noodle"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 15,
+    "cook_min": 17,
+    "total_min": 32
+  },
+  "servings": 2,
+  "flavor": [
+    "salty",
+    "umami",
+    "fragrant",
+    "light"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "碱面",
+          "name_en": "alkaline noodles",
+          "amount": 300,
+          "unit": "g",
+          "note": "细扁面，新鲜碱水面最佳",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "猪里脊",
+          "name_en": "pork tenderloin",
+          "amount": 150,
+          "unit": "g",
+          "note": "切薄片，用料酒抓匀",
+          "optional": false
+        },
+        {
+          "name": "雪菜",
+          "name_en": "pickled potherb mustard",
+          "amount": 150,
+          "unit": "g",
+          "note": "挤干切寸段",
+          "optional": false
+        },
+        {
+          "name": "茭白",
+          "name_en": "water bamboo",
+          "amount": 120,
+          "unit": "g",
+          "note": "切薄片",
+          "optional": false
+        },
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 20,
+          "unit": "g",
+          "note": "切段",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "料酒",
+          "name_en": "cooking wine",
+          "amount": 15,
+          "unit": "ml",
+          "note": "抓肉片",
+          "optional": false
+        },
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 10,
+          "unit": "ml",
+          "note": "提鲜",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 3,
+          "unit": "g",
+          "note": "分两次放",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "去腥提香",
+          "optional": false
+        },
+        {
+          "name": "花生油",
+          "name_en": "peanut oil",
+          "amount": 20,
+          "unit": "ml",
+          "note": "炒浇头",
+          "optional": false
+        },
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 1000,
+          "unit": "ml",
+          "note": "煮面与做汤",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "汤锅",
+    "炒锅",
+    "漏勺",
+    "碗",
+    "木铲"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "猪里脊切薄片，加料酒、白胡椒与一小撮盐抓匀，静置十分钟入味。",
+      "time_min": 10,
+      "heat": "无火",
+      "tip": "肉片切得越薄，汆的时候越嫩，不会发柴。",
+      "visual_cue": "肉片薄到透光、表面裹上一层薄浆"
+    },
+    {
+      "n": 2,
+      "text": "茭白片下沸水焯两分钟捞出；雪菜挤干水分切成三厘米长的段待用。",
+      "time_min": 5,
+      "heat": "大火",
+      "tip": "茭白先焯水去生味，不然汤会带一股麻舌的涩味。",
+      "visual_cue": "茭白片由白转微黄、闻不到生涩气"
+    },
+    {
+      "n": 3,
+      "text": "炒锅倒花生油烧热，下肉片快速滑散到变色盛出，锅留底油炒香雪菜与茭白片。",
+      "time_min": 4,
+      "heat": "中火",
+      "tip": "肉片滑到刚变色就盛出，回锅时还要再热一次。",
+      "visual_cue": "肉片边缘发白、雪菜炒出干香"
+    },
+    {
+      "n": 4,
+      "text": "加清水烧开，放生抽与剩下的盐调成汤底，肉片回锅煮一分钟，撒葱花关火。",
+      "time_min": 4,
+      "heat": "大火",
+      "tip": "汤别久煮，雪菜煮过头会发酸，肉片也会变老。",
+      "visual_cue": "汤色浅褐清亮、雪菜沉底"
+    },
+    {
+      "n": 5,
+      "text": "另起锅烧开水，碱面下锅煮九十秒，捞出前舀一勺面汤冲进汤碗里，再把面挑进碗中浇上浇头。",
+      "time_min": 4,
+      "heat": "大火",
+      "tip": "面只煮到八分，靠热汤把它焐到刚好。",
+      "visual_cue": "碱面挺括不软塌、浇头堆在面顶"
+    }
+  ],
+  "tips": [
+    "片儿川的灵魂是雪菜与笋，用茭白代替也行，味道略淡。",
+    "肉片用里脊，别用带筋的部位，汆久了会柴。",
+    "汤要宽，碱面要少，杭州人讲究一碗面半碗汤。"
+  ],
+  "common_mistakes": [
+    "雪菜不挤干，汤发酸还带泥沙味。",
+    "面条煮到全熟再浇汤，端上桌就坨成一团。",
+    "肉片下锅久煮，口感变硬像嚼橡皮。"
+  ],
+  "substitutions": [
+    {
+      "original": "碱面",
+      "substitute": "鲜切面",
+      "ratio": "300克对300克",
+      "note": "少一股碱香，煮的时间缩短二十秒。"
+    },
+    {
+      "original": "茭白",
+      "substitute": "笋",
+      "ratio": "120克对120克",
+      "note": "需先焯水两分钟去涩。"
+    },
+    {
+      "original": "雪菜",
+      "substitute": "腌白菜",
+      "ratio": "150克对150克",
+      "note": "酸味更重，汤里的盐减一克。"
+    }
+  ],
+  "variations": [
+    "虾仁版：加五十克虾仁同汆，鲜味更足。",
+    "拌川版：不加汤，把浇头与面大火快炒，是杭州的炒面吃法。",
+    "素食版：去掉肉片，用香菇片与笋、雪菜同炒，汤底加生抽。"
+  ],
+  "serving_suggestion": "趁热吃，先喝一口汤再挑面，配一碟醋萝卜解腻。",
+  "storage": "面与汤分开冷藏可存一天，复热汤要烧滚再浇面，别把面一起煮。",
+  "nutrition_estimate": {
+    "basis": "按两份估算",
+    "calories_kcal": 586,
+    "protein_g": 32,
+    "fat_g": 18,
+    "carbs_g": 74,
+    "sodium_mg": 1180,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "gluten",
+    "mustard",
+    "peanut",
+    "soy",
+    "sulfite"
+  ],
+  "diet_tags": [],
+  "food_safety_notes": [
+    "猪肉须彻底煮熟，中心温度达到七十一摄氏度，切面无血色。",
+    "煮面与倒汤时汤水滚烫，端碗用干布垫手，避免泼洒烫伤。",
+    "腌菜类含盐较高，高血压人群应减少汤的摄入量。"
+  ],
+  "origin_note": "片儿川是杭州奎元馆的名面，清末就已在西湖边卖。名字来自浇头的做法，肉片、笋片、雪菜都切成薄片下锅汆熟，杭州话把片念成儿化，叫成了片儿川。汤清味鲜，雪菜的酸与笋的甜把肉香托起来，是杭州人早中晚都能吃的一碗面。",
+  "tags": [
+    "浙江菜",
+    "面条",
+    "雪菜",
+    "笋",
+    "杭州"
+  ],
+  "related_ids": [
+    "zhejiang-xianrou-caifan",
+    "liangban-muer",
+    "congyou-xia"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}
