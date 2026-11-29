@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:05:07.491Z",
+  "generatedAt": "2026-11-29T15:15:11.162Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 659,
     "target": 3274,
-    "actual": 3169,
-    "coverage": 0.9679291386682957
+    "actual": 3175,
+    "coverage": 0.9697617593158216
   },
   "regions": {
     "cn": [
@@ -4687,7 +4687,7 @@
         "en": "Spanish",
         "tier": "A",
         "target": 107,
-        "actual": 106,
+        "actual": 105,
         "cells": [
           {
             "category": "main-seafood",
@@ -4716,7 +4716,7 @@
             "category": "appetizer",
             "kind": "core",
             "target": 15,
-            "actual": 14,
+            "actual": 13,
             "ids": [
               "calamares-fritos",
               "champinones-al-ajillo",
@@ -4730,8 +4730,7 @@
               "spanish-pan-con-tomate",
               "spanish-patatas-bravas",
               "spanish-pimientos-asados",
-              "spanish-pimientos-rellenos",
-              "tortilla-espanola"
+              "spanish-pimientos-rellenos"
             ]
           },
           {
@@ -4804,7 +4803,7 @@
             "category": "main-vegetable",
             "kind": "ext",
             "target": 8,
-            "actual": 8,
+            "actual": 7,
             "ids": [
               "spanish-berenjenas-al-horno",
               "spanish-berenjenas-miel",
@@ -4812,21 +4811,21 @@
               "spanish-judias-verdes-ajillo",
               "spanish-patatas-rioja",
               "spanish-pimientos-padron",
-              "spanish-pisto",
-              "tortilla-espanola"
+              "spanish-pisto"
             ]
           },
           {
             "category": "main-egg",
             "kind": "ext",
             "target": 8,
-            "actual": 5,
+            "actual": 6,
             "ids": [
               "spanish-huevos-alinados",
               "spanish-huevos-rellenos",
               "spanish-revuelto-gambas",
               "spanish-tortilla-espanola",
-              "spanish-tortilla-paisana"
+              "spanish-tortilla-paisana",
+              "tortilla-espanola"
             ]
           },
           {
@@ -4915,7 +4914,7 @@
         "en": "Vietnamese",
         "tier": "B",
         "target": 38,
-        "actual": 33,
+        "actual": 34,
         "cells": [
           {
             "category": "soup",
@@ -4946,11 +4945,12 @@
             "category": "salad",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
               "vietnamese-goi-bo",
               "vietnamese-goi-ga",
-              "vietnamese-goi-tom"
+              "vietnamese-goi-tom",
+              "vietnamese-green-papaya-salad"
             ]
           },
           {
@@ -5774,7 +5774,7 @@
         "en": "South Asian",
         "tier": "B",
         "target": 38,
-        "actual": 32,
+        "actual": 33,
         "cells": [
           {
             "category": "staple-rice",
@@ -5830,8 +5830,9 @@
             "category": "dessert",
             "kind": "core",
             "target": 6,
-            "actual": 2,
+            "actual": 3,
             "ids": [
+              "south-asian-atta-halwa",
               "south-asian-gajar-halwa",
               "south-asian-kheer"
             ]
@@ -6543,7 +6544,7 @@
         "en": "German",
         "tier": "B",
         "target": 38,
-        "actual": 37,
+        "actual": 38,
         "cells": [
           {
             "category": "main-meat",
@@ -6578,8 +6579,9 @@
             "category": "fermented",
             "kind": "core",
             "target": 6,
-            "actual": 2,
+            "actual": 3,
             "ids": [
+              "german-pickled-eggs",
               "german-sauerkraut-mit-speck",
               "german-sauerkraut"
             ]
@@ -6895,7 +6897,7 @@
         "en": "Nordic",
         "tier": "B",
         "target": 38,
-        "actual": 31,
+        "actual": 32,
         "cells": [
           {
             "category": "main-seafood",
@@ -6927,9 +6929,10 @@
             "category": "fermented",
             "kind": "core",
             "target": 6,
-            "actual": 2,
+            "actual": 3,
             "ids": [
               "nordic-gravlaks",
+              "nordic-pickled-beetroot",
               "nordic-surstromming"
             ]
           },
@@ -7111,7 +7114,7 @@
         "en": "Russian",
         "tier": "B",
         "target": 38,
-        "actual": 34,
+        "actual": 36,
         "cells": [
           {
             "category": "soup",
@@ -7168,9 +7171,11 @@
             "category": "drink",
             "kind": "core",
             "target": 6,
-            "actual": 2,
+            "actual": 4,
             "ids": [
               "russian-apple-kompot",
+              "russian-kissel",
+              "russian-mors",
               "russian-sbiten"
             ]
           },
@@ -7619,7 +7624,7 @@
         "en": "Tex-Mex",
         "tier": "B",
         "target": 38,
-        "actual": 33,
+        "actual": 34,
         "cells": [
           {
             "category": "main-meat",
@@ -7651,10 +7656,11 @@
             "category": "sauce",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
               "tex-mex-guacamole",
               "tex-mex-pico-de-gallo",
+              "tex-mex-queso-dip",
               "tex-mex-queso"
             ]
           },
