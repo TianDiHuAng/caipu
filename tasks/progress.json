@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:30:43.241Z",
+  "generatedAt": "2026-11-29T16:48:12.635Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 660,
     "target": 3274,
-    "actual": 3218,
-    "coverage": 0.982895540623091
+    "actual": 3229,
+    "coverage": 0.9862553451435553
   },
   "regions": {
     "cn": [
@@ -4730,7 +4730,7 @@
         "en": "Spanish",
         "tier": "A",
         "target": 107,
-        "actual": 106,
+        "actual": 109,
         "cells": [
           {
             "category": "main-seafood",
@@ -4847,7 +4847,7 @@
             "category": "main-vegetable",
             "kind": "ext",
             "target": 8,
-            "actual": 7,
+            "actual": 8,
             "ids": [
               "spanish-berenjenas-al-horno",
               "spanish-berenjenas-miel",
@@ -4855,7 +4855,8 @@
               "spanish-judias-verdes-ajillo",
               "spanish-patatas-rioja",
               "spanish-pimientos-padron",
-              "spanish-pisto"
+              "spanish-pisto",
+              "spanish-tofu-pisto"
             ]
           },
           {
@@ -4876,24 +4877,26 @@
             "category": "main-tofu",
             "kind": "ext",
             "target": 8,
-            "actual": 5,
+            "actual": 6,
             "ids": [
               "spanish-tofu-a-la-andaluza",
               "spanish-tofu-a-la-plancha",
               "spanish-tofu-al-ajillo",
               "spanish-tofu-con-pisto",
-              "spanish-tofu-en-salsa"
+              "spanish-tofu-en-salsa",
+              "spanish-tofu-pisto"
             ]
           },
           {
             "category": "staple-noodle",
             "kind": "ext",
             "target": 8,
-            "actual": 5,
+            "actual": 6,
             "ids": [
               "spanish-cazuela-de-fideos",
               "spanish-fideos-tostados",
               "spanish-fideua",
+              "spanish-garlic-noodles",
               "spanish-macarrones-con-tomate",
               "spanish-sopa-de-fideos"
             ]
@@ -5822,7 +5825,7 @@
         "en": "South Asian",
         "tier": "B",
         "target": 38,
-        "actual": 33,
+        "actual": 35,
         "cells": [
           {
             "category": "staple-rice",
@@ -5867,10 +5870,11 @@
             "category": "snack",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
               "south-asian-aloo-tikki",
               "south-asian-onion-pakora",
+              "south-asian-paneer-tikka",
               "south-asian-samosa"
             ]
           },
@@ -5878,11 +5882,12 @@
             "category": "dessert",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
               "south-asian-atta-halwa",
               "south-asian-gajar-halwa",
-              "south-asian-kheer"
+              "south-asian-kheer",
+              "south-asian-shrikhand"
             ]
           },
           {
@@ -6945,7 +6950,7 @@
         "en": "Nordic",
         "tier": "B",
         "target": 38,
-        "actual": 32,
+        "actual": 33,
         "cells": [
           {
             "category": "main-seafood",
@@ -7003,10 +7008,11 @@
             "category": "breakfast",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
               "nordic-aggrora",
               "nordic-oat-porridge",
+              "nordic-skyr-bowl",
               "nordic-smorrebrod"
             ]
           },
@@ -7672,7 +7678,7 @@
         "en": "Tex-Mex",
         "tier": "B",
         "target": 38,
-        "actual": 34,
+        "actual": 39,
         "cells": [
           {
             "category": "main-meat",
@@ -7691,9 +7697,10 @@
             "category": "snack",
             "kind": "core",
             "target": 6,
-            "actual": 5,
+            "actual": 6,
             "ids": [
               "tex-mex-chicken-quesadilla",
+              "tex-mex-elote-cup",
               "tex-mex-elote",
               "tex-mex-nachos",
               "tex-mex-rajas-con-crema",
@@ -7716,11 +7723,12 @@
             "category": "breakfast",
             "kind": "core",
             "target": 6,
-            "actual": 6,
+            "actual": 7,
             "ids": [
               "tex-mex-breakfast-burrito",
               "tex-mex-breakfast-tacos",
               "tex-mex-chilaquiles",
+              "tex-mex-huevos-mexicana",
               "tex-mex-huevos-rancheros",
               "tex-mex-migas",
               "tex-mex-potato-egg-skillet"
@@ -7730,9 +7738,10 @@
             "category": "main-vegetable",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
               "tex-mex-calabacitas",
+              "tex-mex-elote-cup",
               "tex-mex-elote",
               "tex-mex-rajas-con-crema"
             ]
@@ -7741,17 +7750,19 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
-              "tex-mex-chilaquiles"
+              "tex-mex-chilaquiles",
+              "tex-mex-huevos-mexicana"
             ]
           },
           {
             "category": "main-tofu",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
+              "tex-mex-tofu-ranchero",
               "tex-mex-tofu-tacos"
             ]
           },
