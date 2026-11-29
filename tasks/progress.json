@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:16:21.029Z",
+  "generatedAt": "2026-11-29T16:30:43.241Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 660,
     "target": 3274,
-    "actual": 3210,
-    "coverage": 0.9804520464263897
+    "actual": 3218,
+    "coverage": 0.982895540623091
   },
   "regions": {
     "cn": [
@@ -798,7 +798,7 @@
         "en": "Jiangsu",
         "tier": "A",
         "target": 107,
-        "actual": 105,
+        "actual": 106,
         "cells": [
           {
             "category": "main-seafood",
@@ -869,7 +869,7 @@
             "category": "appetizer",
             "kind": "core",
             "target": 15,
-            "actual": 12,
+            "actual": 13,
             "ids": [
               "jiangsu-baiqie-yangrou",
               "jiangsu-jiangya",
@@ -877,6 +877,7 @@
               "jiangsu-jiangzhi-pidan",
               "jiangsu-liangban-luhao",
               "jiangsu-liangban-wosun",
+              "jiangsu-salted-peanuts",
               "jiangsu-tangcu-luobo",
               "jiangsu-xun-yu",
               "jiangsu-xunyu",
@@ -1505,7 +1506,7 @@
         "en": "Hunan",
         "tier": "A",
         "target": 107,
-        "actual": 120,
+        "actual": 121,
         "cells": [
           {
             "category": "main-meat",
@@ -1605,7 +1606,7 @@
             "category": "fermented",
             "kind": "core",
             "target": 15,
-            "actual": 12,
+            "actual": 13,
             "ids": [
               "duo-lajiao",
               "hunan-doushi-lajiao-jiang",
@@ -1617,6 +1618,7 @@
               "hunan-suan-doujiao",
               "hunan-suan-jiangdou",
               "hunan-suan-jiao-tou",
+              "hunan-suanluobo",
               "hunan-suanrou",
               "hunan-yancai"
             ]
@@ -2374,7 +2376,7 @@
         "en": "Northwestern",
         "tier": "B",
         "target": 38,
-        "actual": 35,
+        "actual": 36,
         "cells": [
           {
             "category": "staple-noodle",
@@ -2461,8 +2463,9 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
+              "xibei-egg-potato-stirfry",
               "xibei-steamed-egg-custard"
             ]
           },
@@ -2483,7 +2486,7 @@
         "en": "Yunnan-Guizhou",
         "tier": "B",
         "target": 38,
-        "actual": 39,
+        "actual": 40,
         "cells": [
           {
             "category": "main-vegetable",
@@ -2530,11 +2533,12 @@
             "category": "snack",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
               "guizhou-siwawa",
               "yangyu-ba",
-              "yunguai-bamboo-tube-rice"
+              "yunguai-bamboo-tube-rice",
+              "yunnan-fried-potato"
             ]
           },
           {
@@ -2761,7 +2765,7 @@
         "en": "Chaoshan",
         "tier": "B",
         "target": 38,
-        "actual": 35,
+        "actual": 36,
         "cells": [
           {
             "category": "main-seafood",
@@ -2806,8 +2810,9 @@
             "category": "sauce",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
+              "chaoshan-garlic-chili-sauce",
               "chaoshan-lushui-ya",
               "chaoshan-shacha-sauce",
               "chaoshan-suanrong-lajiao-jiang"
@@ -2894,7 +2899,7 @@
         "en": "Taiwanese",
         "tier": "B",
         "target": 38,
-        "actual": 31,
+        "actual": 32,
         "cells": [
           {
             "category": "snack",
@@ -2949,10 +2954,11 @@
             "category": "dessert",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
               "taiwan-douhua",
               "taiwan-mochi",
+              "taiwan-taro-ball-soup",
               "taiwan-yuyuan"
             ]
           },
@@ -3147,7 +3153,7 @@
         "en": "Xinjiang",
         "tier": "B",
         "target": 38,
-        "actual": 29,
+        "actual": 30,
         "cells": [
           {
             "category": "main-meat",
@@ -3205,8 +3211,9 @@
             "category": "drink",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
+              "xinjiang-milk-tea",
               "xinjiang-suannai-honey-drink",
               "xinjiang-suannai",
               "xinjiang-xiannai-cha"
@@ -3258,7 +3265,7 @@
         "en": "Chinese Halal",
         "tier": "B",
         "target": 38,
-        "actual": 33,
+        "actual": 34,
         "cells": [
           {
             "category": "main-meat",
@@ -3318,9 +3325,10 @@
             "category": "banquet",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
               "halal-cn-congshao-tijin",
+              "halal-cn-huangmen-yangrou",
               "halal-cn-shouzhua-yangrou",
               "halal-cn-yangrou-dun-fentiao"
             ]

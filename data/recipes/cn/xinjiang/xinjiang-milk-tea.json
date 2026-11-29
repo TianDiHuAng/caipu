@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "xinjiang-milk-tea",
+  "name": {
+    "zh": "新疆咸奶茶",
+    "en": "Xinjiang Salted Milk Tea"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "xinjiang"
+  },
+  "category": [
+    "drink"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 6,
+    "cook_min": 10,
+    "total_min": 16
+  },
+  "servings": 3,
+  "flavor": [
+    "salty",
+    "fragrant",
+    "umami"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "牛奶",
+          "name_en": "milk",
+          "amount": 600,
+          "unit": "ml",
+          "note": "全脂鲜奶，煮出来才香",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "红茶",
+          "name_en": "black tea",
+          "amount": 10,
+          "unit": "g",
+          "note": "砖茶或普洱熟茶更接近当地风味",
+          "optional": false
+        },
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 400,
+          "unit": "ml",
+          "note": "熬茶汤",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "按口味微调",
+          "optional": false
+        },
+        {
+          "name": "黄油",
+          "name_en": "butter",
+          "amount": 10,
+          "unit": "g",
+          "note": "可省，增加奶香",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "小锅",
+    "茶壶",
+    "滤网",
+    "木勺",
+    "碗"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "清水倒进小锅烧开，投入红茶，转小火煮五分钟到汤色深红、茶香浓郁。",
+      "time_min": 6,
+      "heat": "小火",
+      "tip": "茶要煮透，新疆奶茶的底子是浓茶汤不是泡茶。",
+      "visual_cue": "茶汤呈深红褐色、闻着有焙火香"
+    },
+    {
+      "n": 2,
+      "text": "用滤网把茶叶滤掉，茶汤倒回锅里，重新小火加热到锅边冒小泡。",
+      "time_min": 2,
+      "heat": "小火",
+      "tip": "滤净茶渣，喝的时候才不会一嘴碎叶。",
+      "visual_cue": "茶汤清亮无渣、锅边冒细泡"
+    },
+    {
+      "n": 3,
+      "text": "缓缓倒入牛奶，边倒边用木勺搅，让茶与奶充分混合，全程小火不要滚沸。",
+      "time_min": 4,
+      "heat": "小火",
+      "tip": "牛奶滚开会起膜、结块，小火温热就够。",
+      "visual_cue": "液体转为均匀的浅褐色"
+    },
+    {
+      "n": 4,
+      "text": "加盐搅匀，尝一口按口味微调，放黄油搅到化开，关火。",
+      "time_min": 2,
+      "heat": "小火",
+      "tip": "盐要一点点加，咸奶茶讲究咸味托住奶香。",
+      "visual_cue": "表面浮一层薄油光、咸香扑鼻"
+    },
+    {
+      "n": 5,
+      "text": "端起锅反复倾倒三次，让奶茶起一层细沫，再分碗盛出趁热喝。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "来回倒几次能打出奶沫，喝起来口感更绵更顺。",
+      "visual_cue": "碗面浮起一层细密奶沫"
+    }
+  ],
+  "tips": [
+    "用砖茶最地道，没有就用普洱熟茶或浓度高的红茶。",
+    "牛奶与水的比例约三比二，想喝浓一点就减少水。",
+    "配馕或包尔萨克一起喝，是新疆人的标准早餐组合。"
+  ],
+  "common_mistakes": [
+    "牛奶和茶一起下锅久煮，奶结块、茶发涩。",
+    "盐一次倒太多，咸得喝不下去，只能再加奶稀释。",
+    "用大火滚沸，锅底糊一层，整锅带焦味。"
+  ],
+  "substitutions": [
+    {
+      "original": "牛奶",
+      "substitute": "羊奶",
+      "ratio": "600毫升对600毫升",
+      "note": "膻味更重，盐减一克。"
+    },
+    {
+      "original": "红茶",
+      "substitute": "普洱熟茶",
+      "ratio": "10克对12克",
+      "note": "汤色更深，煮的时间缩短一分钟。"
+    },
+    {
+      "original": "黄油",
+      "substitute": "酥油",
+      "ratio": "10克对10克",
+      "note": "牧区风味更足，香气更浓。"
+    }
+  ],
+  "variations": [
+    "甜奶茶版：不加盐改放白糖，接近日常奶茶口味。",
+    "酥油版：加十克酥油同煮，做成藏式酥油茶的口感。",
+    "加米版：煮好后撒一把炒米，喝起来有嚼头。"
+  ],
+  "serving_suggestion": "趁热倒进碗里，配馕、抓饭或手抓羊肉一起吃，暖身解腻。",
+  "storage": "现煮现喝最佳，冷藏可存一天，复热小火加热不要滚沸。",
+  "nutrition_estimate": {
+    "basis": "按三份估算",
+    "calories_kcal": 152,
+    "protein_g": 7,
+    "fat_g": 9,
+    "carbs_g": 11,
+    "sodium_mg": 560,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "milk"
+  ],
+  "diet_tags": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "food_safety_notes": [
+    "含乳制品，乳糖不耐人群宜换成无乳糖牛奶或豆奶。",
+    "热奶茶温度高，倒入碗中稍放片刻再喝，避免烫伤食道。",
+    "煮奶时须小火并看管，牛奶沸腾易溢锅浇灭炉火。"
+  ],
+  "origin_note": "咸奶茶是新疆牧区与城镇的日常饮品，哈萨克与维吾尔家庭一早就要煮一锅。用砖茶熬出浓汤，兑上鲜奶加盐，讲究的再放一点黄油或奶皮子，喝起来咸香厚实。喝奶茶总要配馕，掰一块泡进碗里，一顿早饭就算齐了。",
+  "tags": [
+    "新疆菜",
+    "饮品",
+    "奶茶",
+    "红茶",
+    "咸口"
+  ],
+  "related_ids": [
+    "xinjiang-cumin-egg",
+    "naobao-rou",
+    "xinjiang-nangbao-yangrou"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

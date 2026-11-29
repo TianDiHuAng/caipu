@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "jiangsu-salted-peanuts",
+  "name": {
+    "zh": "江苏盐水花生",
+    "en": "Jiangsu Salted Boiled Peanuts"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "jiangsu"
+  },
+  "category": [
+    "appetizer"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 136,
+    "cook_min": 46,
+    "total_min": 182
+  },
+  "servings": 4,
+  "flavor": [
+    "salty",
+    "umami",
+    "fragrant"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "花生",
+          "name_en": "peanut",
+          "amount": 600,
+          "unit": "g",
+          "note": "带壳鲜花生，洗净泥沙",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 20,
+          "unit": "g",
+          "note": "切片",
+          "optional": false
+        },
+        {
+          "name": "大葱",
+          "name_en": "Welsh onion",
+          "amount": 15,
+          "unit": "g",
+          "note": "切段",
+          "optional": false
+        },
+        {
+          "name": "八角",
+          "name_en": "star anise",
+          "amount": 3,
+          "unit": "piece",
+          "note": "两整颗",
+          "optional": false
+        },
+        {
+          "name": "桂皮",
+          "name_en": "cinnamon",
+          "amount": 2,
+          "unit": "g",
+          "note": "一小块",
+          "optional": false
+        },
+        {
+          "name": "花椒",
+          "name_en": "Sichuan peppercorn",
+          "amount": 2,
+          "unit": "g",
+          "note": "增香",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 25,
+          "unit": "g",
+          "note": "宁多勿少，壳厚不易入味",
+          "optional": false
+        },
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 1500,
+          "unit": "ml",
+          "note": "淹过花生两指",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "锅",
+    "漏勺",
+    "碗",
+    "筷子"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "带壳花生放清水里搓洗三遍，直到水不再发黄、壳缝里没有泥沙。",
+      "time_min": 10,
+      "heat": "无火",
+      "tip": "泥沙藏在壳缝里，多搓两遍比泡更管用。",
+      "visual_cue": "洗后水面清澈、花生壳干净"
+    },
+    {
+      "n": 2,
+      "text": "每颗花生用拇指在壳前端捏开一道小口，方便盐水渗进去。",
+      "time_min": 8,
+      "heat": "无火",
+      "tip": "捏开口这一步别省，否则剥出来还是淡的。",
+      "visual_cue": "壳前端有整齐的一厘米裂口"
+    },
+    {
+      "n": 3,
+      "text": "花生入锅加清水淹过两指，放姜片、葱段、八角、桂皮与花椒，大火烧开。",
+      "time_min": 8,
+      "heat": "大火",
+      "tip": "水要一次加够，中途补水咸味会被稀释，花生就不入味。",
+      "visual_cue": "水面翻滚、香料香气浮起"
+    },
+    {
+      "n": 4,
+      "text": "加盐搅匀转小火，加盖煮三十五分钟，煮到花生捏着壳能感到豆仁发软。",
+      "time_min": 36,
+      "heat": "小火",
+      "tip": "小火慢煮才入味，大火会把壳煮破豆仁跑出来。",
+      "visual_cue": "花生仁变软、汤汁转浅褐色"
+    },
+    {
+      "n": 5,
+      "text": "关火后不要捞出，连汤泡两小时让咸味渗进豆仁，吃前再沥干。",
+      "time_min": 120,
+      "heat": "无火",
+      "tip": "泡的过程才是入味的关键，煮完直接吃咸味只在壳上。",
+      "visual_cue": "剥开壳豆仁呈浅褐色、咬开咸香"
+    }
+  ],
+  "tips": [
+    "选带壳的鲜花生，颗粒饱满、壳色发白的更嫩。",
+    "盐水要尝起来明显偏咸，花生才能入味。",
+    "泡一夜味道更足，夏天记得放冰箱泡。"
+  ],
+  "common_mistakes": [
+    "煮完马上捞出，剥开豆仁淡而无味。",
+    "全程大火，花生壳煮破、豆仁散在汤里。",
+    "盐放得太少，花生剥开豆仁发白，最后只能蘸盐吃。"
+  ],
+  "substitutions": [
+    {
+      "original": "花生",
+      "substitute": "毛豆",
+      "ratio": "600克对500克",
+      "note": "煮二十分钟即可，泡一小时。"
+    },
+    {
+      "original": "八角",
+      "substitute": "五香粉",
+      "ratio": "两颗对5克",
+      "note": "香气更散，汤色偏深。"
+    },
+    {
+      "original": "桂皮",
+      "substitute": "香叶",
+      "ratio": "2克对1克",
+      "note": "清香替代，去腥力弱一些。"
+    }
+  ],
+  "variations": [
+    "糟卤版：煮好后用糟卤泡一夜，酒香浓郁。",
+    "辣煮版：加十克干辣椒同煮，做成川式盐水花生。",
+    "高压版：上汽后压十二分钟，省时但入味略差。"
+  ],
+  "serving_suggestion": "当餐前小菜或下酒菜，配啤酒、黄酒都合适。",
+  "storage": "连汤冷藏可存三天，吃前回锅加热，不要反复冷热。",
+  "nutrition_estimate": {
+    "basis": "按四份估算",
+    "calories_kcal": 312,
+    "protein_g": 14,
+    "fat_g": 22,
+    "carbs_g": 12,
+    "sodium_mg": 640,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "peanut"
+  ],
+  "diet_tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free"
+  ],
+  "food_safety_notes": [
+    "花生是常见过敏原，对坚果过敏者禁食。",
+    "煮好的花生常温放置不宜超过四小时，夏天须及时冷藏。",
+    "带壳花生泥沙较多，须逐颗检查有无霉变，发霉的整颗丢弃。"
+  ],
+  "origin_note": "盐水花生是江南夏夜的标配。江苏人夏天买一兜带壳新花生，洗净捏口，加姜葱与八角桂皮小火煮透，泡在盐汤里放凉。傍晚端出来，一家人坐在门口边剥边聊，一把花生一瓶啤酒，暑气就散了大半。",
+  "tags": [
+    "江苏菜",
+    "小菜",
+    "花生",
+    "下酒",
+    "咸鲜"
+  ],
+  "related_ids": [
+    "pianerchuan",
+    "zhejiang-xianrou-caifan"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}
