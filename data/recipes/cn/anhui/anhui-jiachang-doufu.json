@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "anhui-jiachang-doufu",
+  "name": {
+    "zh": "徽州家常豆腐",
+    "en": "Huizhou Home-style Tofu"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "anhui"
+  },
+  "category": [
+    "main-tofu"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 14,
+    "cook_min": 19,
+    "total_min": 33
+  },
+  "servings": 3,
+  "flavor": [
+    "savory",
+    "rich",
+    "fragrant"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "北豆腐",
+          "name_en": "firm tofu",
+          "amount": 500,
+          "unit": "g",
+          "note": "切厚片",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "五花肉",
+          "name_en": "pork belly",
+          "amount": 100,
+          "unit": "g",
+          "note": "切薄片",
+          "optional": false
+        },
+        {
+          "name": "青椒",
+          "name_en": "green bell pepper",
+          "amount": 80,
+          "unit": "g",
+          "note": "切菱形块",
+          "optional": false
+        },
+        {
+          "name": "木耳",
+          "name_en": "wood ear mushroom",
+          "amount": 60,
+          "unit": "g",
+          "note": "泡发后重量",
+          "optional": false
+        },
+        {
+          "name": "大蒜",
+          "name_en": "garlic",
+          "amount": 12,
+          "unit": "g",
+          "note": "切片",
+          "optional": false
+        },
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 10,
+          "unit": "g",
+          "note": "切段",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 35,
+          "unit": "ml",
+          "note": "煎豆腐用",
+          "optional": false
+        },
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 15,
+          "unit": "ml",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "老抽",
+          "name_en": "dark soy sauce",
+          "amount": 5,
+          "unit": "ml",
+          "note": "上色",
+          "optional": false
+        },
+        {
+          "name": "豆瓣酱",
+          "name_en": "doubanjiang",
+          "amount": 15,
+          "unit": "g",
+          "note": "增香",
+          "optional": false
+        },
+        {
+          "name": "白糖",
+          "name_en": "sugar",
+          "amount": 4,
+          "unit": "g",
+          "note": "提鲜",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 3,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "高汤",
+          "name_en": "stock",
+          "amount": 120,
+          "unit": "ml",
+          "note": "焖煮用",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "炒锅",
+    "刀",
+    "砧板",
+    "锅铲",
+    "碗"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "北豆腐切成两厘米厚的方片，平铺在厨房纸上吸掉表面水分备用。",
+      "time_min": 6,
+      "heat": "无火",
+      "tip": "豆腐表面水分一定要吸干，煎的时候才不粘锅也不溅油。",
+      "visual_cue": "豆腐片挺实干爽，四边整齐"
+    },
+    {
+      "n": 2,
+      "text": "炒锅倒植物油烧到六成热，豆腐片下锅中火煎六分钟至两面金黄。",
+      "time_min": 7,
+      "heat": "中火",
+      "tip": "下锅后先别动，等一面定型再翻，豆腐才不散。",
+      "visual_cue": "豆腐底面金黄结壳，边缘微鼓"
+    },
+    {
+      "n": 3,
+      "text": "煎好的豆腐盛出控油，五花肉薄片下锅中火煸两分钟出油。",
+      "time_min": 3,
+      "heat": "中火",
+      "tip": "五花肉煸到边缘卷起出油，后面炒料才够香。",
+      "visual_cue": "肉片卷边微焦，锅内一层清油"
+    },
+    {
+      "n": 4,
+      "text": "下大蒜片和豆瓣酱小火炒三十秒，炒出红油和酱香味。",
+      "time_min": 2,
+      "heat": "小火",
+      "tip": "豆瓣酱用小火慢炒才出红油，火大十秒就发苦。",
+      "visual_cue": "锅内红油清亮，酱香扑鼻"
+    },
+    {
+      "n": 5,
+      "text": "倒回豆腐片，加生抽、老抽、白糖和高汤，转中火焖五分钟。",
+      "time_min": 6,
+      "heat": "中火",
+      "tip": "汤汁刚没过豆腐一半就够，焖太久豆腐会碎。",
+      "visual_cue": "汤汁浅红，豆腐吸汁微微鼓起"
+    },
+    {
+      "n": 6,
+      "text": "下木耳和青椒块翻匀，加盐调味继续焖两分钟至汤汁收浓。",
+      "time_min": 3,
+      "heat": "中火",
+      "tip": "青椒要最后两分钟放，久焖会发黄也失去脆感。",
+      "visual_cue": "汤汁挂勺变稠，青椒翠绿"
+    },
+    {
+      "n": 7,
+      "text": "撒小葱段翻两下关火，连汁一起盛盘趁热配饭食用。",
+      "time_min": 1,
+      "heat": "中火",
+      "tip": "关火之后撒下葱段，香气更清也不发黄。",
+      "visual_cue": "豆腐油亮裹汁，葱段翠绿"
+    }
+  ],
+  "tips": [
+    "豆腐下锅前吸干水分，煎的时候才不粘不溅油。",
+    "一面煎定型再翻面，豆腐块才完整不散。",
+    "豆瓣酱用小火炒，红油才出得透亮不苦。",
+    "青椒最后两分钟放，保脆也保绿。"
+  ],
+  "common_mistakes": [
+    "豆腐带水直接下锅，油溅得满灶台还粘底。",
+    "豆腐刚下锅就翻动，炒出来全是碎块。",
+    "豆瓣酱大火猛炒，红油没出先焦黑发苦。",
+    "高汤加太多焖十分钟，豆腐散成豆腐渣。"
+  ],
+  "substitutions": [
+    {
+      "original": "北豆腐",
+      "substitute": "老豆腐",
+      "ratio": "500克:500克",
+      "note": "质地更紧，煎的时间加一分钟。"
+    },
+    {
+      "original": "五花肉",
+      "substitute": "豆腐皮",
+      "ratio": "100克:80克",
+      "note": "做成素版，需多放五毫升油。"
+    }
+  ],
+  "variations": [
+    "加一勺辣椒面同炒，徽州辣味版更下饭。",
+    "把青椒换成冬笋片，吃起来口感更清更脆。",
+    "加一小把腐竹同焖，豆香层次更厚实。"
+  ],
+  "serving_suggestion": "趁热连汤汁一起浇在米饭上最下饭，配一碗青菜汤正好解腻。",
+  "storage": "冷藏可放两天，复热用炒锅小火加两勺高汤焖三分钟，微波会让豆腐出水变硬。",
+  "nutrition_estimate": {
+    "basis": "按三人份估算",
+    "calories_kcal": 386,
+    "protein_g": 22,
+    "fat_g": 27,
+    "carbs_g": 12,
+    "sodium_mg": 880,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "gluten",
+    "soy"
+  ],
+  "diet_tags": [
+    "dairy-free"
+  ],
+  "food_safety_notes": [
+    "豆腐与肉片须彻底加热至中心温度足够，焖煮时间不要缩短；剩菜冷藏不超过两天，复热须煮开。"
+  ],
+  "origin_note": "徽州家常豆腐是山区人家最常见的下饭菜，北豆腐煎到两面金黄再和五花肉、木耳、青椒一起用高汤焖，豆腐吸饱酱汁又保持完整。讲究「煎得透、焖得短」，久了就散。",
+  "tags": [
+    "徽菜",
+    "豆腐",
+    "家常",
+    "焖"
+  ],
+  "related_ids": [
+    "anhui-doufu-bao",
+    "cantonese-haoyou-doufu",
+    "anhui-shuiwan-zheng-dan"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

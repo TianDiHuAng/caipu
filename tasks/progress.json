@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:19:08.924Z",
+  "generatedAt": "2026-11-29T04:25:33.850Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 659,
     "target": 3274,
-    "actual": 3090,
-    "coverage": 0.9437996334758705
+    "actual": 3099,
+    "coverage": 0.9465485644471594
   },
   "regions": {
     "cn": [
@@ -545,7 +545,7 @@
         "en": "Cantonese",
         "tier": "A",
         "target": 122,
-        "actual": 113,
+        "actual": 117,
         "cells": [
           {
             "category": "main-seafood",
@@ -697,11 +697,13 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 8,
-            "actual": 6,
+            "actual": 8,
             "ids": [
+              "cantonese-doufu-zheng-dan",
               "cantonese-hualei-zhengdan",
               "cantonese-xiami-zhengdan",
               "cantonese-xiaren-chaodan",
+              "cantonese-zheng-shui-dan",
               "cantonese-zheng-shuidan",
               "huadan-niurou",
               "jiuhuang-chaodan"
@@ -711,11 +713,13 @@
             "category": "main-tofu",
             "kind": "ext",
             "target": 8,
-            "actual": 6,
+            "actual": 8,
             "ids": [
               "cantonese-chiyou-jian-doufu",
               "cantonese-donggu-hongshao-doufu",
+              "cantonese-doufu-zheng-dan",
               "cantonese-haoyou-doufu-bao",
+              "cantonese-haoyou-doufu",
               "cantonese-niang-doufu",
               "cantonese-xia-ren-zheng-doufu",
               "cantonese-xiazi-doufu"
@@ -1716,7 +1720,7 @@
         "en": "Anhui",
         "tier": "A",
         "target": 107,
-        "actual": 96,
+        "actual": 101,
         "cells": [
           {
             "category": "main-meat",
@@ -1829,12 +1833,15 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 8,
-            "actual": 5,
+            "actual": 8,
             "ids": [
               "anhui-chunsun-chaodan",
+              "anhui-douchi-chao-dan",
               "anhui-doufu-zhengdan",
               "anhui-huotui-zhengdan",
+              "anhui-jidan-chao-fensi",
               "anhui-jiucai-chaodan",
+              "anhui-shuiwan-zheng-dan",
               "anhui-xiaren-zhengdan"
             ]
           },
@@ -1842,9 +1849,11 @@
             "category": "main-tofu",
             "kind": "ext",
             "target": 8,
-            "actual": 6,
+            "actual": 8,
             "ids": [
+              "anhui-doufu-bao",
               "anhui-doufu-shao-xiaren",
+              "anhui-jiachang-doufu",
               "anhui-roumo-zheng-doufu",
               "anhui-shaguo-doufu",
               "anhui-sun-si-doufu-pi",

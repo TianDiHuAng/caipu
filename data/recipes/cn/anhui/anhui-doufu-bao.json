@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "anhui-doufu-bao",
+  "name": {
+    "zh": "徽州豆腐煲",
+    "en": "Huizhou Tofu Claypot"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "anhui"
+  },
+  "category": [
+    "main-tofu"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 25,
+    "cook_min": 22,
+    "total_min": 47
+  },
+  "servings": 3,
+  "flavor": [
+    "savory",
+    "umami",
+    "rich"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "嫩豆腐",
+          "name_en": "silken tofu",
+          "amount": 500,
+          "unit": "g",
+          "note": "切方块",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "香菇",
+          "name_en": "shiitake mushroom",
+          "amount": 100,
+          "unit": "g",
+          "note": "切片",
+          "optional": false
+        },
+        {
+          "name": "竹笋",
+          "name_en": "bamboo shoot",
+          "amount": 100,
+          "unit": "g",
+          "note": "切薄片",
+          "optional": false
+        },
+        {
+          "name": "火腿",
+          "name_en": "ham",
+          "amount": 50,
+          "unit": "g",
+          "note": "切小片",
+          "optional": false
+        },
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 12,
+          "unit": "g",
+          "note": "切段",
+          "optional": false
+        },
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 8,
+          "unit": "g",
+          "note": "切片",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 25,
+          "unit": "ml",
+          "note": "炒料用",
+          "optional": false
+        },
+        {
+          "name": "高汤",
+          "name_en": "stock",
+          "amount": 400,
+          "unit": "ml",
+          "note": "煲汤底",
+          "optional": false
+        },
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 12,
+          "unit": "ml",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "料酒",
+          "name_en": "cooking wine",
+          "amount": 10,
+          "unit": "ml",
+          "note": "去腥",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 3,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "去腥增香",
+          "optional": false
+        },
+        {
+          "name": "香油",
+          "name_en": "sesame oil",
+          "amount": 5,
+          "unit": "ml",
+          "note": "出锅增香",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "砂锅",
+    "炒锅",
+    "刀",
+    "砧板",
+    "锅铲"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "嫩豆腐切成三厘米见方的块，放进淡盐水里泡十分钟再沥干。",
+      "time_min": 13,
+      "heat": "无火",
+      "tip": "淡盐水泡过豆腐更紧实，煲的时候不容易碎。",
+      "visual_cue": "豆腐块完整挺实，边角不塌"
+    },
+    {
+      "n": 2,
+      "text": "香菇切片，冬笋切薄片后下开水焯一分钟去掉涩味备用。",
+      "time_min": 6,
+      "heat": "大火",
+      "tip": "冬笋不焯会发涩发麻，焯一分钟就够。",
+      "visual_cue": "笋片转浅黄，闻起来无涩味"
+    },
+    {
+      "n": 3,
+      "text": "炒锅倒植物油烧热，下生姜片和火腿片小火煸两分钟出香。",
+      "time_min": 3,
+      "heat": "小火",
+      "tip": "火腿煸出油再下其他料，整锅汤都带鲜味。",
+      "visual_cue": "火腿边缘微卷，锅内有清亮油"
+    },
+    {
+      "n": 4,
+      "text": "下香菇片和冬笋片转中火炒两分钟，淋料酒炒到酒气散尽。",
+      "time_min": 3,
+      "heat": "中火",
+      "tip": "料酒一定要炒到酒气挥发，不然汤带生酒味。",
+      "visual_cue": "酒气散尽，菇片软缩出汁"
+    },
+    {
+      "n": 5,
+      "text": "倒入高汤大火烧开，加生抽、盐和白胡椒粉调好味道。",
+      "time_min": 4,
+      "heat": "大火",
+      "tip": "汤要先调好味再放豆腐，后面翻动少味道更匀。",
+      "visual_cue": "汤色浅酱黄，表面微滚"
+    },
+    {
+      "n": 6,
+      "text": "汤料倒进砂锅，放入豆腐块小火煲十二分钟至豆腐起孔。",
+      "time_min": 13,
+      "heat": "小火",
+      "tip": "砂锅小火慢煲，豆腐才会吸饱汤汁起蜂窝孔。",
+      "visual_cue": "豆腐表面起细孔，汤色转浓"
+    },
+    {
+      "n": 7,
+      "text": "撒小葱段淋芝麻油，关火静置两分钟再端上桌食用。",
+      "time_min": 3,
+      "heat": "小火",
+      "tip": "关火静置两分钟，砂锅余温会让味道再融一层。",
+      "visual_cue": "汤面浮一层薄油，葱段翠绿"
+    }
+  ],
+  "tips": [
+    "豆腐用淡盐水泡十分钟，煲的时候才不容易碎。",
+    "冬笋片先焯水，能去掉涩味和麻口的感觉。",
+    "火腿先煸出油，整锅汤的鲜味会明显提升。",
+    "砂锅小火慢煲，豆腐起孔才够入味。"
+  ],
+  "common_mistakes": [
+    "嫩豆腐直接下砂锅，煲十分钟就碎成渣。",
+    "冬笋不焯水直接煮，汤里全是涩麻味。",
+    "大火猛煲砂锅，汤汁收干豆腐还没入味。",
+    "料酒下锅就加水，汤里留一股生酒气。"
+  ],
+  "substitutions": [
+    {
+      "original": "火腿",
+      "substitute": "香菇",
+      "ratio": "50克:80克",
+      "note": "做成素版，需补三克盐。"
+    },
+    {
+      "original": "冬笋",
+      "substitute": "茭白",
+      "ratio": "100克:120克",
+      "note": "口感更嫩，不用焯水。"
+    }
+  ],
+  "variations": [
+    "加几只虾仁一起煲，鲜味会更足更鲜。",
+    "把高汤换成清水加两片咸肉，徽州土法更香。",
+    "加一把粉丝垫底，吸饱汤汁特别好吃。"
+  ],
+  "serving_suggestion": "滚烫上桌直接浇在白饭上，冬天吃浑身发热，配一碟雪菜更清口。",
+  "storage": "冷藏可放两天，复热须小火煮开三分钟，砂锅上桌前确认滚透。",
+  "nutrition_estimate": {
+    "basis": "按三人份估算",
+    "calories_kcal": 298,
+    "protein_g": 20,
+    "fat_g": 19,
+    "carbs_g": 10,
+    "sodium_mg": 820,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "gluten",
+    "sesame",
+    "soy"
+  ],
+  "diet_tags": [
+    "dairy-free"
+  ],
+  "food_safety_notes": [
+    "豆腐、火腿与笋片须彻底加热煮透，砂锅上桌前确认汤汁滚开；含腌腊火腿，钠含量偏高，剩菜冷藏不超过两天。"
+  ],
+  "origin_note": "徽州豆腐煲是山里人家冬天常做的一锅菜，嫩豆腐先用淡盐水养紧，配冬笋、香菇和一小块火腿用高汤在砂锅里慢煲。豆腐煲到起孔吸满汤汁，一锅端上桌，热气和鲜味都留在砂锅里。",
+  "tags": [
+    "徽菜",
+    "豆腐",
+    "砂锅",
+    "煲"
+  ],
+  "related_ids": [
+    "anhui-jiachang-doufu",
+    "cantonese-doufu-zheng-dan",
+    "anhui-shuiwan-zheng-dan"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}
