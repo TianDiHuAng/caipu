@@ -1,0 +1,268 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "tex-mex-breakfast-tacos",
+  "name": {
+    "zh": "德州早餐塔可",
+    "en": "Tex-Mex Breakfast Tacos"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "tex-mex"
+  },
+  "category": [
+    "breakfast"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 32,
+    "cook_min": 24,
+    "total_min": 56
+  },
+  "servings": 3,
+  "flavor": [
+    "savory",
+    "salty",
+    "rich"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "鸡蛋",
+          "name_en": "egg",
+          "amount": 200,
+          "unit": "g",
+          "note": "约四个",
+          "optional": false
+        },
+        {
+          "name": "玉米饼",
+          "name_en": "corn tortilla",
+          "amount": 150,
+          "unit": "g",
+          "note": "六张小饼",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "培根",
+          "name_en": "bacon",
+          "amount": 80,
+          "unit": "g",
+          "note": "切小片",
+          "optional": false
+        },
+        {
+          "name": "土豆",
+          "name_en": "potato",
+          "amount": 200,
+          "unit": "g",
+          "note": "切半厘米小丁",
+          "optional": false
+        },
+        {
+          "name": "切达奶酪",
+          "name_en": "cheddar cheese",
+          "amount": 50,
+          "unit": "g",
+          "note": "擦丝",
+          "optional": false
+        },
+        {
+          "name": "洋葱",
+          "name_en": "onion",
+          "amount": 50,
+          "unit": "g",
+          "note": "切小丁",
+          "optional": false
+        },
+        {
+          "name": "香菜",
+          "name_en": "cilantro",
+          "amount": 10,
+          "unit": "g",
+          "note": "切碎",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 45,
+          "unit": "ml",
+          "note": "煎土豆用",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "黑胡椒",
+          "name_en": "black pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "现磨",
+          "optional": false
+        },
+        {
+          "name": "红椒粉",
+          "name_en": "paprika",
+          "amount": 2,
+          "unit": "g",
+          "note": "增色",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "平底锅",
+    "碗",
+    "打蛋器",
+    "刀",
+    "砧板"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "土豆去皮切成半厘米小丁，泡冷水五分钟洗掉表面浮粉再沥干。",
+      "time_min": 12,
+      "heat": "无火",
+      "tip": "洗掉表面浮粉土豆丁才煎得脆，不洗容易粘成块。",
+      "visual_cue": "水变清，土豆丁干爽不粘连"
+    },
+    {
+      "n": 2,
+      "text": "平底锅中火下植物油和土豆丁，铺平煎六分钟中途翻两次面。",
+      "time_min": 8,
+      "heat": "中火",
+      "tip": "铺平别堆叠，堆在一起只会焖软不脆。，慢一点反而更稳",
+      "visual_cue": "土豆丁边缘金黄，表面起硬壳"
+    },
+    {
+      "n": 3,
+      "text": "下培根片同煎三分钟，煎到油脂析出、边缘微微卷起发脆。",
+      "time_min": 5,
+      "heat": "中火",
+      "tip": "培根先煎出油，后面炒蛋就不用另外加油。",
+      "visual_cue": "培根卷边焦脆，锅底积起油脂"
+    },
+    {
+      "n": 4,
+      "text": "加洋葱丁炒两分钟到透明，撒盐、黑胡椒和红椒粉翻匀。",
+      "time_min": 3,
+      "heat": "中火",
+      "tip": "香料跟着油炒一下，香味才被激发出来。",
+      "visual_cue": "洋葱透明，锅中飘出香料味"
+    },
+    {
+      "n": 5,
+      "text": "鸡蛋打散倒入锅中，转小火静置二十秒后用铲子大块推动。",
+      "time_min": 4,
+      "heat": "小火",
+      "tip": "小火慢炒蛋才嫩，大火十秒就变干硬。，细节上很关键",
+      "visual_cue": "蛋块柔软发亮，仍带湿润感"
+    },
+    {
+      "n": 6,
+      "text": "蛋液九成凝固时撒切达奶酪丝，关火盖盖焖一分钟让切达奶酪化开。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "关火用余温焖，切达奶酪化开而不糊底。，慢一点反而更稳",
+      "visual_cue": "奶酪融化裹住蛋块，拉丝明显"
+    },
+    {
+      "n": 7,
+      "text": "玉米饼放干锅两面各烙二十秒，趁热包入馅料撒香菜即食。",
+      "time_min": 4,
+      "heat": "中火",
+      "tip": "饼要烙到有焦斑才香，凉饼一折就裂。，这一步别图快",
+      "visual_cue": "饼面起褐色斑点，手感柔软有弹性"
+    }
+  ],
+  "tips": [
+    "土豆丁先洗去表面浮粉，煎出来才外脆里松。",
+    "培根先煎出油，炒蛋时不用再加油也不腻。",
+    "小火慢炒蛋，蛋块才嫩不发干。，细节决定成败",
+    "玉米饼上桌前现烙，凉了会发硬折裂。，多花几分钟很值得"
+  ],
+  "common_mistakes": [
+    "土豆丁堆在一起煎，外层焦了里面还生。",
+    "蛋液大火猛炒，三十秒就变成干硬的蛋渣。",
+    "切达奶酪冷着放进去，出锅还是一坨化不开。",
+    "饼提前烙好叠着放，上桌已经回软发韧。"
+  ],
+  "substitutions": [
+    {
+      "original": "培根",
+      "substitute": "火腿",
+      "ratio": "80克:90克",
+      "note": "咸度略低，盐可减一克。"
+    },
+    {
+      "original": "玉米饼",
+      "substitute": "现成薄饼",
+      "ratio": "150克:150克",
+      "note": "做成软饼更接近卷饼口感。"
+    }
+  ],
+  "variations": [
+    "加一勺酸奶油，酸香能平衡培根的咸腻。",
+    "换成黑豆做素版，口感同样扎实。，口感也更讨喜",
+    "加几滴墨西哥辣椒汁，辣味更明亮。，风味层次更丰富"
+  ],
+  "serving_suggestion": "一人两张饼现包现吃，配一杯冰咖啡或青柠水，周末早午餐最适合。",
+  "storage": "馅料冷藏可放一天，饼要单独密封保存；复热馅料用平底锅，饼用干锅重新烙十秒。",
+  "nutrition_estimate": {
+    "basis": "按三人份估算",
+    "calories_kcal": 512,
+    "protein_g": 22,
+    "fat_g": 30,
+    "carbs_g": 36,
+    "sodium_mg": 860,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "egg",
+    "milk"
+  ],
+  "diet_tags": [
+    "gluten-free"
+  ],
+  "food_safety_notes": [
+    "鸡蛋须炒至完全凝固；培根与奶酪含较高盐分和脂肪，心血管疾病人群少量食用；剩馅冷藏不超过一天并彻底复热。"
+  ],
+  "origin_note": "早餐塔可是德州早餐店的招牌，讲究饼软、蛋嫩、土豆脆。土豆切小丁洗去表面浮粉后中火煎到起壳，培根同煎出油，洋葱和香料炒香，蛋液小火慢推成大块，关火撒奶酪焖化。趁热包进现烙的玉米饼，撒一把香菜就成。",
+  "tags": [
+    "墨西哥菜",
+    "早餐",
+    "塔可",
+    "培根"
+  ],
+  "related_ids": [
+    "tex-mex-migas",
+    "tex-mex-huevos-rancheros",
+    "tex-mex-chilaquiles"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

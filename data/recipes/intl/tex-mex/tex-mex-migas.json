@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "tex-mex-migas",
+  "name": {
+    "zh": "墨西哥玉米饼炒蛋",
+    "en": "Tex-Mex Migas"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "tex-mex"
+  },
+  "category": [
+    "breakfast"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 22,
+    "cook_min": 21,
+    "total_min": 43
+  },
+  "servings": 3,
+  "flavor": [
+    "savory",
+    "spicy",
+    "rich"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "鸡蛋",
+          "name_en": "egg",
+          "amount": 200,
+          "unit": "g",
+          "note": "约四个",
+          "optional": false
+        },
+        {
+          "name": "玉米饼",
+          "name_en": "corn tortilla",
+          "amount": 120,
+          "unit": "g",
+          "note": "隔夜的，撕成小片",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "洋葱",
+          "name_en": "onion",
+          "amount": 80,
+          "unit": "g",
+          "note": "切小丁",
+          "optional": false
+        },
+        {
+          "name": "青椒",
+          "name_en": "green bell pepper",
+          "amount": 80,
+          "unit": "g",
+          "note": "切小丁",
+          "optional": false
+        },
+        {
+          "name": "番茄",
+          "name_en": "tomato",
+          "amount": 120,
+          "unit": "g",
+          "note": "去籽切丁",
+          "optional": false
+        },
+        {
+          "name": "切达奶酪",
+          "name_en": "cheddar cheese",
+          "amount": 60,
+          "unit": "g",
+          "note": "擦丝",
+          "optional": false
+        },
+        {
+          "name": "香菜",
+          "name_en": "cilantro",
+          "amount": 10,
+          "unit": "g",
+          "note": "切碎",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 45,
+          "unit": "ml",
+          "note": "煎饼片用",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "黑胡椒",
+          "name_en": "black pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "现磨",
+          "optional": false
+        },
+        {
+          "name": "孜然",
+          "name_en": "cumin",
+          "amount": 2,
+          "unit": "g",
+          "note": "磨粉",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "炒锅",
+    "碗",
+    "打蛋器",
+    "刀",
+    "砧板"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "隔夜玉米饼撕成两厘米见方的小片，摊开晾十分钟让表面发干。",
+      "time_min": 12,
+      "heat": "无火",
+      "tip": "饼片越干煎出来越脆，新鲜饼直接煎会软塌。",
+      "visual_cue": "饼片边缘干硬，手感干脆，香气也明显散出"
+    },
+    {
+      "n": 2,
+      "text": "鸡蛋磕进碗里加两克盐和黑胡椒，用打蛋器打散到颜色均匀。",
+      "time_min": 3,
+      "heat": "无火",
+      "tip": "只需打匀不用起泡，起泡的蛋炒出来发空。",
+      "visual_cue": "蛋液均匀，表面浮少量细泡"
+    },
+    {
+      "n": 3,
+      "text": "炒锅中火烧热植物油，下饼片煎四分钟到边缘金黄发脆。",
+      "time_min": 5,
+      "heat": "中火",
+      "tip": "油要够热再下饼片，温油只会把饼片泡软。",
+      "visual_cue": "饼片鼓起，边缘微焦，声响变脆"
+    },
+    {
+      "n": 4,
+      "text": "下洋葱丁和青椒丁与饼片同炒三分钟，炒到洋葱变透明。",
+      "time_min": 4,
+      "heat": "中火",
+      "tip": "蔬菜先炒出甜味，后面和蛋液才融合得匀。",
+      "visual_cue": "洋葱透明，青椒颜色转深绿"
+    },
+    {
+      "n": 5,
+      "text": "撒孜然和剩余盐翻匀，倒入蛋液转小火静置二十秒再推炒。",
+      "time_min": 4,
+      "heat": "小火",
+      "tip": "先静置再推炒，蛋才会成大块而不是碎渣。",
+      "visual_cue": "蛋液边缘凝固，锅底能整片推动"
+    },
+    {
+      "n": 6,
+      "text": "蛋液七成凝固时下番茄丁和切达奶酪丝，轻轻翻拌到切达奶酪化开。",
+      "time_min": 3,
+      "heat": "小火",
+      "tip": "切达奶酪最后放，早放会粘锅还拉不出丝。，这一步别图快",
+      "visual_cue": "奶酪融化拉丝，番茄丁仍成形"
+    },
+    {
+      "n": 7,
+      "text": "关火撒香菜碎，直接连锅端上桌趁热吃，饼片还带脆感。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "关火后再拌香菜，余温足够激出香气不蔫。",
+      "visual_cue": "香菜翠绿，蛋块金黄带脆片"
+    }
+  ],
+  "tips": [
+    "用隔夜玉米饼更合适，新鲜饼片煎不脆。",
+    "蛋液先静置再推炒，蛋块才成片不碎。，不建议随手简化",
+    "切达奶酪最后放，早放会粘锅也拉不出丝。，细节决定成败",
+    "关火后再撒香菜，余温足够激发香气。，多花几分钟很值得"
+  ],
+  "common_mistakes": [
+    "饼片刚撕就下锅，吸油变软完全没有脆感。",
+    "油温太低就下饼片，泡在油里又腻又软。",
+    "蛋液一路猛搅，炒成细碎蛋渣卖相全无。",
+    "番茄下太早久炒出水，整锅变成湿糊。，结果往往很难补救"
+  ],
+  "substitutions": [
+    {
+      "original": "玉米饼",
+      "substitute": "玉米片",
+      "ratio": "120克:100克",
+      "note": "更脆，煎的时间减两分钟。"
+    },
+    {
+      "original": "切达奶酪",
+      "substitute": "奶酪",
+      "ratio": "60克:60克",
+      "note": "拉丝效果稍弱，风味更中性。"
+    }
+  ],
+  "variations": [
+    "加一勺墨西哥辣椒碎，辣味更冲更正宗。",
+    "配一勺酸奶油，酸香能压住整锅的油腻。",
+    "加几块培根同炒，咸香更足适合周末早午餐。"
+  ],
+  "serving_suggestion": "连锅上桌配一碟辣酱和几张温热的玉米饼，也可以直接当早午餐主菜。",
+  "storage": "现做现吃口感最好，冷藏可放一天，复热时用平底锅干煎恢复脆度，别用微波炉。",
+  "nutrition_estimate": {
+    "basis": "按三人份估算",
+    "calories_kcal": 446,
+    "protein_g": 20,
+    "fat_g": 26,
+    "carbs_g": 30,
+    "sodium_mg": 720,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "egg",
+    "milk"
+  ],
+  "diet_tags": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "food_safety_notes": [
+    "鸡蛋须炒到完全凝固、无流动蛋液；含奶酪为乳制品过敏原，乳糖不耐者慎食；剩菜冷藏不超过一天并彻底复热。"
+  ],
+  "origin_note": "Migas 是德州与墨西哥边境的经典早餐，主角是隔夜玉米饼。饼片撕开晾干后中火煎到边缘发脆，与洋葱、青椒同炒，倒入蛋液小火慢推成大块，最后下番茄和奶酪，关火撒香菜。脆、软、拉丝三种口感在一锅里。",
+  "tags": [
+    "墨西哥菜",
+    "早餐",
+    "鸡蛋",
+    "玉米饼"
+  ],
+  "related_ids": [
+    "tex-mex-chilaquiles",
+    "tex-mex-huevos-rancheros",
+    "tex-mex-breakfast-tacos"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}

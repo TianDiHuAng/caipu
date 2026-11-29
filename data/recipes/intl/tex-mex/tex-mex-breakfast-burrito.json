@@ -1,0 +1,294 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "tex-mex-breakfast-burrito",
+  "name": {
+    "zh": "德州早餐卷饼",
+    "en": "Tex-Mex Breakfast Burrito"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "tex-mex"
+  },
+  "category": [
+    "breakfast"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 44,
+    "cook_min": 23,
+    "total_min": 67
+  },
+  "servings": 2,
+  "flavor": [
+    "savory",
+    "rich",
+    "spicy"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "鸡蛋",
+          "name_en": "egg",
+          "amount": 150,
+          "unit": "g",
+          "note": "约三个",
+          "optional": false
+        },
+        {
+          "name": "面粉",
+          "name_en": "all-purpose flour",
+          "amount": 240,
+          "unit": "g",
+          "note": "做两张软饼",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "黑豆",
+          "name_en": "black bean",
+          "amount": 150,
+          "unit": "g",
+          "note": "煮熟沥干",
+          "optional": false
+        },
+        {
+          "name": "土豆",
+          "name_en": "potato",
+          "amount": 120,
+          "unit": "g",
+          "note": "切小丁",
+          "optional": false
+        },
+        {
+          "name": "洋葱",
+          "name_en": "onion",
+          "amount": 60,
+          "unit": "g",
+          "note": "切丁",
+          "optional": false
+        },
+        {
+          "name": "青椒",
+          "name_en": "green bell pepper",
+          "amount": 60,
+          "unit": "g",
+          "note": "切丁",
+          "optional": false
+        },
+        {
+          "name": "切达奶酪",
+          "name_en": "cheddar cheese",
+          "amount": 60,
+          "unit": "g",
+          "note": "擦丝",
+          "optional": false
+        },
+        {
+          "name": "番茄",
+          "name_en": "tomato",
+          "amount": 80,
+          "unit": "g",
+          "note": "切丁去籽",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 60,
+          "unit": "ml",
+          "note": "煎土豆与烙饼",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 5,
+          "unit": "g",
+          "note": "调味",
+          "optional": false
+        },
+        {
+          "name": "孜然",
+          "name_en": "cumin",
+          "amount": 2,
+          "unit": "g",
+          "note": "磨粉",
+          "optional": false
+        },
+        {
+          "name": "红椒粉",
+          "name_en": "paprika",
+          "amount": 2,
+          "unit": "g",
+          "note": "增色提香",
+          "optional": false
+        },
+        {
+          "name": "黑胡椒",
+          "name_en": "black pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "现磨",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "平底锅",
+    "碗",
+    "打蛋器",
+    "刀",
+    "砧板",
+    "保鲜膜"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "面粉加三克盐和一百四十毫升温水揉成光滑面团，盖布醒二十分钟。",
+      "time_min": 24,
+      "heat": "无火",
+      "tip": "醒面到位饼才擀得开，不醒一擀就回缩。",
+      "visual_cue": "面团光滑不粘手，按下去缓慢回弹"
+    },
+    {
+      "n": 2,
+      "text": "面团分成两份擀成两毫米厚的圆饼，边缘尽量擀得均匀。",
+      "time_min": 5,
+      "heat": "无火",
+      "tip": "擀得越薄越软，太厚卷起来会顶口。，这一步别图快",
+      "visual_cue": "饼皮透光，厚薄一致，香气也明显散出"
+    },
+    {
+      "n": 3,
+      "text": "平底锅中火烧热，干锅不放油烙饼每面四十秒到起泡带焦斑。",
+      "time_min": 4,
+      "heat": "中火",
+      "tip": "干锅烙不用油，饼皮更软也更好卷。，细节上很关键",
+      "visual_cue": "饼面鼓起气泡，带浅褐色斑点"
+    },
+    {
+      "n": 4,
+      "text": "锅中下植物油炒土豆丁五分钟，加洋葱和青椒再炒三分钟。",
+      "time_min": 9,
+      "heat": "中火",
+      "tip": "土豆先下炒透，后面加蛋才有脆有软。，慢一点反而更稳",
+      "visual_cue": "土豆边缘金黄，洋葱变透明"
+    },
+    {
+      "n": 5,
+      "text": "撒盐、孜然、红椒粉和黑胡椒炒匀，倒入黑豆和番茄丁炒两分钟。",
+      "time_min": 3,
+      "heat": "中火",
+      "tip": "黑豆下锅只需回温，久炒会破皮出沙。，这一步别图快",
+      "visual_cue": "豆粒完整，锅中汁水收干，香气也明显散出"
+    },
+    {
+      "n": 6,
+      "text": "蛋液打散倒入锅中，小火慢推成大块，九成凝固时撒切达奶酪关火。",
+      "time_min": 4,
+      "heat": "小火",
+      "tip": "小火炒蛋才嫩，切达奶酪关火后靠余温化开。",
+      "visual_cue": "蛋块柔软，奶酪拉出细丝，说明火候已经到位"
+    },
+    {
+      "n": 7,
+      "text": "馅料铺在饼皮中间留出边缘，先折两侧再从下往上卷紧压实。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "两侧先折进去再卷，馅料才不会从两头漏。",
+      "visual_cue": "卷体紧实，两头封口完整，香气也明显散出"
+    },
+    {
+      "n": 8,
+      "text": "卷好的饼收口朝下放干锅烙一分钟定型，对半切开即可。",
+      "time_min": 3,
+      "heat": "中火",
+      "tip": "收口朝下烙一下才不会散开，切面也更整齐。",
+      "visual_cue": "表面带焦纹，切开层次分明"
+    }
+  ],
+  "tips": [
+    "面团必须醒足二十分钟，否则擀开就回缩。",
+    "饼皮擀薄到两毫米，卷起来才柔软不顶口。",
+    "土豆先炒透再下蛋，口感才有脆有软。，细节决定成败",
+    "卷饼两侧先折再卷，馅料才不会漏出来。"
+  ],
+  "common_mistakes": [
+    "面团不醒直接擀，一擀就缩成一团。，结果往往很难补救",
+    "饼烙得太久，凉后发硬完全卷不动。，成品很容易毁在这一步",
+    "馅料水分太多，卷好一压就渗汁破皮。，是新手常踩的坑",
+    "卷的时候只顾往上推，两头敞开全漏光。"
+  ],
+  "substitutions": [
+    {
+      "original": "面粉",
+      "substitute": "玉米饼",
+      "ratio": "240克:150克",
+      "note": "省去揉面烙饼步骤，直接包更省时。"
+    },
+    {
+      "original": "黑豆",
+      "substitute": "白豆",
+      "ratio": "150克:150克",
+      "note": "口感更绵，风味略淡。"
+    }
+  ],
+  "variations": [
+    "加一勺酸奶油和辣酱，酸辣更有德州味。",
+    "换成培根替代黑豆，咸香更浓适合肉食党。",
+    "把馅料炒得干一些，做成便当冷藏带走也方便。"
+  ],
+  "serving_suggestion": "对半切开配一杯冰咖啡，适合周末早午餐，也可以包好冷藏当作工作日的便携早餐。",
+  "storage": "整卷用保鲜膜包紧冷藏可放一天、冷冻两周；复热用平底锅加少量水加盖焖五分钟，口感接近现做。",
+  "nutrition_estimate": {
+    "basis": "按两人份估算",
+    "calories_kcal": 736,
+    "protein_g": 30,
+    "fat_g": 32,
+    "carbs_g": 80,
+    "sodium_mg": 980,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "egg",
+    "gluten",
+    "milk"
+  ],
+  "diet_tags": [
+    "vegetarian"
+  ],
+  "food_safety_notes": [
+    "鸡蛋须炒至完全凝固；含小麦面粉与乳制品，麸质与乳糖不耐者慎食；冷冻复热须彻底加热至中心烫手。"
+  ],
+  "origin_note": "早餐卷饼是德州上班族的日常，皮、馅、酱三样都得站得住。面粉加温水揉成软面团醒透，擀薄后干锅烙到起泡；土豆丁煎香，加洋葱青椒与孜然红椒粉，黑豆番茄同炒，蛋液小火推成大块，关火撒奶酪。卷紧压实再烙一分钟定型，切开层次分明。",
+  "tags": [
+    "墨西哥菜",
+    "早餐",
+    "卷饼",
+    "便携"
+  ],
+  "related_ids": [
+    "tex-mex-breakfast-tacos",
+    "tex-mex-migas",
+    "tex-mex-huevos-rancheros"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-29",
+  "updated_at": "2026-11-29"
+}
