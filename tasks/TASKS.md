@@ -2,9 +2,9 @@
 
 > 本文件由 `scripts/sync-tasks.mjs` 自动生成，请勿直接编辑。
 > 工程任务源：`tasks/engineering.json`；内容任务源：`tasks/progress.json`。
-> 生成时间：2026-11-30T01:40:35.845Z
+> 生成时间：2026-11-30T01:46:12.669Z
 
-**总览**：工程任务 49/53；菜谱内容 3262/3274（99.6%），共 660 个「菜系 × 品类」格子，59 个菜系。
+**总览**：工程任务 49/53；菜谱内容 3268/3274（99.8%），共 660 个「菜系 × 品类」格子，59 个菜系。
 
 ## 阶段 0 文档与任务清单
 
@@ -431,7 +431,7 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-### 外国菜系（1850/1935）
+### 外国菜系（1856/1935）
 
 <details><summary><b>日本料理 japanese</b> — A 级，105/107</summary>
 
@@ -930,13 +930,13 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>巴西菜 brazilian</b> — C 级，18/25</summary>
+<details><summary><b>巴西菜 brazilian</b> — C 级，21/25</summary>
 
 - [ ] `P4-brazilian/main-meat` 主菜·肉（Meat Main）目标 5，已完成 4
 - [ ] `P4-brazilian/staple-rice` 主食·饭（Rice Dish）目标 5，已完成 3
 - [ ] `P4-brazilian/snack` 小吃（Street Food）目标 5，已完成 3
 - [ ] `P4-brazilian/dessert` 甜点（Dessert）目标 5，已完成 4
-- [ ] `P4-brazilian/drink` 饮品（Drink）目标 5，已完成 2
+- [x] `P4-brazilian/drink` 饮品（Drink）目标 5，已完成 5
 - [x] `P4-brazilian/main-seafood` 主菜·海鲜（Seafood Main）目标 0，已完成 2
 
 </details>
@@ -954,11 +954,11 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>加勒比菜 caribbean</b> — C 级，20/25</summary>
+<details><summary><b>加勒比菜 caribbean</b> — C 级，23/25</summary>
 
 - [ ] `P4-caribbean/main-poultry` 主菜·禽（Poultry Main）目标 5，已完成 4
 - [ ] `P4-caribbean/main-seafood` 主菜·海鲜（Seafood Main）目标 5，已完成 4
-- [ ] `P4-caribbean/staple-rice` 主食·饭（Rice Dish）目标 5，已完成 2
+- [x] `P4-caribbean/staple-rice` 主食·饭（Rice Dish）目标 5，已完成 5
 - [ ] `P4-caribbean/drink` 饮品（Drink）目标 5，已完成 2
 - [ ] `P4-caribbean/dessert` 甜点（Dessert）目标 5，已完成 3
 - [x] `P4-caribbean/main-meat` 主菜·肉（Meat Main）目标 0，已完成 2

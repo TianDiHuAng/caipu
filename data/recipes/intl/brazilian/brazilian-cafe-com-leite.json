@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "brazilian-cafe-com-leite",
+  "name": {
+    "zh": "巴西咖啡牛奶",
+    "en": "Brazilian Cafe com Leite"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "brazilian"
+  },
+  "category": [
+    "drink"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 8,
+    "cook_min": 18,
+    "total_min": 26
+  },
+  "servings": 2,
+  "flavor": [
+    "bitter",
+    "sweet",
+    "rich"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "牛奶",
+          "name_en": "milk",
+          "amount": 400,
+          "unit": "ml",
+          "note": "全脂牛奶，奶泡更稳",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "咖啡",
+          "name_en": "coffee",
+          "amount": 20,
+          "unit": "g",
+          "note": "中细研磨，粉水比按一比十六",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 160,
+          "unit": "ml",
+          "note": "九十度左右冲咖啡",
+          "optional": false
+        },
+        {
+          "name": "白糖",
+          "name_en": "sugar",
+          "amount": 10,
+          "unit": "g",
+          "note": "按口味增减",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "小锅",
+    "咖啡滤杯",
+    "马克杯",
+    "温度计",
+    "打奶器"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "清水烧到九十度左右，静置半分钟让温度稍降。",
+      "time_min": 4,
+      "heat": "中火",
+      "tip": "刚滚开的水会烫出焦苦味，九十度冲出来更顺。",
+      "visual_cue": "锅底冒小泡、水面未翻滚"
+    },
+    {
+      "n": 2,
+      "text": "咖啡粉放进滤杯，先用少量热水润湿，等三十秒再继续注水。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "这一步让咖啡粉排气，后面萃取更均匀。",
+      "visual_cue": "粉面鼓起小气泡、体积略涨"
+    },
+    {
+      "n": 3,
+      "text": "分两到三次注水到一百六十毫升，滤完得到浓咖啡液。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "小水量慢注，萃取更完整，别一次冲满。",
+      "visual_cue": "滤杯滴速稳定、液体深棕"
+    },
+    {
+      "n": 4,
+      "text": "牛奶倒进小锅，小火加热到六十五度，边缘起小泡就离火。",
+      "time_min": 5,
+      "heat": "小火",
+      "tip": "牛奶别煮沸，超过七十度甜味会散、表面结皮。",
+      "visual_cue": "锅边起细泡、有热气上升"
+    },
+    {
+      "n": 5,
+      "text": "用打奶器把牛奶打出细密奶泡，先倒牛奶再缓缓倒入咖啡液。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "先奶后咖啡，分层更好看，喝前搅一下味道才匀。",
+      "visual_cue": "杯中有明显分层、表面奶泡细密"
+    },
+    {
+      "n": 6,
+      "text": "按个人口味加入白糖搅匀，趁热倒入杯中慢慢喝完。",
+      "time_min": 1,
+      "heat": "无火",
+      "tip": "糖在热时加更容易化开，冷了就沉底。",
+      "visual_cue": "糖完全溶解、无颗粒感"
+    }
+  ],
+  "tips": [
+    "咖啡用中细研磨，比手冲常用的稍细，配牛奶才不会寡淡。",
+    "牛奶选全脂，脂肪撑得住奶泡，喝起来也更圆。",
+    "想喝冰版就把咖啡液放凉，牛奶换成冷藏牛奶，直接加冰块。",
+    "水量控制在一百六十毫升以内，太多会把咖啡稀释成褐色牛奶。"
+  ],
+  "common_mistakes": [
+    "用刚滚开的水直接冲咖啡，成品带明显焦苦和涩感。",
+    "牛奶大火煮沸，表面结皮、奶香变淡，奶泡也打不起来。",
+    "咖啡液和牛奶一起下锅煮，牛奶被酸味影响易结絮。"
+  ],
+  "substitutions": [
+    {
+      "original": "牛奶",
+      "substitute": "燕麦奶",
+      "ratio": "400毫升对400毫升",
+      "note": "奶泡略粗，风味偏谷香，适合乳糖不耐受者。"
+    },
+    {
+      "original": "白糖",
+      "substitute": "炼乳",
+      "ratio": "10克对14克",
+      "note": "更像巴西家常口味，甜度更厚。"
+    },
+    {
+      "original": "咖啡",
+      "substitute": "速溶咖啡",
+      "ratio": "20克对8克",
+      "note": "省去滤杯步骤，直接用热水冲开。"
+    }
+  ],
+  "variations": [
+    "肉桂版：奶泡上撒一点肉桂粉，香气更暖。",
+    "冰咖啡版：咖啡液冷却后加冰块与冷牛奶，做成夏日版。",
+    "浓版：咖啡液减半，做成小杯意式风格的咖啡牛奶。"
+  ],
+  "serving_suggestion": "早餐配面包或奶酪面包，一杯约两百四十毫升；下午茶时段也合适。",
+  "storage": "现做现喝最好；咖啡液可冷藏一天，牛奶加热后不建议反复加热。",
+  "nutrition_estimate": {
+    "basis": "按两杯估算",
+    "calories_kcal": 168,
+    "protein_g": 8,
+    "fat_g": 8,
+    "carbs_g": 16,
+    "sodium_mg": 96,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "milk"
+  ],
+  "diet_tags": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "food_safety_notes": [
+    "热牛奶与热咖啡倒杯时先倒半杯，避免液体晃动溅出烫手。",
+    "打奶器接触热牛奶后先放凉再拆洗，避免烫伤。",
+    "咖啡因对儿童与孕期人群需控制量，一杯为宜。"
+  ],
+  "origin_note": "巴西是世界主要的咖啡产地，家庭早餐常见一碗热牛奶兑上浓咖啡，甜度按各家习惯调，配面包或奶酪球就是最朴素的早晨，也是办公室里随时能来一杯的日常饮品。",
+  "tags": [
+    "巴西",
+    "饮品",
+    "咖啡",
+    "牛奶",
+    "早餐"
+  ],
+  "related_ids": [
+    "brazilian-limonada",
+    "brazilian-suco-de-laranja"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-30",
+  "updated_at": "2026-11-30"
+}
