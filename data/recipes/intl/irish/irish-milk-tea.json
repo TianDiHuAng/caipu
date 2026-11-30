@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "irish-milk-tea",
+  "name": {
+    "zh": "爱尔兰奶茶",
+    "en": "Irish Milk Tea"
+  },
+  "cuisine": {
+    "region": "intl",
+    "style": "irish"
+  },
+  "category": [
+    "drink"
+  ],
+  "difficulty": 1,
+  "time": {
+    "prep_min": 8,
+    "cook_min": 10,
+    "total_min": 18
+  },
+  "servings": 2,
+  "flavor": [
+    "sweet",
+    "rich",
+    "fragrant"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "红茶",
+          "name_en": "black tea",
+          "amount": 8,
+          "unit": "g",
+          "note": "两袋浓红茶，碎叶出味快",
+          "optional": false
+        },
+        {
+          "name": "牛奶",
+          "name_en": "milk",
+          "amount": 300,
+          "unit": "ml",
+          "note": "全脂更香，别用脱脂",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 400,
+          "unit": "ml",
+          "note": "先煮茶汤用",
+          "optional": false
+        },
+        {
+          "name": "白糖",
+          "name_en": "sugar",
+          "amount": 20,
+          "unit": "g",
+          "note": "按口味增减",
+          "optional": false
+        },
+        {
+          "name": "奶油",
+          "name_en": "cream",
+          "amount": 20,
+          "unit": "ml",
+          "note": "表面淋一圈，可省",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "小锅",
+    "茶壶",
+    "量杯",
+    "马克杯",
+    "打蛋器"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "清水倒进小锅烧到边缘冒小泡，约九十度时关火，放入红茶袋。",
+      "time_min": 5,
+      "heat": "中火",
+      "tip": "水大滚会烫出茶的涩味，冒小泡时关火刚好。",
+      "visual_cue": "锅边细密小泡、水面未翻滚"
+    },
+    {
+      "n": 2,
+      "text": "盖上锅盖焖四分钟，取出茶袋轻轻挤压，别用力拧出苦水。",
+      "time_min": 4,
+      "heat": "无火",
+      "tip": "茶袋挤太用力会把单宁压出来，整杯发涩。",
+      "visual_cue": "茶汤深红透亮、香气浓"
+    },
+    {
+      "n": 3,
+      "text": "茶汤倒回锅中，加入牛奶和白糖，小火加热并不断搅动。",
+      "time_min": 4,
+      "heat": "小火",
+      "tip": "牛奶不能煮沸，边缘一冒泡就关火，否则表面结膜。",
+      "visual_cue": "液体浅褐均匀、锅边刚冒小泡"
+    },
+    {
+      "n": 4,
+      "text": "关火后把奶茶在两个杯子之间来回倒三遍，让温度与口感更顺。",
+      "time_min": 2,
+      "heat": "无火",
+      "tip": "来回倒能让奶与茶融合得更好，也让温度降得快。",
+      "visual_cue": "表面细泡均匀、颜色一致"
+    },
+    {
+      "n": 5,
+      "text": "倒入预热过的马克杯，表面淋一小圈奶油，趁热即可上桌饮用。",
+      "time_min": 1,
+      "heat": "无火",
+      "tip": "奶油提前从冰箱取出回温，才好流动成薄圈。",
+      "visual_cue": "奶油浮在表面不立刻沉底"
+    }
+  ],
+  "tips": [
+    "茶要煮得比平时浓一些，加奶后才不会被奶味完全盖住。",
+    "牛奶用全脂的更顺口，脱脂的加热后容易发稀发涩。",
+    "想更厚可以加一勺炼乳，但要减掉一半白糖。",
+    "整杯趁热喝，放凉后表面会起膜，风味也变钝。"
+  ],
+  "common_mistakes": [
+    "茶汤煮到滚开再放茶袋，成品涩味明显，加糖也压不住。",
+    "牛奶煮沸后继续加热，表面结出厚膜，喝起来颗粒感重。",
+    "茶袋泡超过八分钟，茶汤发苦，奶香完全被掩盖。"
+  ],
+  "substitutions": [
+    {
+      "original": "红茶",
+      "substitute": "伯爵茶",
+      "ratio": "8克对8克",
+      "note": "带柑橘香，喝起来更清爽。"
+    },
+    {
+      "original": "牛奶",
+      "substitute": "燕麦奶",
+      "ratio": "300毫升对300毫升",
+      "note": "加热时更容易结块，火要更小。"
+    },
+    {
+      "original": "白糖",
+      "substitute": "蜂蜜",
+      "ratio": "20克对24克",
+      "note": "等奶茶降到温热再加，避免破坏香气。"
+    }
+  ],
+  "variations": [
+    "香料版：煮茶时加一根桂皮和两粒丁香，做成冬季暖身版。",
+    "冰镇版：煮浓一倍，放凉后加满冰块，夏天喝很顺。",
+    "奶油顶版：奶油打到半发铺在表面，撒一点糖再喷火烤焦。"
+  ],
+  "serving_suggestion": "趁热配饼干或司康，下午茶时段一杯两百毫升左右最合适。",
+  "storage": "现做现喝最好，冷藏不超过一天，复热用小锅小火，别用微波炉加热到沸腾。",
+  "nutrition_estimate": {
+    "basis": "按两份估算",
+    "calories_kcal": 168,
+    "protein_g": 6,
+    "fat_g": 8,
+    "carbs_g": 18,
+    "sodium_mg": 90,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "milk"
+  ],
+  "diet_tags": [
+    "vegetarian",
+    "gluten-free"
+  ],
+  "food_safety_notes": [
+    "热奶茶温度高，倒杯时别倒太满，避免端杯时溢出烫手。",
+    "牛奶加热不能离人，沸腾后极易溢锅浇灭火苗。",
+    "奶油需冷藏保存，开封后按包装期限用完。"
+  ],
+  "origin_note": "爱尔兰人喝茶的习惯在欧洲出了名的浓，日常多用浓红茶加牛奶与糖，茶汤深、奶味重，是下午与晚饭后的固定饮品，家庭里还会用奶油在表面淋一圈增加厚度。",
+  "tags": [
+    "爱尔兰",
+    "奶茶",
+    "热饮",
+    "下午茶",
+    "红茶"
+  ],
+  "related_ids": [
+    "irish-lemon-tea",
+    "irish-coffee"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-30",
+  "updated_at": "2026-11-30"
+}

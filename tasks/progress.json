@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:31:29.087Z",
+  "generatedAt": "2026-11-30T01:40:35.746Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 660,
     "target": 3274,
-    "actual": 3254,
-    "coverage": 0.9938912645082468
+    "actual": 3262,
+    "coverage": 0.996334758704948
   },
   "regions": {
     "cn": [
@@ -5130,7 +5130,7 @@
         "en": "Indonesian",
         "tier": "B",
         "target": 38,
-        "actual": 37,
+        "actual": 38,
         "cells": [
           {
             "category": "staple-rice",
@@ -5218,9 +5218,10 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
-              "indonesian-telur-balado"
+              "indonesian-telur-balado",
+              "indonesian-tomato-scrambled-egg"
             ]
           },
           {
@@ -6221,7 +6222,7 @@
         "en": "Mediterranean",
         "tier": "B",
         "target": 38,
-        "actual": 35,
+        "actual": 36,
         "cells": [
           {
             "category": "salad",
@@ -6296,8 +6297,9 @@
             "category": "main-egg",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
+              "mediterranean-herb-omelette",
               "mediterranean-shakshuka"
             ]
           },
@@ -6619,7 +6621,7 @@
         "en": "German",
         "tier": "B",
         "target": 38,
-        "actual": 38,
+        "actual": 39,
         "cells": [
           {
             "category": "main-meat",
@@ -6654,8 +6656,9 @@
             "category": "fermented",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
+              "german-pickled-cucumber",
               "german-pickled-eggs",
               "german-sauerkraut-mit-speck",
               "german-sauerkraut"
@@ -6874,7 +6877,7 @@
         "en": "Irish",
         "tier": "C",
         "target": 25,
-        "actual": 24,
+        "actual": 25,
         "cells": [
           {
             "category": "main-meat",
@@ -6930,10 +6933,11 @@
             "category": "drink",
             "kind": "core",
             "target": 5,
-            "actual": 2,
+            "actual": 3,
             "ids": [
               "irish-coffee",
-              "irish-lemon-tea"
+              "irish-lemon-tea",
+              "irish-milk-tea"
             ]
           },
           {
@@ -6972,7 +6976,7 @@
         "en": "Nordic",
         "tier": "B",
         "target": 38,
-        "actual": 34,
+        "actual": 35,
         "cells": [
           {
             "category": "main-seafood",
@@ -7043,8 +7047,9 @@
             "category": "main-vegetable",
             "kind": "ext",
             "target": 4,
-            "actual": 1,
+            "actual": 2,
             "ids": [
+              "nordic-roasted-cauliflower-almond",
               "nordic-roasted-root-vegetables"
             ]
           },
@@ -8168,7 +8173,7 @@
         "en": "Peruvian",
         "tier": "C",
         "target": 25,
-        "actual": 29,
+        "actual": 30,
         "cells": [
           {
             "category": "main-seafood",
@@ -8221,10 +8226,11 @@
             "category": "drink",
             "kind": "core",
             "target": 5,
-            "actual": 2,
+            "actual": 3,
             "ids": [
               "peruvian-chicha-morada",
-              "peruvian-limonada"
+              "peruvian-limonada",
+              "peruvian-mint-lime-fizz"
             ]
           },
           {
@@ -8570,7 +8576,7 @@
         "en": "North African",
         "tier": "B",
         "target": 38,
-        "actual": 35,
+        "actual": 36,
         "cells": [
           {
             "category": "soup",
@@ -8616,8 +8622,9 @@
             "category": "salad",
             "kind": "core",
             "target": 6,
-            "actual": 3,
+            "actual": 4,
             "ids": [
+              "moroccan-orange-cinnamon-salad",
               "north-african-carrot-salad",
               "north-african-chickpea-salad",
               "north-african-mechouia"
@@ -8819,7 +8826,7 @@
         "en": "East African",
         "tier": "C",
         "target": 25,
-        "actual": 25,
+        "actual": 26,
         "cells": [
           {
             "category": "main-meat",
@@ -8849,10 +8856,11 @@
             "category": "soup",
             "kind": "core",
             "target": 5,
-            "actual": 2,
+            "actual": 3,
             "ids": [
               "east-african-groundnut-soup",
-              "east-african-lentil-soup"
+              "east-african-lentil-soup",
+              "east-african-pumpkin-coconut-soup"
             ]
           },
           {
