@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "shandong-hudie-haishen",
+  "name": {
+    "zh": "蝴蝶海参",
+    "en": "Butterfly Sea Cucumber"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "shandong"
+  },
+  "category": [
+    "banquet"
+  ],
+  "difficulty": 4,
+  "time": {
+    "prep_min": 30,
+    "cook_min": 25,
+    "total_min": 55
+  },
+  "servings": 4,
+  "flavor": [
+    "savory",
+    "umami",
+    "light"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "海参",
+          "name_en": "sea cucumber",
+          "amount": 400,
+          "unit": "g",
+          "note": "水发，选体厚刺挺的刺参",
+          "optional": false
+        },
+        {
+          "name": "鸡胸肉",
+          "name_en": "chicken breast",
+          "amount": 200,
+          "unit": "g",
+          "note": "去皮去筋膜",
+          "optional": false
+        },
+        {
+          "name": "虾仁",
+          "name_en": "peeled shrimp",
+          "amount": 150,
+          "unit": "g",
+          "note": "挤干水分",
+          "optional": false
+        },
+        {
+          "name": "鸡蛋",
+          "name_en": "egg",
+          "amount": 2,
+          "unit": "piece",
+          "note": "取蛋液用于上浆",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "香菇",
+          "name_en": "shiitake mushroom",
+          "amount": 40,
+          "unit": "g",
+          "note": "泡软切薄片",
+          "optional": false
+        },
+        {
+          "name": "竹笋",
+          "name_en": "bamboo shoot",
+          "amount": 60,
+          "unit": "g",
+          "note": "切薄片",
+          "optional": false
+        },
+        {
+          "name": "小白菜",
+          "name_en": "bok choy",
+          "amount": 100,
+          "unit": "g",
+          "note": "取嫩心",
+          "optional": false
+        },
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 15,
+          "unit": "g",
+          "note": "切末",
+          "optional": false
+        },
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 20,
+          "unit": "g",
+          "note": "切段",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "高汤",
+          "name_en": "stock",
+          "amount": 300,
+          "unit": "ml",
+          "note": "提鲜汤底",
+          "optional": false
+        },
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 15,
+          "unit": "ml",
+          "note": "调味提鲜",
+          "optional": false
+        },
+        {
+          "name": "料酒",
+          "name_en": "cooking wine",
+          "amount": 20,
+          "unit": "ml",
+          "note": "去腥增香",
+          "optional": false
+        },
+        {
+          "name": "玉米淀粉",
+          "name_en": "cornstarch",
+          "amount": 15,
+          "unit": "g",
+          "note": "一半上浆一半勾芡",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 3,
+          "unit": "g",
+          "note": "基础调味",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "去腥提鲜",
+          "optional": false
+        },
+        {
+          "name": "香油",
+          "name_en": "sesame oil",
+          "amount": 5,
+          "unit": "ml",
+          "note": "起锅增香",
+          "optional": false
+        },
+        {
+          "name": "猪油",
+          "name_en": "lard",
+          "amount": 20,
+          "unit": "g",
+          "note": "增香起酥",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "蒸锅",
+    "炒锅",
+    "厨刀",
+    "砧板",
+    "细孔漏勺",
+    "深盘"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "水发海参剖开腹部，挑净内壁的白色筋膜，片成连刀的蝴蝶形厚片，用清水反复冲三遍去掉腥水，捞出沥干。",
+      "time_min": 10,
+      "heat": "无火",
+      "tip": "海参遇油易化皮，容器和手指都要先擦净油分",
+      "visual_cue": "海参片呈半透明，边缘完整不卷缩"
+    },
+    {
+      "n": 2,
+      "text": "鸡胸肉与虾仁分别剁成细泥，加姜末、一半蛋液、盐和白胡椒，顺一个方向搅打到发黏上劲，摔打十几下排掉空气。",
+      "time_min": 8,
+      "heat": "无火",
+      "tip": "搅打时盆下垫冰水，蛋白质不易变性，成品更弹",
+      "visual_cue": "肉泥抱团拉丝，筷子插入能立住"
+    },
+    {
+      "n": 3,
+      "text": "香菇与竹笋切成薄片，青菜取嫩心入沸水焯半分钟，捞出过凉水后挤干，铺在盘底围成花环形状。",
+      "time_min": 5,
+      "heat": "大火",
+      "tip": "焯水时加几滴植物油，青菜不容易发黄",
+      "visual_cue": "青菜颜色转成翠绿，菜梗能折断"
+    },
+    {
+      "n": 4,
+      "text": "海参片内侧拍一层薄玉米淀粉，抹上肉泥并刮平表面，再把香菇片码成蝶翅纹路，盘中依次码放整齐。",
+      "time_min": 7,
+      "heat": "无火",
+      "tip": "拍粉能让肉泥牢牢粘住海参，蒸后不脱层",
+      "visual_cue": "肉泥与海参贴合紧密，表面平整无空隙"
+    },
+    {
+      "n": 5,
+      "text": "蒸锅烧到上汽后放盘，铺上几段小葱一同大火蒸六分钟，关火焖一分钟取出，把盘底蒸出的汤水倒回小碗备用。",
+      "time_min": 6,
+      "heat": "大火",
+      "tip": "蒸制时间宁短勿长，海参久蒸会缩成硬块",
+      "visual_cue": "肉泥完全变白定型，按压有回弹"
+    },
+    {
+      "n": 6,
+      "text": "炒锅下猪油化开，倒入高汤、生抽、料酒和蒸盘里的原汤烧沸，用剩余的玉米淀粉调水勾薄芡，淋香油后浇在海参上。",
+      "time_min": 5,
+      "heat": "中火",
+      "tip": "勾芡要离火淋入并不断搅动，避免结块成坨",
+      "visual_cue": "芡汁顺勺背流下呈稀米汤状，能挂住海参表面"
+    }
+  ],
+  "tips": [
+    "海参提前一天用纯净水冷藏泡发，中途换三次水，泡到手指能轻松掐透即可使用。",
+    "想让蝴蝶纹路更立体，可把香菇片与竹笋片交替摆放，蒸后颜色深浅分明。",
+    "上桌前沿盘边淋一圈热高汤，能防止芡汁遇冷结皮影响外观。",
+    "整道菜咸鲜为主，生抽用量需按高汤咸度调整，避免压住海参本身的海味。"
+  ],
+  "common_mistakes": [
+    "海参内壁筋膜没有清干净，成菜带有明显腥味和沙粒感。",
+    "肉泥没有搅打上劲就直接抹在海参上，蒸后肉馅散开脱层。",
+    "芡汁一次勾得太稠，浇在菜上迅速凝成厚皮，影响口感与卖相。"
+  ],
+  "substitutions": [
+    {
+      "original": "海参",
+      "substitute": "花胶",
+      "ratio": "1:1",
+      "note": "花胶需提前蒸软，蒸制时间缩短两分钟"
+    },
+    {
+      "original": "鸡胸肉",
+      "substitute": "鱼肉",
+      "ratio": "1:1",
+      "note": "选刺少的鱼柳剁泥，需额外加少许玉米淀粉增黏"
+    }
+  ],
+  "variations": [
+    "把虾仁换成蟹肉，成菜鲜味更浓，适合宴席的头菜位。",
+    "高汤改为清鸡汤并减少生抽，汤汁清亮，摆盘更适合白瓷深盘。",
+    "蒸好后改用砂锅小火煨三分钟，芡汁更浓，冬季上桌保温更好。"
+  ],
+  "serving_suggestion": "趁热整盘上桌，先展示蝴蝶造型再分餐，每人两片海参配少许垫底青菜，配一小碗清汤解腻。",
+  "storage": "当天食用最佳；未浇芡的蒸海参可冷藏保存一天，复热需重新蒸三分钟并现做芡汁，不建议冷冻。",
+  "nutrition_estimate": {
+    "basis": "按配方总用量估算，共 4 份",
+    "calories_kcal": 268,
+    "protein_g": 26,
+    "fat_g": 14,
+    "carbs_g": 9,
+    "sodium_mg": 780,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "crustacean",
+    "egg",
+    "gluten",
+    "mollusk",
+    "sesame",
+    "soy"
+  ],
+  "diet_tags": [
+    "high-protein"
+  ],
+  "food_safety_notes": [
+    "虾仁属甲壳类，对虾蟹过敏者应整道回避，不可只挑去虾仁食用。",
+    "鸡蛋与虾仁必须彻底加热至中心温度71℃以上，肉泥蒸到完全变白定型再出锅。",
+    "海参泡发全程冷藏，水温不超过5℃，泡发好的海参冷藏不超过48小时。"
+  ],
+  "origin_note": "蝴蝶海参是鲁菜宴席中的传统工艺菜，源自济南与胶东一带的官府宴，厨师把水发海参片成蝴蝶形，酿入鸡虾肉泥后蒸制，再以高汤勾芡。成菜讲究形似蝴蝶、肉质弹嫩、汤汁清鲜，是鲁菜刀工与火候并重的代表。",
+  "tags": [
+    "宴席菜",
+    "鲁菜",
+    "蒸菜",
+    "海参",
+    "刀工菜"
+  ],
+  "related_ids": [
+    "congshao-haishen",
+    "shandong-hongshao-tijin",
+    "shandong-furong-jipian"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-30",
+  "updated_at": "2026-11-30"
+}

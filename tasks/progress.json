@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:25:42.878Z",
+  "generatedAt": "2026-11-30T01:31:29.087Z",
   "rule": {
     "note": "目标数由 tier 推导：A 级核心品类 15 道/格、扩展 8 道/格（4 个）；B 级 6/4（2 个）；C 级 5 道/格（仅核心品类）",
     "tierDistribution": {
@@ -12,8 +12,8 @@
     "cuisines": 59,
     "cells": 660,
     "target": 3274,
-    "actual": 3246,
-    "coverage": 0.9914477703115455
+    "actual": 3254,
+    "coverage": 0.9938912645082468
   },
   "regions": {
     "cn": [
@@ -296,7 +296,7 @@
         "en": "Shandong",
         "tier": "A",
         "target": 107,
-        "actual": 140,
+        "actual": 142,
         "cells": [
           {
             "category": "main-seafood",
@@ -368,7 +368,7 @@
             "category": "staple-bread",
             "kind": "core",
             "target": 15,
-            "actual": 13,
+            "actual": 14,
             "ids": [
               "qiangmian-mantou",
               "shandong-caijianbing",
@@ -381,6 +381,7 @@
               "shandong-rouhuoshao",
               "shandong-tangsujianbing",
               "shandong-xibing",
+              "shandong-yousu-shaobing",
               "shandong-youxuan",
               "zhouchun-shaobing"
             ]
@@ -389,7 +390,7 @@
             "category": "banquet",
             "kind": "core",
             "target": 15,
-            "actual": 13,
+            "actual": 14,
             "ids": [
               "congshao-tijin",
               "pa-yuanke-baoyu",
@@ -397,6 +398,7 @@
               "shandong-boshan-suguo",
               "shandong-furong-jipian",
               "shandong-hongshao-tijin",
+              "shandong-hudie-haishen",
               "shandong-jiuzhuan-dachang",
               "shandong-sanbuzhan",
               "shandong-tangcu-liyu",
@@ -550,7 +552,7 @@
         "en": "Cantonese",
         "tier": "A",
         "target": 122,
-        "actual": 126,
+        "actual": 128,
         "cells": [
           {
             "category": "main-seafood",
@@ -673,8 +675,9 @@
             "category": "dessert",
             "kind": "core",
             "target": 15,
-            "actual": 13,
+            "actual": 14,
             "ids": [
+              "cantonese-fanshu-tangshui",
               "cantonese-ginger-milk-curd",
               "cantonese-hongdou-gao",
               "cantonese-lvdou-sha",
@@ -741,9 +744,10 @@
             "category": "staple-noodle",
             "kind": "ext",
             "target": 8,
-            "actual": 6,
+            "actual": 7,
             "ids": [
               "cantonese-cha-siu-noodle",
+              "cantonese-ginger-scallion-noodle",
               "cantonese-haoyou-chaomian",
               "cantonese-niunan-laomian",
               "cantonese-wonton-noodle",
@@ -1749,7 +1753,7 @@
         "en": "Anhui",
         "tier": "A",
         "target": 107,
-        "actual": 110,
+        "actual": 111,
         "cells": [
           {
             "category": "main-meat",
@@ -1913,11 +1917,12 @@
             "category": "staple-rice",
             "kind": "ext",
             "target": 8,
-            "actual": 6,
+            "actual": 7,
             "ids": [
               "anhui-caifan",
               "anhui-guoba-fan",
               "anhui-larou-men-fan",
+              "anhui-nangua-men-fan",
               "anhui-xianrou-caifan",
               "huizhou-gancai-fan",
               "huizhou-sun-men-fan"
@@ -2239,7 +2244,7 @@
         "en": "Northeastern",
         "tier": "B",
         "target": 38,
-        "actual": 43,
+        "actual": 45,
         "cells": [
           {
             "category": "main-vegetable",
@@ -2276,8 +2281,9 @@
             "category": "staple-bread",
             "kind": "core",
             "target": 6,
-            "actual": 4,
+            "actual": 5,
             "ids": [
+              "dongbei-dalieba",
               "dongbei-niandoubao",
               "dongbei-tangsanjiao",
               "dongbei-tie-bingzi",
@@ -2323,8 +2329,9 @@
             "category": "main-tofu",
             "kind": "ext",
             "target": 4,
-            "actual": 2,
+            "actual": 3,
             "ids": [
+              "dongbei-doufu-dun-liyu",
               "dongbei-jianjiao-gan-doufu",
               "dongbei-shagou-doufu-baicai"
             ]
@@ -3034,7 +3041,7 @@
         "en": "Hong Kong-Macau",
         "tier": "B",
         "target": 38,
-        "actual": 34,
+        "actual": 35,
         "cells": [
           {
             "category": "main-seafood",
@@ -3092,10 +3099,11 @@
             "category": "drink",
             "kind": "core",
             "target": 6,
-            "actual": 4,
+            "actual": 5,
             "ids": [
               "hongkong-iced-lemon-green-tea",
               "hongkong-iced-lemon-tea",
+              "hongkong-silk-milk-tea",
               "hongkong-yuan-yang",
               "hongkong-yuanyang"
             ]

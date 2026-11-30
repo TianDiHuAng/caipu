@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "anhui-nangua-men-fan",
+  "name": {
+    "zh": "南瓜焖饭",
+    "en": "Pumpkin Braised Rice"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "anhui"
+  },
+  "category": [
+    "staple-rice"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 15,
+    "cook_min": 45,
+    "total_min": 60
+  },
+  "servings": 4,
+  "flavor": [
+    "savory",
+    "sweet",
+    "fragrant"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "大米",
+          "name_en": "rice",
+          "amount": 300,
+          "unit": "g",
+          "note": "淘洗后浸泡二十分钟",
+          "optional": false
+        },
+        {
+          "name": "南瓜",
+          "name_en": "pumpkin",
+          "amount": 450,
+          "unit": "g",
+          "note": "去皮切两厘米块",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "咸肉",
+          "name_en": "salt-cured pork belly",
+          "amount": 100,
+          "unit": "g",
+          "note": "切小丁",
+          "optional": false
+        },
+        {
+          "name": "香菇",
+          "name_en": "shiitake mushroom",
+          "amount": 50,
+          "unit": "g",
+          "note": "切丁",
+          "optional": false
+        },
+        {
+          "name": "小葱",
+          "name_en": "scallion",
+          "amount": 20,
+          "unit": "g",
+          "note": "切葱花",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "猪油",
+          "name_en": "lard",
+          "amount": 20,
+          "unit": "g",
+          "note": "增香起酥",
+          "optional": false
+        },
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 15,
+          "unit": "ml",
+          "note": "调味提鲜",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 3,
+          "unit": "g",
+          "note": "基础调味",
+          "optional": false
+        },
+        {
+          "name": "清水",
+          "name_en": "water",
+          "amount": 420,
+          "unit": "ml",
+          "note": "煮制用水",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "电饭锅",
+    "炒锅",
+    "厨刀",
+    "砧板",
+    "饭勺"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "大米淘洗两遍后加清水浸泡二十分钟，沥干备用；南瓜削皮去瓤，切成两厘米见方的小块。",
+      "time_min": 10,
+      "heat": "无火",
+      "tip": "泡米能让米粒在焖制时均匀吸水，不易夹生",
+      "visual_cue": "米粒吸水后略显透明，南瓜块边缘整齐"
+    },
+    {
+      "n": 2,
+      "text": "炒锅放猪油化开，下咸肉丁小火煸到出油、边缘微黄，再加入香菇丁同炒一分钟。",
+      "time_min": 6,
+      "heat": "小火",
+      "tip": "咸肉先煸出油，饭里才有腊香而不腻",
+      "visual_cue": "咸肉丁卷边出油，香菇变软并散发香气"
+    },
+    {
+      "n": 3,
+      "text": "倒入南瓜块翻炒两分钟，加生抽与盐翻匀，让南瓜表面均匀裹上酱色后关火。",
+      "time_min": 5,
+      "heat": "中火",
+      "tip": "南瓜只炒到半熟，后面靠焖饭的水汽收尾",
+      "visual_cue": "南瓜块表面略有焦边，仍保持完整形状"
+    },
+    {
+      "n": 4,
+      "text": "把泡好的大米铺进电饭锅，倒入清水，再把炒好的南瓜、咸肉与香菇连油一起铺在米面上，摊平不搅拌。",
+      "time_min": 5,
+      "heat": "无火",
+      "tip": "料不要拌进米里，否则焖饭容易糊底",
+      "visual_cue": "配料平铺在米层上，水面高出米面约一指节"
+    },
+    {
+      "n": 5,
+      "text": "启动煮饭程序焖约二十五分钟，跳闸后继续焖十分钟不要开盖，让余温把米粒内部焖透。",
+      "time_min": 30,
+      "heat": "中火",
+      "tip": "跳闸立刻开盖会让米粒回缩，焖十分钟才松软",
+      "visual_cue": "锅盖边缘不再冒白汽，闻到南瓜与咸肉的混合香气"
+    },
+    {
+      "n": 6,
+      "text": "开盖用饭勺从锅底翻拌均匀，让南瓜块自然压散，撒上葱花再盖盖焖两分钟即可盛出。",
+      "time_min": 5,
+      "heat": "无火",
+      "tip": "翻拌要轻，南瓜太碎会让整锅饭变成糊状",
+      "visual_cue": "米粒油亮分明，南瓜软糯不稀烂"
+    }
+  ],
+  "tips": [
+    "南瓜出水多，清水比平时煮饭略少一成，饭粒才松散不黏。",
+    "没有咸肉可用香肠代替，油脂更足，盐量需减半。",
+    "用砂锅焖制锅巴更香，小火焖二十分钟后关火再焖十分钟。",
+    "南瓜皮薄嫩的部分可以保留，焖后口感更粉糯，颜色也更好看。"
+  ],
+  "common_mistakes": [
+    "清水按平时煮饭的量加足，南瓜出水后饭变成稀糊。",
+    "配料与米一起搅匀再焖，淀粉沉底导致糊锅。",
+    "焖好后立刻开盖翻动，米粒表面发硬，口感发死。"
+  ],
+  "substitutions": [
+    {
+      "original": "咸肉",
+      "substitute": "腊肠",
+      "ratio": "1:1",
+      "note": "腊肠本身带甜味，盐需减至两克"
+    },
+    {
+      "original": "猪油",
+      "substitute": "植物油",
+      "ratio": "1:1",
+      "note": "风味略淡，可加少许香油提香"
+    }
+  ],
+  "variations": [
+    "加入一小把泡软的干贝同焖，鲜味更突出，适合待客。",
+    "把南瓜换成红薯，甜味更浓，焖制时间缩短三分钟。",
+    "起锅前淋一勺热猪油并撒白胡椒，做成徽州乡间的重口版本。"
+  ],
+  "serving_suggestion": "趁热盛入饭碗压实再扣出，配一碟腌辣椒或酸豆角同食，解腻又开胃。",
+  "storage": "冷藏可存两天，复热时加一勺清水盖盖小火焖五分钟，或用蒸锅回软。",
+  "nutrition_estimate": {
+    "basis": "按配方总用量估算，共 4 份",
+    "calories_kcal": 498,
+    "protein_g": 13,
+    "fat_g": 15,
+    "carbs_g": 78,
+    "sodium_mg": 760,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "gluten",
+    "soy"
+  ],
+  "diet_tags": [
+    "dairy-free"
+  ],
+  "food_safety_notes": [
+    "咸肉属腌制肉制品，含盐量高，高血压人群应减少用量并相应减盐。",
+    "焖饭需保证米粒中心完全熟透，出现硬芯应加水再焖十分钟。",
+    "剩饭冷藏不超过两天，复热需彻底加热至中心烫口。"
+  ],
+  "origin_note": "南瓜焖饭是皖南山区秋后的家常主食，当地把老南瓜与腌了一冬的咸肉同米下锅，一锅焖出饭菜合一的咸甜味。农忙时节省时省柴，如今成了徽州土菜馆里最受欢迎的乡味主食。",
+  "tags": [
+    "主食",
+    "徽菜",
+    "焖饭",
+    "南瓜",
+    "家常"
+  ],
+  "related_ids": [
+    "anhui-caifan",
+    "anhui-xianrou-caifan",
+    "huizhou-gancai-fan"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-30",
+  "updated_at": "2026-11-30"
+}

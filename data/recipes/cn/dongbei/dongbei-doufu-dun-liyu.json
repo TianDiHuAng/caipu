@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0",
+  "content_version": 1,
+  "id": "dongbei-doufu-dun-liyu",
+  "name": {
+    "zh": "豆腐炖鲤鱼",
+    "en": "Carp Stewed with Tofu"
+  },
+  "cuisine": {
+    "region": "cn",
+    "style": "dongbei"
+  },
+  "category": [
+    "main-tofu"
+  ],
+  "difficulty": 2,
+  "time": {
+    "prep_min": 20,
+    "cook_min": 35,
+    "total_min": 55
+  },
+  "servings": 4,
+  "flavor": [
+    "savory",
+    "umami",
+    "rich"
+  ],
+  "ingredients": [
+    {
+      "group": "main",
+      "items": [
+        {
+          "name": "北豆腐",
+          "name_en": "firm tofu",
+          "amount": 450,
+          "unit": "g",
+          "note": "北豆腐，切三厘米方块",
+          "optional": false
+        },
+        {
+          "name": "鲤鱼",
+          "name_en": "carp",
+          "amount": 800,
+          "unit": "g",
+          "note": "宰杀洗净，两面改刀",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "aux",
+      "items": [
+        {
+          "name": "大葱",
+          "name_en": "Welsh onion",
+          "amount": 40,
+          "unit": "g",
+          "note": "切段",
+          "optional": false
+        },
+        {
+          "name": "姜",
+          "name_en": "ginger",
+          "amount": 20,
+          "unit": "g",
+          "note": "切片",
+          "optional": false
+        },
+        {
+          "name": "大蒜",
+          "name_en": "garlic",
+          "amount": 20,
+          "unit": "g",
+          "note": "拍碎",
+          "optional": false
+        },
+        {
+          "name": "干辣椒",
+          "name_en": "dried chili",
+          "amount": 5,
+          "unit": "g",
+          "note": "剪段",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "group": "seasoning",
+      "items": [
+        {
+          "name": "高汤",
+          "name_en": "stock",
+          "amount": 700,
+          "unit": "ml",
+          "note": "提鲜汤底",
+          "optional": false
+        },
+        {
+          "name": "生抽",
+          "name_en": "light soy sauce",
+          "amount": 30,
+          "unit": "ml",
+          "note": "调味提鲜",
+          "optional": false
+        },
+        {
+          "name": "老抽",
+          "name_en": "dark soy sauce",
+          "amount": 8,
+          "unit": "ml",
+          "note": "加深色泽",
+          "optional": false
+        },
+        {
+          "name": "料酒",
+          "name_en": "cooking wine",
+          "amount": 20,
+          "unit": "ml",
+          "note": "去腥增香",
+          "optional": false
+        },
+        {
+          "name": "白糖",
+          "name_en": "sugar",
+          "amount": 10,
+          "unit": "g",
+          "note": "提鲜调和",
+          "optional": false
+        },
+        {
+          "name": "盐",
+          "name_en": "salt",
+          "amount": 4,
+          "unit": "g",
+          "note": "基础调味",
+          "optional": false
+        },
+        {
+          "name": "白胡椒",
+          "name_en": "white pepper",
+          "amount": 2,
+          "unit": "g",
+          "note": "去腥提鲜",
+          "optional": false
+        },
+        {
+          "name": "植物油",
+          "name_en": "vegetable oil",
+          "amount": 50,
+          "unit": "ml",
+          "note": "煎炒用油",
+          "optional": false
+        }
+      ]
+    }
+  ],
+  "equipment": [
+    "炒锅",
+    "汤锅",
+    "厨刀",
+    "砧板",
+    "锅铲",
+    "汤勺"
+  ],
+  "steps": [
+    {
+      "n": 1,
+      "text": "鲤鱼去鳞去内脏后冲洗干净，用厨房纸把鱼身内外擦干，两面各斜划三刀便于入味。",
+      "time_min": 8,
+      "heat": "无火",
+      "tip": "鱼身一定要擦干，带水下锅会溅油且粘锅",
+      "visual_cue": "鱼皮干燥不打滑，刀口深度到鱼骨"
+    },
+    {
+      "n": 2,
+      "text": "炒锅烧热后倒植物油，油面起细纹时放入鲤鱼，中火煎五分钟再翻面煎三分钟。",
+      "time_min": 8,
+      "heat": "中火",
+      "tip": "煎鱼定型前不要翻动，等鱼皮自然脱离锅面再翻",
+      "visual_cue": "鱼皮金黄完整，晃动锅子鱼身能滑动"
+    },
+    {
+      "n": 3,
+      "text": "把鱼推到锅边，利用余油下大葱段、姜片、大蒜和干辣椒，小火煸到葱段变软出香。",
+      "time_min": 5,
+      "heat": "小火",
+      "tip": "葱姜煸透能压住鲤鱼的土腥味",
+      "visual_cue": "葱段边缘微黄，香味浓郁不焦"
+    },
+    {
+      "n": 4,
+      "text": "沿锅边淋入料酒与生抽、老抽，加白糖和高汤，大火烧开后撇去浮沫，转小火炖十分钟。",
+      "time_min": 12,
+      "heat": "大火",
+      "tip": "汤要一次加足，中途添水会让鱼汤发腥",
+      "visual_cue": "汤汁呈浅酱色，鱼身随汤面轻微晃动"
+    },
+    {
+      "n": 5,
+      "text": "豆腐切块后用淡盐水浸泡五分钟，捞出轻轻放入锅中鱼身周围，撒盐与白胡椒，小火再炖十二分钟。",
+      "time_min": 15,
+      "heat": "小火",
+      "tip": "豆腐先用盐水泡过不易碎，也能去豆腥",
+      "visual_cue": "豆腐表面出现细密小孔，吸饱汤汁后微微上浮"
+    },
+    {
+      "n": 6,
+      "text": "转中火收汁三分钟，用汤勺把汤不断浇在鱼身上，汤汁略稠后连锅端上桌。",
+      "time_min": 4,
+      "heat": "中火",
+      "tip": "收汁时不要用铲翻动，靠晃锅和浇汁防碎",
+      "visual_cue": "汤汁挂勺，豆腐边缘完整不散"
+    }
+  ],
+  "tips": [
+    "鲤鱼腹腔内的黑膜和脊骨血线务必刮净，这是土腥味最重的两处。",
+    "豆腐选北豆腐，久炖不易散；嫩豆腐要在最后五分钟才下锅。",
+    "想汤色奶白，煎鱼后直接冲入滚烫高汤并保持大火滚三分钟。",
+    "加几片五花肉同炖，汤更醇厚，是东北农家常见的做法。"
+  ],
+  "common_mistakes": [
+    "鱼身没擦干就下锅，油花四溅且鱼皮全部粘在锅底。",
+    "煎鱼时过早翻面，鱼皮破裂，炖后鱼身散架。",
+    "豆腐与鱼同时下锅久炖，豆腐碎成小块，汤汁浑浊。"
+  ],
+  "substitutions": [
+    {
+      "original": "鲤鱼",
+      "substitute": "草鱼",
+      "ratio": "1:1",
+      "note": "草鱼肉厚，炖制时间延长三分钟"
+    },
+    {
+      "original": "豆腐",
+      "substitute": "冻豆腐",
+      "ratio": "1:1",
+      "note": "冻豆腐需先解冻挤水，吸汁更足"
+    }
+  ],
+  "variations": [
+    "加入一把宽粉同炖，粉条吸满鱼汤，做成东北铁锅炖的风格。",
+    "把干辣椒换成一小勺黄豆酱，酱香更浓，汤汁拌饭极佳。",
+    "起锅前撒一把香菜与蒜末，清香解腻，适合夏天食用。"
+  ],
+  "serving_suggestion": "连锅上桌，先吃鱼腹肉再吃吸汁的豆腐，配一碗白米饭把汤汁浇上拌食。",
+  "storage": "冷藏可存两天，复热时加少量高汤小火加热；鱼与豆腐不建议冷冻，解冻后口感明显变差。",
+  "nutrition_estimate": {
+    "basis": "按配方总用量估算，共 4 份",
+    "calories_kcal": 418,
+    "protein_g": 38,
+    "fat_g": 24,
+    "carbs_g": 9,
+    "sodium_mg": 1020,
+    "is_estimate": true,
+    "disclaimer": "按配料表用量与常见食材成分表推算，实际数值随品牌与烹饪损耗浮动。"
+  },
+  "allergens": [
+    "fish",
+    "gluten",
+    "soy"
+  ],
+  "diet_tags": [
+    "high-protein",
+    "dairy-free"
+  ],
+  "food_safety_notes": [
+    "鲤鱼刺多且细，给儿童与老人食用前需仔细剔刺，避免卡喉。",
+    "鱼与豆腐必须彻底加热至中心温度71℃以上，鱼眼凸白、鱼肉能片层分离再出锅。",
+    "淡水鱼需烧熟煮透，不可做成半生口感，剩余汤汁冷藏不超过两天。"
+  ],
+  "origin_note": "豆腐炖鲤鱼是东北农村入冬后的家常硬菜，松花江流域盛产鲤鱼，农家用大酱或酱油配北豆腐在铁锅里慢炖，一锅端上炕桌。汤汁浓、豆腐嫩、鱼肉入味，讲究原汤泡饭，是典型的关东家常味。",
+  "tags": [
+    "家常菜",
+    "东北菜",
+    "炖菜",
+    "鲤鱼",
+    "豆腐"
+  ],
+  "related_ids": [
+    "dongbei-shagou-doufu-baicai",
+    "dongbei-jianjiao-gan-doufu",
+    "shandong-baicai-doufu"
+  ],
+  "image_url": null,
+  "image_credit": null,
+  "status": "published",
+  "created_at": "2026-11-30",
+  "updated_at": "2026-11-30"
+}
