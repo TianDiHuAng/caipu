@@ -2,9 +2,9 @@
 
 > 本文件由 `scripts/sync-tasks.mjs` 自动生成，请勿直接编辑。
 > 工程任务源：`tasks/engineering.json`；内容任务源：`tasks/progress.json`。
-> 生成时间：2026-11-30T01:46:12.669Z
+> 生成时间：2026-11-30T01:50:21.318Z
 
-**总览**：工程任务 49/53；菜谱内容 3268/3274（99.8%），共 660 个「菜系 × 品类」格子，59 个菜系。
+**总览**：工程任务 49/53；菜谱内容 3274/3274（100.0%），共 660 个「菜系 × 品类」格子，59 个菜系。
 
 ## 阶段 0 文档与任务清单
 
@@ -83,7 +83,7 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 ## 阶段 4 内容批量生产（按 progress.json 格子推进，明细见下）
 
-### 中国菜系（1412/1339）
+### 中国菜系（1415/1339）
 
 <details><summary><b>川菜 sichuan</b> — A 级，135/107</summary>
 
@@ -407,12 +407,12 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>藏餐 tibetan</b> — C 级，23/25</summary>
+<details><summary><b>藏餐 tibetan</b> — C 级，26/25</summary>
 
 - [x] `P4-tibetan/main-meat` 主菜·肉（Meat Main）目标 5，已完成 6
 - [x] `P4-tibetan/staple-bread` 主食·饼（Bread Staple）目标 5，已完成 6
 - [ ] `P4-tibetan/soup` 汤羹（Soup）目标 5，已完成 4
-- [ ] `P4-tibetan/drink` 饮品（Drink）目标 5，已完成 2
+- [x] `P4-tibetan/drink` 饮品（Drink）目标 5，已完成 5
 - [ ] `P4-tibetan/staple-noodle` 主食·面（Noodle Dish）目标 5，已完成 4
 - [x] `P4-tibetan/staple-rice` 主食·饭（Rice Dish）目标 0，已完成 1
 
@@ -431,7 +431,7 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-### 外国菜系（1856/1935）
+### 外国菜系（1859/1935）
 
 <details><summary><b>日本料理 japanese</b> — A 级，105/107</summary>
 
@@ -1028,13 +1028,13 @@ _内容任务见下方「阶段 4」章节，每个格子一行。_
 
 </details>
 
-<details><summary><b>澳新菜 australian</b> — C 级，24/25</summary>
+<details><summary><b>澳新菜 australian</b> — C 级，27/25</summary>
 
 - [ ] `P4-australian/main-seafood` 主菜·海鲜（Seafood Main）目标 5，已完成 4
 - [x] `P4-australian/bakery` 烘焙面包（Bakery）目标 5，已完成 5
 - [ ] `P4-australian/breakfast` 早餐（Breakfast）目标 5，已完成 4
 - [ ] `P4-australian/dessert` 甜点（Dessert）目标 5，已完成 4
-- [ ] `P4-australian/salad` 沙拉（Salad）目标 5，已完成 2
+- [x] `P4-australian/salad` 沙拉（Salad）目标 5，已完成 5
 - [x] `P4-australian/main-poultry` 主菜·禽（Poultry Main）目标 0，已完成 2
 - [x] `P4-australian/main-meat` 主菜·肉（Meat Main）目标 0，已完成 1
 - [x] `P4-australian/snack` 小吃（Street Food）目标 0，已完成 1
