@@ -1,29 +1,47 @@
 import type { MetadataRoute } from 'next';
-import { allCategories, allCuisines, allIngredientKeys, allRecipeIds, STATIC_SITE_URL } from '@/lib/static-data';
+import { api, SITE } from '@/lib/api';
 
-const abs = (pathname: string) => `${STATIC_SITE_URL}${pathname}`;
+export const dynamic = 'force-dynamic';
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
-  const entries: MetadataRoute.Sitemap = [
-    { url: abs('/'), lastModified: now, changeFrequency: 'daily', priority: 1 },
-    { url: abs('/cuisines/'), lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
-    { url: abs('/categories/'), lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
-    { url: abs('/ingredients/'), lastModified: now, changeFrequency: 'weekly', priority: 0.6 },
-    { url: abs('/search/'), lastModified: now, changeFrequency: 'monthly', priority: 0.4 }
-  ];
+async function allRecipeIds(): Promise<string[]> {
+  const ids: string[] = [];
+  for (let page = 1; page <= 200; page++) {
+    const res = await api.recipes({ page, pageSize: 100 });
+    if (!res?.items?.length) break;
+    ids.push(...res.items.map((r) => r.id));
+    if (res.items.length < 100) break;
+  }
+  return ids;
+}
 
-  for (const c of allCuisines()) {
-    entries.push({ url: abs(`/cuisines/${c.slug}/`), lastModified: now, changeFrequency: 'weekly', priority: 0.7 });
-  }
-  for (const c of allCategories()) {
-    entries.push({ url: abs(`/categories/${c.slug}/`), lastModified: now, changeFrequency: 'weekly', priority: 0.7 });
-  }
-  for (const key of allIngredientKeys()) {
-    entries.push({ url: abs(`/ingredients/${key}/`), lastModified: now, changeFrequency: 'monthly', priority: 0.5 });
-  }
-  for (const id of allRecipeIds()) {
-    entries.push({ url: abs(`/recipes/${id}/`), lastModified: now, changeFrequency: 'monthly', priority: 0.6 });
-  }
-  return entries;
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const base = SITE.url;
+  const staticRoutes = ['', '/cuisines', '/categories', '/ingredients', '/search'].map((p) => ({
+    url: `${base}${p}`,
+    lastModified: new Date(),
+    changeFrequency: 'daily' as const,
+    priority: p === '' ? 1 : 0.7
+  }));
+
+  const [ids, cuisines, categories] = await Promise.all([allRecipeIds(), api.cuisines(), api.categories()]);
+  const cuisineRoutes = ((cuisines as any)?.items ?? []).map((c: any) => ({
+    url: `${base}/cuisines/${c.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly' as const,
+    priority: 0.6
+  }));
+  const categoryRoutes = ((categories as any)?.items ?? []).map((c: any) => ({
+    url: `${base}/categories/${c.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly' as const,
+    priority: 0.6
+  }));
+  const recipeRoutes = ids.map((id) => ({
+    url: `${base}/recipes/${id}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.8
+  }));
+
+  return [...staticRoutes, ...cuisineRoutes, ...categoryRoutes, ...recipeRoutes];
 }

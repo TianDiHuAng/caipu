@@ -1,4 +1,4 @@
-// 有菜谱引用的食材 key（476 条，generatedAt: 2026-12-01T08:13:26.675Z）
+// 有菜谱引用的食材 key（476 条，generatedAt: 2026-12-01T09:01:42.941Z）
 // 本文件由 scripts/gen-index.mjs 自动生成，请勿手工编辑。
 export const INGREDIENT_KEYS: string[] = [
   "abalone",

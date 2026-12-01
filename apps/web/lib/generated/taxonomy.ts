@@ -1,4 +1,4 @@
-// 菜系/品类/地区节点与计数（generatedAt: 2026-12-01T08:13:26.675Z）
+// 菜系/品类/地区节点与计数（generatedAt: 2026-12-01T09:01:42.941Z）
 // 本文件由 scripts/gen-index.mjs 自动生成，请勿手工编辑。
 export type CuisineNode = { slug: string; zh: string; en: string; region: string; intro: string; count: number };
 export type CategoryNode = { slug: string; zh: string; en: string; desc: string; count: number };

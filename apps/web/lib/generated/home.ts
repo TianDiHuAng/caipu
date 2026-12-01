@@ -1,4 +1,4 @@
-// 首页最新菜谱与站点统计（generatedAt: 2026-12-01T08:13:26.675Z）
+// 首页最新菜谱与站点统计（generatedAt: 2026-12-01T09:01:42.941Z）
 // 本文件由 scripts/gen-index.mjs 自动生成，请勿手工编辑。
 export const HOME_LATEST = [
   {
@@ -195,5 +195,5 @@ export const HOME_STATS = {
   cuisines: 59,
   categories: 24,
   ingredients: 476,
-  generatedAt: "2026-12-01T08:13:26.675Z"
+  generatedAt: "2026-12-01T09:01:42.941Z"
 };

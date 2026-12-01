@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-slate-800 antialiased;
+}
+
+a {
+  @apply text-brand-700 hover:underline;
+}
+
+/* 静态导出模式的中英双语显隐：由 html[data-loc]（由 ?lang= 决定）切换 */
+html:not([data-loc='en']) .i18n-en {
+  display: none !important;
+}
+
+html[data-loc='en'] .i18n-zh {
+  display: none !important;
+}
+
+@media print {
+  header nav,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    font-size: 11pt;
+  }
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+}

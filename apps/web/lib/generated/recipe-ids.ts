@@ -1,4 +1,4 @@
-// 全量菜谱 id（3021 条，generatedAt: 2026-12-01T08:13:26.675Z）
+// 全量菜谱 id（3021 条，generatedAt: 2026-12-01T09:01:42.941Z）
 // 本文件由 scripts/gen-index.mjs 自动生成，请勿手工编辑。
 export const RECIPE_IDS: string[] = [
   "anhui-nangua-men-fan",

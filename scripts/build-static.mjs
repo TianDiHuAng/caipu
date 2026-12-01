@@ -20,7 +20,7 @@ import { spawnSync } from 'node:child_process';
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const webDir = path.join(repoRoot, 'apps', 'web');
 const appDir = path.join(webDir, 'app');
-const staticDir = path.join(webDir, 'static-app');
+const staticDir = path.join(webDir, 'app-static');
 const backupDir = path.join(webDir, '.app-server-backup');
 const outDir = path.join(webDir, 'out');
 const middlewareFile = path.join(webDir, 'middleware.ts');
