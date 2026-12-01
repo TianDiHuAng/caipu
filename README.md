@@ -4,13 +4,39 @@
 由 Fastify 提供版本化 REST API，Next.js 服务端渲染网站消费同一套接口。
 App / 小程序可直接复用 `/api/v1`，详见 [docs/MOBILE_API.md](docs/MOBILE_API.md)。
 
+- 线上站点（GitHub Pages，静态导出）：<https://tiandihuang.github.io/caipu/>
+- 源码仓库：<https://github.com/TianDiHuAng/caipu>
+- 规模：3,021 道菜谱 · 59 菜系 · 24 品类 · 476 种食材
+
+## 界面预览
+
+| 首页 | 菜系总览 |
+| --- | --- |
+| ![首页](docs/screenshots/01-home.png) | ![菜系总览](docs/screenshots/02-cuisines.png) |
+
+| 菜系详情（川菜） | 菜谱详情 |
+| --- | --- |
+| ![川菜列表](docs/screenshots/03-cuisine-sichuan.png) | ![菜谱详情](docs/screenshots/04-recipe-detail.png) |
+
+> 截图为本地 Docker 版界面；线上 Pages 版布局与功能一致（搜索改为纯前端检索，无服务端 API）。
+
+## 在线功能
+
+- 首页：菜系 / 品类 / 食材三维入口，「今天吃什么」随机推荐
+- 菜系总览与详情：59 个菜系，双语菜名、难度、耗时、标签、分页
+- 菜谱详情：份量 1–40 人换算、克/毫升 ↔ 家用计量、过敏原提示、分步做法与感官判断线索、打印视图
+- 检索：菜名 / 食材 / 菜系关键词，食材反查，中英切换
+
 ## 目录结构
 
 ```
 caipu/
 ├─ apps/
 │  ├─ api/                 # Fastify + TypeScript，/api/v1
-│  └─ web/                 # Next.js + Tailwind，SSR + SEO
+│  └─ web/                 # Next.js + Tailwind
+│     ├─ app/              # 服务端渲染页面（Docker / 本地部署）
+│     └─ app-static/       # 静态导出页面（GitHub Pages）
+├─ .github/workflows/      # pages.yml：静态导出并发布 Pages
 ├─ packages/
 │  ├─ db/                  # Drizzle ORM schema、迁移、建库
 │  └─ shared/              # 类型、份量换算、单位换算
@@ -51,6 +77,18 @@ docker compose up --build   # 网站 :3000，API :4000
 | `npm run smoke` | 起服务后对关键接口做冒烟测试 |
 | `npm run tasks:sync` | 由 `tasks/*.json` 重新生成 `tasks/TASKS.md` |
 | `npm run build:web` / `npm run start:web` | 网站生产构建 / 生产启动 |
+| `npm run build:web:static` | 静态导出到 `apps/web/out`（GitHub Pages 用） |
+
+## 部署
+
+**本地 / 服务器（服务端渲染版）**：`docker compose up --build`，网站 :3000、API :4000，数据挂在 SQLite。
+
+**GitHub Pages（静态版）**：推送到 `master` 后由 `.github/workflows/pages.yml` 自动构建发布。
+
+- 构建入口 `scripts/build-static.mjs`：先用 `scripts/gen-index.mjs` 从 `data/recipes` 生成索引，
+  再把 `apps/web/app` 临时让位给 `app-static`，以 `STATIC_EXPORT=1` 执行 `next build`，产物在 `apps/web/out`
+- `basePath` 固定为 `/caipu`，`trailingSlash: true`，索引数据位于 `/caipu/data/*.json`
+- 静态版没有服务端 API，搜索与食材反查走预生成的 `search-index.json`、`by-ingredient.json`
 
 ## 如何新增一道菜谱
 
