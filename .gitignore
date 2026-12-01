@@ -1,6 +1,13 @@
 ﻿node_modules/
 dist/
 .next/
+# 静态导出产物（GitHub Pages 构建时生成，不入库）
+out/
+apps/web/out/
+# 静态构建期间的临时备份（构建脚本自动创建并还原）
+apps/web/.app-server-backup/
+apps/web/.middleware.server.ts
+apps/web/.middleware.server.src.ts
 *.db
 *.db-journal
 data/db/

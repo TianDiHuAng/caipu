@@ -1,3 +1,14 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: 85619cd5995234b3d1364a6e82d89574_3bf0c181ed4611f1aa8b525400dc9a98
+    ReservedCode1: Vwbx1x9uHgW3+dCd6xdmp7+iypyKf/ASR8A/ZpFv75/+8QoudIIwjRWUV5CocrGoCK1emDLxUzvSRVEa3hk7ErdxlGbGvcCvkUww5Fp5fuTb60kTIRNhYUsxbuMzHYtyDaVdJITRbf+trs5j3kL0HiS66V+F3x2jkTcg42zO/WaqGRiK6/nzcfd/Apo=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: 85619cd5995234b3d1364a6e82d89574_3bf0c181ed4611f1aa8b525400dc9a98
+    ReservedCode2: Vwbx1x9uHgW3+dCd6xdmp7+iypyKf/ASR8A/ZpFv75/+8QoudIIwjRWUV5CocrGoCK1emDLxUzvSRVEa3hk7ErdxlGbGvcCvkUww5Fp5fuTb60kTIRNhYUsxbuMzHYtyDaVdJITRbf+trs5j3kL0HiS66V+F3x2jkTcg42zO/WaqGRiK6/nzcfd/Apo=
+---
+
 # 终止条件自检（2026-12-01）
 
 > 本文件为终止条件的逐项客观自检，所有结论均来自 2026-12-01 本轮实际执行的命令输出。
@@ -85,3 +96,4 @@
 2. **工作区存在大量未提交改动**：`git status --porcelain` 共 2109 条，其中 `data/recipes` 下 1975 个 JSON 改动（阶段 6 套话精修批次结果）、另有 `apps/api/src/query.ts`、`scripts/audit.mjs`、`scripts/lib/rules.mjs`、`tasks/*` 的改动及临时脚本。建议在确认验收后分批提交，避免与后续批次混淆。
 3. **Node 版本约束**：脚手架命令需 Node v22.12.0（`better-sqlite3` 原生绑定），Node v24 会因 ABI 不匹配报 `ERR_DLOPEN_FAILED`；Docker 镜像内使用 node:20，不受本机版本影响。
 4. **8 道 94 分菜谱**：安全提示偏简，非阻断项，可随内容迭代补充。
+*（内容由AI生成，仅供参考）*

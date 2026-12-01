@@ -1,3 +1,14 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: 85619cd5995234b3d1364a6e82d89574_3cfc3cc1ed4611f1afe3525400ffa3eb
+    ReservedCode1: UWnUhdmenNHCSBHyqbxcbrt3nAmaqOdBxCEYKF6xXZKuhFuNnAlozReJ4R1O12ZwCOOJg8XwULMfJ8V4KBaHzTV1SYKJS3rRG8BHTUg1AIRQyOt1MrDUvMm//HqzzqIeFjLLGwB7ROPiTzQ47orO50TCjmLLfZ/y5Voa/G5Bjt939B+Kl9iZ1OvZD0E=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: 85619cd5995234b3d1364a6e82d89574_3cfc3cc1ed4611f1afe3525400ffa3eb
+    ReservedCode2: UWnUhdmenNHCSBHyqbxcbrt3nAmaqOdBxCEYKF6xXZKuhFuNnAlozReJ4R1O12ZwCOOJg8XwULMfJ8V4KBaHzTV1SYKJS3rRG8BHTUg1AIRQyOt1MrDUvMm//HqzzqIeFjLLGwB7ROPiTzQ47orO50TCjmLLfZ/y5Voa/G5Bjt939B+Kl9iZ1OvZD0E=
+---
+
 # 阶段验收报告
 
 > 每阶段结束由本 Agent 自行运行验收检查，结果写入本文件。只记录真实执行过的命令与输出摘要，不虚构。
@@ -176,3 +187,4 @@
 ### 结论
 
 阶段 6 通过：全库套话命中归零、跨菜系文本无雷同、全库校验 0 错误、29 项自动化测试全通过、59 菜系 5% 抽检全覆盖且无 C/D 级。工作区仍有大量未提交的内容改动（`data/recipes` 下 1975 个 JSON 及少量源码/任务文件），建议验收后分批提交。
+*（内容由AI生成，仅供参考）*

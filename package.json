@@ -15,6 +15,8 @@
     "dev:api": "npm run dev -w @caipu/api",
     "dev:web": "npm run dev -w @caipu/web",
     "build:web": "npm run build -w @caipu/web",
+    "build:web:static": "node scripts/build-static.mjs",
+    "gen:index": "node scripts/gen-index.mjs",
     "start:api": "npm run start -w @caipu/api",
     "start:web": "node scripts/start-web.mjs",
     "db:init": "tsx packages/db/src/init.ts",

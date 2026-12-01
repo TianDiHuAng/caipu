@@ -1,10 +1,9 @@
 import type { MetadataRoute } from 'next';
-import { SITE } from '@/lib/api';
+import { STATIC_SITE_URL } from '@/lib/static-data';
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: [{ userAgent: '*', allow: '/', disallow: ['/recipes/*/print'] }],
-    sitemap: `${SITE.url}/sitemap.xml`,
-    host: SITE.url
+    rules: [{ userAgent: '*', allow: '/' }],
+    sitemap: `${STATIC_SITE_URL}/sitemap.xml`
   };
 }

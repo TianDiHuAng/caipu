@@ -1,45 +1,54 @@
 import type { Metadata } from 'next';
-import { api } from '@/lib/api';
-import { RecipeGrid, Pagination } from '@/components/RecipeCard';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { allIngredientKeys, ingredientOf, recipeIdsOfIngredient } from '@/lib/static-data';
+import { RecipeBrowser } from '@/components/RecipeBrowser';
+import { Dual } from '@/components/Dual';
 
+type Props = { params: { slug: string } };
 
-type Props = { params: { slug: string }; searchParams: { page?: string } };
+export function generateStaticParams() {
+  return allIngredientKeys().map((slug) => ({ slug }));
+}
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const info: any = await api.ingredient(params.slug);
+export function generateMetadata({ params }: Props): Metadata {
+  const info = ingredientOf(params.slug);
   const label = info?.zh ?? params.slug;
   return {
     title: `用${label}做的菜`,
-    description: `收录所有用到${label}的菜谱，按菜系与品类分类。`,
-    alternates: { canonical: `/ingredients/${params.slug}` }
+    description: `所有使用${label}的菜谱，含用量、处理方式与替代建议。`,
+    alternates: { canonical: `/ingredients/${params.slug}/` }
   };
 }
 
-export const dynamic = 'force-dynamic';
-
-export default async function IngredientDetail({ params, searchParams }: Props) {
-  const page = Math.max(1, Number(searchParams?.page) || 1);
-  const [info, list] = await Promise.all([api.ingredient(params.slug), api.ingredientRecipes(params.slug, page)]);
-  const label = (info as any)?.zh ?? params.slug;
-  const items = list?.items ?? [];
-  const total = list?.total ?? items.length;
+export default function IngredientDetail({ params }: Props) {
+  const info = ingredientOf(params.slug);
+  if (!info) notFound();
+  const ids = recipeIdsOfIngredient(params.slug);
 
   return (
     <>
       <nav aria-label="面包屑" className="text-sm text-slate-500">
-        <a href="/ingredients">食材反查</a> / <span>{label}</span>
+        <Link href="/ingredients">
+          <Dual zh="食材" en="Ingredients" />
+        </Link>{' '}
+        / <span>{info.zh}</span>
       </nav>
-      <h1 className="mt-2 text-2xl font-bold">用{label}做的菜</h1>
+      <h1 className="mt-2 text-2xl font-bold">
+        <Dual zh={info.zh} en={info.en || info.zh} />
+      </h1>
       <p className="mt-2 text-slate-600">
-        共 {total} 道。{(info as any)?.en ? <span className="ml-1 text-slate-500">{String((info as any).en)}</span> : null}
+        <Dual zh={`共 ${ids.length} 道菜谱用到它。`} en={`${ids.length} recipes use it.`} />
+        {info.allergens?.length ? (
+          <span className="ml-3 text-sm text-amber-800">
+            <Dual zh="过敏原提示" en="Allergen" />: {info.allergens.join('、')}
+            {info.allergens.length ? <span className="ml-1 text-slate-500">（同源食材请自行核对）</span> : null}
+          </span>
+        ) : null}
       </p>
-      {(info as any)?.allergens?.length ? (
-        <p className="mt-2 text-sm text-amber-800">过敏原提示：{(info as any).allergens.join('、')}</p>
-      ) : null}
       <div className="mt-4">
-        <RecipeGrid items={items} />
+        <RecipeBrowser ids={ids} emptyZh="暂无使用该食材的菜谱。" emptyEn="No recipes use this ingredient yet." />
       </div>
-      <Pagination total={total} page={page} pageSize={24} basePath={`/ingredients/${params.slug}`} />
     </>
   );
 }
