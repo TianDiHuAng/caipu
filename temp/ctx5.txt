@@ -1,0 +1,443 @@
+=== zhejiang/zhejiang-cai-fan-gao.json
+name: {'zh': '浙式菜饭糕', 'en': 'Pan-fried Vegetable Rice Cake', 'original': '菜饭糕'} | category: ['staple-rice'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=22] text=大米淘洗两遍，加水泡二十分钟后沥干。 || cue=米粒发白，手捏易碎 || tip=泡过米粒更饱满，煮出来才糯。
+  s1 [heat=无火 time=7] text=青菜洗净切碎，用少许盐抓一下挤水。 || cue=菜末干爽，颜色翠绿 || tip=挤掉水，饭才不湿塌。
+  s2 [heat=小火 time=6] text=咸肉切小丁，下锅小火煸出油。 || cue=肉丁透亮，油色清。 || tip=煸到透明，咸香才出来。
+  s3 [heat=无火 time=3] text=大米加清水放进电饭锅，铺上咸肉丁。 || cue=米面平整，水线清晰 || tip=水比平时少一点，饭要偏硬。
+  s4 [heat=无火 time=32] text=按下煮饭键，煮到跳闸后焖十分钟。 || cue=饭粒分明，锅边微焦 || tip=跳闸别急开盖，焖过才松。
+  s5 [heat=无火 time=4] text=趁热拌入猪油和青菜碎，加盐拌匀。 || cue=饭粒油亮，菜末分布匀 || tip=热的拌，猪油才化得开。
+  s6 [heat=无火 time=6] text=趁热把饭压进方形模具，压紧实。 || cue=饭块紧实，表面平整 || tip=压得越紧，切的时候越不散。
+  s7 [heat=无火 time=12] text=放凉后脱模，切成两厘米厚片。 || cue=块形方正，切口平整 || tip=凉透再切，切面才整齐。
+  s8 [heat=中小火 time=7] text=平底锅倒植物油，中小火把饭糕两面煎黄。 || cue=两面金黄，边缘焦脆 || tip=别急着翻，等底面结壳。
+  tips: 饭要煮得偏硬一点，压糕才不散。 | 压模时压紧实，切片才整齐。 | 放凉再切，切面才不粘刀。
+  common_mistakes: 水放多了，饭软压不成形。 | 热的时候切，全粘在刀上。 | 火太大，外面焦了里面还凉。
+  variations: 加一把虾皮，鲜味更足。 | 饭里拌一点香菇丁，香气更浓。
+  substitutions: {'original': '青菜', 'substitute': '上海青', 'ratio': '250 克:250 克', 'note': '梗多，切得更碎些。'} | {'original': '咸肉', 'substitute': '腊肠', 'ratio': '80 克:80 克', 'note': '甜香不同，盐要减。'}
+  serving_suggestion: 煎好趁热吃，配一碗汤。
+  storage: 冷藏两天，冷冻两周；复热平底锅煎三分钟。
+
+=== zhejiang/zhejiang-donggua-xiawan-tang.json
+name: {'zh': '冬瓜虾仁丸汤', 'en': 'Winter Melon and Shrimp Ball Soup', 'original': '冬瓜虾丸汤'} | category: ['soup'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=10] text=虾仁挑去背上的黑线，用刀背拍散后剁成细泥。 || cue=虾仁泥细腻，颜色粉白 || tip=刀背拍过再剁，虾仁泥才起胶。
+  s1 [heat=无火 time=6] text=虾仁泥加蛋清、淀粉、盐和姜末，顺一个方向搅。 || cue=虾仁泥发黏，能立住筷子 || tip=搅到上劲，丸子才不散。
+  s2 [heat=无火 time=4] text=分次加两勺清水，继续搅到虾仁泥发亮。 || cue=虾仁泥光泽，手感弹。 || tip=加水分次打，丸子才嫩。
+  s3 [heat=无火 time=8] text=冬瓜去皮去瓤，切成半厘米厚的薄片。 || cue=片形均匀，边缘透光 || tip=片薄一点，煮软更快入味。
+  s4 [heat=小火 time=7] text=汤锅倒清水烧到微沸，转小火挤入虾仁丸。 || cue=丸子浮起，形态圆整 || tip=水微沸就好，滚水会把丸子冲散。
+  s5 [heat=中火 time=5] text=丸子全部浮起后撇去浮沫，加冬瓜片。 || cue=汤清见底，丸子洁白 || tip=撇净浮沫，汤才清。
+  s6 [heat=中火 time=5] text=煮到冬瓜透明变软，加盐和白胡椒粉。 || cue=冬瓜透明，汤色微白 || tip=白胡椒去腥，别放太早。
+  s7 [heat=无火 time=2] text=撒葱花淋香油，关火盛碗。 || cue=汤面油花，葱花翠绿 || tip=香油关火后淋，清香不散。
+  tips: 虾仁泥要顺一个方向搅上劲，丸子才不散。 | 水微沸下丸子，滚水一冲就散。 | 冬瓜煮到透明才有甜味，别急着出锅。
+  common_mistakes: 虾仁泥没上劲，丸子下锅变虾仁糊。 | 水大滚下丸子，全冲成碎末。 | 冬瓜煮太久，化在汤里找不着。
+  variations: 加几片番茄，汤色更红润。 | 放一小把粉丝，饱腹感更强。
+  substitutions: {'original': '虾仁', 'substitute': '鲈鱼肉', 'ratio': '350 克:350 克', 'note': '去刺剁泥，鲜味更淡。'} | {'original': '冬瓜', 'substitute': '丝瓜', 'ratio': '500 克:450 克', 'note': '煮的时间减三分钟。'}
+  serving_suggestion: 夏天喝一碗，清淡解暑。
+  storage: 冷藏一天，复热小火慢煮。
+
+=== zhejiang/zhejiang-guihua-gao.json
+name: {'zh': '浙式桂花糕', 'en': 'Osmanthus Rice Cake', 'original': '桂花糕'} | category: ['dessert'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=7] text=糯米粉和粘米粉混匀，过筛两遍。 || cue=粉质蓬松，无颗粒。 || tip=筛过两遍，糕体才细腻不结块。
+  s1 [heat=无火 time=4] text=白糖加清水搅到完全化开成糖水。 || cue=水澄清，无糖粒。 || tip=糖要化净，不然蒸好有斑点。
+  s2 [heat=无火 time=8] text=糖水分次倒进粉里，边倒边搓成粗粒。 || cue=粉粒松散，手握成团 || tip=搓到能捏成团、一按就散。
+  s3 [heat=无火 time=3] text=拌入一半糖桂花，轻轻翻匀。 || cue=花香散出，粉粒带黄 || tip=桂花别揉，会失去花瓣形状。
+  s4 [heat=无火 time=6] text=模具刷一层植物油，把粉筛进去铺平。 || cue=粉面平整，厚薄一致 || tip=筛进去更松，蒸好才起层。
+  s5 [heat=无火 time=3] text=表面摆红枣片，撒上剩余糖桂花。 || cue=枣片齐整，花色分明 || tip=轻按一下，蒸好才不掉。
+  s6 [heat=大火 time=37] text=水开后上锅，大火蒸三十五分钟。 || cue=糕体鼓起，竹签不粘 || tip=锅盖留缝，水汽才不滴落。
+  s7 [heat=无火 time=14] text=取出晾到温热，脱模切成方块。 || cue=块形方正，切面细腻 || tip=凉透再切，刀口才利落。
+  tips: 粉要过筛两遍，糕体才细腻。 | 糖水少量多次加，粉才搓得松。 | 锅盖留缝蒸，表面才不起水泡。
+  common_mistakes: 水一次倒太多，粉结成团蒸不熟。 | 火太猛盖子盖死，水汽滴成坑。 | 热的时候切，糕体全塌下来。
+  variations: 中间夹一层豆沙，层次更丰富。 | 换成玫瑰酱，做成玫瑰糕。
+  substitutions: {'original': '粘米粉', 'substitute': '澄面', 'ratio': '100 克:90 克', 'note': '更透亮，口感偏弹。'} | {'original': '糖桂花', 'substitute': '干桂花加蜂蜜', 'ratio': '40 克:10 克桂花配 30 克蜂蜜', 'note': '香气更清，甜度略低。'}
+  serving_suggestion: 切块装盘，配清茶当茶点。
+  storage: 冷藏三天，冷藏后会变硬，复热蒸五分钟。
+
+=== zhejiang/zhejiang-liangban-muer.json
+name: {'zh': '凉拌木耳', 'en': 'Cold Black Fungus Salad', 'original': '凉拌木耳'} | category: ['cold-dish'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=62] text=木耳放进冷水里泡发两小时，中途换一次清水。 || cue=木耳舒展，厚度均匀 || tip=冷水泡的木耳才脆，热水泡会发软。
+  s1 [heat=无火 time=8] text=泡好的木耳剪去根部硬蒂，用手撕成均匀的小朵。 || cue=朵形完整，无硬根。 || tip=根蒂带沙，不剪吃着咯牙。
+  s2 [heat=大火 time=4] text=汤锅烧开水，下木耳焯两分钟捞出。 || cue=木耳卷起，颜色发亮 || tip=焯水杀菌，也能去掉土腥味。
+  s3 [heat=无火 time=5] text=立刻放进冰水里过凉，捞出沥干水分。 || cue=木耳爽脆，水沥得干 || tip=过凉水木耳才脆，口感差别很大。
+  s4 [heat=无火 time=5] text=大蒜剁末，小米辣切圈，香菜切段备用。 || cue=末粒均匀，香辛扑鼻 || tip=蒜末剁细，味道才融进汁里。
+  s5 [heat=无火 time=3] text=大碗放生抽、香醋、白糖和盐搅匀。 || cue=汁色清亮，糖粒消失 || tip=糖要化开，酸甜才平衡。
+  s6 [heat=无火 time=3] text=倒入木耳、蒜末和辣椒圈，抓拌均匀。 || cue=木耳裹汁，油光发亮 || tip=用手抓拌，木耳更容易入味。
+  s7 [heat=无火 time=12] text=淋香油，撒香菜段，冷藏十分钟再吃。 || cue=香菜翠绿，汁水清亮 || tip=冷藏一下更入味，口感也更脆。
+  tips: 木耳必须用冷水泡发，口感才脆。 | 焯水后立刻过冰水，脆度差别明显。 | 泡发时间不超过四小时，避免变质。
+  common_mistakes: 热水泡木耳，泡出来软塌没嚼头。 | 根部不剪，吃着满口沙。 | 提前几小时拌好，出水变淡。
+  variations: 加一把花生米，口感更丰富。 | 放几片黄瓜，清爽度提升。
+  substitutions: {'original': '干木耳', 'substitute': '银耳', 'ratio': '40 克:40 克', 'note': '泡发时间更短，口感更糯。'} | {'original': '香醋', 'substitute': '陈醋', 'ratio': '20 毫升:18 毫升', 'note': '颜色深，酸味更厚。'}
+  serving_suggestion: 作为开胃凉菜，配粥或下酒。
+  storage: 冷藏一天，隔夜会出水，吃前倒掉汤汁。
+
+=== zhejiang/zhejiang-meigan-cai-kourou-wan.json
+name: {'zh': '浙式梅干菜扣肉丸', 'en': 'Steamed Pork Balls with Preserved Vegetable', 'original': '梅干菜肉丸'} | category: ['main-meat'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=22] text=梅干菜用温水泡二十分钟，反复洗掉沙子。 || cue=菜叶舒展，水色变深 || tip=沙子洗不净，吃着硌牙。
+  s1 [heat=小火 time=7] text=挤干水分切碎，下锅倒植物油小火炒到出香。 || cue=菜末干爽，香气扑鼻 || tip=炒干水汽，香味才浓。
+  s2 [heat=无火 time=8] text=五花肉切小粒再略剁，保留一点颗粒感。 || cue=肉粒均匀，肥瘦相间 || tip=别剁成泥，咬着才香。
+  s3 [heat=无火 time=4] text=肉粒加姜末、生抽、盐和白糖抓匀。 || cue=肉料黏手，颜色变深 || tip=抓到发黏，丸子才抱团。
+  s4 [heat=无火 time=5] text=加鸡蛋和淀粉，顺一个方向搅上劲。 || cue=馅料起胶，能挂勺。 || tip=同一方向搅，丸子才不散。
+  s5 [heat=无火 time=3] text=拌入一半梅干菜碎，混合均匀。 || cue=菜肉均匀，馅色深。 || tip=菜太多会散，一半刚好。
+  s6 [heat=无火 time=7] text=手上抹水，把馅团成拳头大的丸子。 || cue=丸子圆整，表面光滑 || tip=团紧一点，蒸好才不塌。
+  s7 [heat=无火 time=4] text=丸子摆进深碗，铺上剩余梅干菜，淋生抽和老抽。 || cue=菜末覆盖，丸子半露 || tip=菜压在顶上，蒸汽香味往下走。
+  s8 [heat=大火 time=47] text=淋生抽和清水，大火蒸四十五分钟。 || cue=丸子鼓起，汤汁变深 || tip=水要加够，中途别开盖。
+  s9 [heat=无火 time=3] text=取出倒扣装盘，浇上碗底汤汁。 || cue=成形完整，汁色油亮 || tip=倒扣时用盘子压紧再翻。
+  tips: 梅干菜一定要洗净沙子，不然硌牙。 | 肉别剁成泥，留颗粒口感才好。 | 蒸的水要一次加够，中途开盖会塌。
+  common_mistakes: 肉料没搅上劲，蒸好散成渣。 | 梅干菜没炒干，成品水塌塌。 | 蒸的时间不够，中心发红。
+  variations: 丸子中间塞一颗咸蛋黄，切开更香。 | 底下垫几片芋头，吸汁很好吃。
+  substitutions: {'original': '五花肉', 'substitute': '前腿肉', 'ratio': '450 克:450 克', 'note': '更瘦，可多加 10 克淀粉。'} | {'original': '梅干菜', 'substitute': '霉干菜', 'ratio': '80 克:80 克', 'note': '风味接近，泡发时间减五分钟。'}
+  serving_suggestion: 倒扣上桌，配米饭连汁吃。
+  storage: 冷藏两天，冷冻两周；复热蒸十五分钟。
+
+=== zhejiang/zhejiang-qingzheng-baoyu.json
+name: {'zh': '清蒸鲍鱼', 'en': 'Steamed Abalone', 'original': '清蒸鲍鱼'} | category: ['main-seafood'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=12] text=鲍鱼用刷子把裙边黑膜和壳内泥沙刷净。 || cue=裙边泛白，壳内干净 || tip=黑膜不刷，蒸出来一股腥苦味。
+  s1 [heat=无火 time=6] text=取下鲍肉，去掉内脏和嘴部硬块。 || cue=鲍肉完整，无杂物。 || tip=内脏带苦，嘴部老得嚼不动。
+  s2 [heat=无火 time=6] text=在鲍肉表面切十字花刀，深度约三分之一。 || cue=刀纹整齐，肉形平整 || tip=花刀浅一点，蒸后不卷成球。
+  s3 [heat=无火 time=6] text=鲍肉放回壳里，淋料酒撒姜丝腌五分钟。 || cue=肉面湿润，姜丝铺匀 || tip=料酒去腥，姜丝提香。
+  s4 [heat=大火 time=7] text=蒸锅水大开后放进去，大火蒸六分钟。 || cue=鲍肉变白，边缘微微收缩 || tip=水开再上锅，蒸久了肉就韧。
+  s5 [heat=无火 time=3] text=取出倒掉壳内积的汤汁，撒葱丝和蒜末。 || cue=壳内干爽，葱蒜铺面 || tip=积水有腥味，必须倒掉。
+  s6 [heat=无火 time=2] text=小碗调生抽和白糖，淋在鲍鱼上。 || cue=汁液清亮，铺满壳内 || tip=汁要温一点，凉汁压香气。
+  s7 [heat=大火 time=2] text=烧热植物油浇在葱丝上，激出香气。 || cue=油花四溅，葱丝卷起 || tip=油要冒烟才浇，香气才炸开。
+  tips: 黑膜和内脏必须去净，否则带苦腥。 | 蒸的时间控制在六分钟，久了像橡皮。 | 热油浇葱丝这一步，香气全在这。
+  common_mistakes: 鲍鱼没刷黑膜，成品发苦。 | 冷水上锅蒸，肉又老又硬。 | 蒸完不倒掉壳里的水，一口腥。
+  variations: 加一勺蒜蓉酱，做成蒜蓉蒸鲍鱼。 | 淋一点绍酒，酒香更醇。
+  substitutions: {'original': '鲍鱼', 'substitute': '扇贝', 'ratio': '450 克:500 克', 'note': '蒸的时间减到四分钟。'} | {'original': '生抽', 'substitute': '蒸鱼豉油', 'ratio': '30 毫升:30 毫升', 'note': '鲜味更浓，糖可省。'}
+  serving_suggestion: 趁热吃，一个一口最鲜。
+  storage: 冷藏一天，复热蒸三分钟。
+
+=== zhejiang/zhejiang-shaoxing-zui-xia.json
+name: {'zh': '绍兴醉虾', 'en': 'Shaoxing Wine Drunken Shrimp', 'original': '醉虾'} | category: ['main-seafood'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=12] text=河虾放清水里养十分钟，吐掉泥沙后洗净。 || cue=虾身透亮，须脚完整 || tip=多换两次水，虾才干净没土味。
+  s1 [heat=小火 time=5] text=小锅倒绍兴酒、生抽和冰糖，小火煮到糖化开。 || cue=糖化开，酒香清冽。 || tip=汁一开就关火，酒香才不跑。
+  s2 [heat=无火 time=8] text=汁里放姜丝，彻底放凉到室温备用。 || cue=汁液澄澈，姜丝下沉 || tip=热汁会把虾烫熟，必须凉透。
+  s3 [heat=无火 time=4] text=虾沥干水，剪掉虾枪和长须。 || cue=虾枪平整，虾身完整 || tip=剪过更好入口，也更易入味。
+  s4 [heat=无火 time=3] text=虾放进凉透的醉汁里，加香醋和盐拌匀。 || cue=虾身浸没，汁面漂油花 || tip=醋最后放，酸味才清亮。
+  s5 [heat=无火 time=183] text=密封冷藏腌三小时，中途翻动一次。 || cue=虾壳转红，汁色变深 || tip=时间不够味进不去，别心急。
+  s6 [heat=无火 time=3] text=取出摆盘，淋两勺醉汁，撒葱段。 || cue=虾壳油亮，葱段翠绿 || tip=淋汁让表面也有酒香。
+  tips: 醉汁要彻底放凉再下虾，热汁会烫熟。 | 冷藏腌三小时以上，味道才进得去。 | 虾要活虾，肉才紧实弹牙。
+  common_mistakes: 热汁直接泡虾，虾肉全变白。 | 腌的时间不够，只有咸味没酒香。 | 虾没吐净泥沙，吃着有土味。
+  variations: 加几片柠檬，果香更清爽。 | 换成花螺同醉，口感更弹。
+  substitutions: {'original': '河虾', 'substitute': '基围虾', 'ratio': '500 克:500 克', 'note': '个头更大，腌的时间加一小时。'} | {'original': '绍兴酒', 'substitute': '花雕酒', 'ratio': '250 毫升:250 毫升', 'note': '香气更浓，甜度略高。'}
+  serving_suggestion: 冰镇后上桌，配黄酒最好。
+  storage: 冷藏不超过一天，隔夜虾肉会发软。
+
+=== zhejiang/zhejiang-shengchao-rousi.json
+name: {'zh': '绍兴生炒肉丝', 'en': 'Stir-fried Shredded Pork Shaoxing Style', 'original': '生炒肉丝'} | category: ['main-meat'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=9] text=猪里脊顺纹理切成细丝，粗细尽量一致。 || cue=丝条均匀，断面光滑 || tip=粗细一致，受热才均匀。
+  s1 [heat=无火 time=12] text=肉丝加盐、料酒和淀粉抓匀，腌十分钟上浆。 || cue=肉丝发黏，表面浆亮 || tip=上浆锁水，炒出来才嫩。
+  s2 [heat=大火 time=5] text=冬笋切细丝，放开水里焯一分钟去涩。 || cue=笋丝发白，涩味减轻 || tip=笋不焯会带涩味，压住肉的鲜。
+  s3 [heat=无火 time=4] text=韭黄洗净切段，白段和绿段分开放。 || cue=段长均匀，颜色分明 || tip=分开下锅，绿段才不会炒烂。
+  s4 [heat=大火 time=3] text=炒锅倒植物油烧到五成热，下肉丝快速划散。 || cue=肉丝根根分开，颜色转白 || tip=油温太高肉丝会粘成团。
+  s5 [heat=大火 time=2] text=下笋丝同炒一分钟，让笋吸收肉香。 || cue=笋丝泛油，锅气足。 || tip=笋丝先下，韧性才适口。
+  s6 [heat=大火 time=2] text=加生抽翻匀，先下韭黄白段炒几下。 || cue=肉丝裹酱色，笋丝透亮 || tip=白段耐炒，先下锅。
+  s7 [heat=大火 time=2] text=下韭黄绿段，淋香油翻两下立刻出锅。 || cue=韭黄翠绿，香气冲鼻 || tip=绿段断生就好，炒软就发黄。
+  tips: 肉丝上浆后静置十分钟，炒出来才嫩滑。 | 冬笋要焯水去涩，不然整盘带麻嘴感。 | 韭黄绿段最后十秒下锅，脆嫩才保得住。
+  common_mistakes: 肉丝没上浆，炒出来干柴。 | 火不够大，肉丝出水变成煮肉丝。 | 韭黄一起下锅，全炒成黄软条。
+  variations: 加几片雪菜，咸鲜更下饭。 | 放一勺糟卤，酒香更足。
+  substitutions: {'original': '猪里脊', 'substitute': '猪后腿肉', 'ratio': '350 克:350 克', 'note': '纤维更粗，切丝要更细。'} | {'original': '冬笋', 'substitute': '茭白', 'ratio': '150 克:180 克', 'note': '不用焯，口感更嫩。'}
+  serving_suggestion: 配白米饭，趁热吃最嫩。
+  storage: 冷藏一天，复热炒锅快炒。
+
+=== zhejiang/zhejiang-xianrou-donggua-geng.json
+name: {'zh': '浙式咸肉冬瓜羹', 'en': 'Salt Pork and Winter Melon Soup', 'original': '咸肉冬瓜羹'} | category: ['soup'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=8] text=咸肉用温水洗两遍，切成一毫米薄片。 || cue=肉片透光，颜色粉红 || tip=洗掉表面盐霜，汤才不齁。
+  s1 [heat=无火 time=7] text=冬瓜去皮去瓤，切成两厘米见方的块。 || cue=瓜块方整，表面湿润 || tip=块大小一致，熟的时间才齐。
+  s2 [heat=大火 time=7] text=汤锅倒清水，下咸肉片和姜片大火烧开。 || cue=汤面翻滚，浮沫聚边 || tip=冷水下肉，鲜味才煮得出来。
+  s3 [heat=小火 time=22] text=撇净浮沫，烹入料酒转小火煮二十分钟。 || cue=汤色微白，肉片卷曲 || tip=小火慢煮，咸肉的香才化进汤里。
+  s4 [heat=中火 time=11] text=下冬瓜块，中火煮十分钟到透明。 || cue=瓜块透明，边缘微软 || tip=冬瓜易烂，别煮过头。
+  s5 [heat=中火 time=2] text=尝一下咸淡，按需加盐和白胡椒粉。 || cue=汤味清鲜，胡椒微辣 || tip=咸肉本身有盐，盐要少放。
+  s6 [heat=中火 time=4] text=淀粉加水调开，淋入勾薄芡搅匀。 || cue=汤汁微稠，透亮。 || tip=边淋边搅，芡才均匀不结块。
+  s7 [heat=无火 time=2] text=撒葱花关火，盛碗上桌，看准状态再往下走，动作轻一点别弄破。 || cue=葱末翠绿，汤面油光 || tip=葱花最后撒，颜色才鲜。
+  tips: 咸肉先洗再煮，汤才不齁咸。 | 冬瓜后放，煮久了会化。 | 勾芡薄一点，清汤才透亮。
+  common_mistakes: 咸肉没洗，汤咸得下不了口。 | 冬瓜煮太久，全化成水。 | 芡粉撒着下，结成一团团。
+  variations: 加一把虾皮，鲜味更足。 | 放几片笋干，汤更有层次。
+  substitutions: {'original': '咸肉', 'substitute': '金华火腿', 'ratio': '200 克:150 克', 'note': '鲜味更浓，盐再减半。'} | {'original': '冬瓜', 'substitute': '节瓜', 'ratio': '600 克:600 克', 'note': '口感相近，煮的时间加两分钟。'}
+  serving_suggestion: 夏天配米饭，清爽不腻。
+  storage: 冷藏两天，复热须煮开。
+
+=== zhejiang/zhejiang-yousha-xiaren.json
+name: {'zh': '油爆虾', 'en': 'Oil-braised Shrimp', 'original': '油爆虾'} | category: ['main-seafood'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=10] text=河虾剪掉虾须和额剑，用牙签挑出虾线。 || cue=虾身干净，虾线全净 || tip=虾线不挑，吃着有泥沙味。
+  s1 [heat=无火 time=4] text=洗净的河虾用厨房纸吸干表面水分。 || cue=虾壳干爽，不滴水。 || tip=带水下油锅会爆油，务必吸干。
+  s2 [heat=大火 time=4] text=炒锅倒植物油烧到八成热，下虾炸半分钟。 || cue=虾身瞬间通红，壳起泡 || tip=油温够高，虾壳才一炸就脆。
+  s3 [heat=大火 time=3] text=捞出虾，把油温再升高后回锅复炸十秒。 || cue=虾壳发亮，触须卷曲 || tip=复炸一次，壳脆得能直接嚼。
+  s4 [heat=中火 time=3] text=另起锅留底油，下姜末和葱段炒香。 || cue=葱段微黄，香气散出 || tip=葱姜炒出香，甜酸汁才不寡。
+  s5 [heat=小火 time=4] text=加生抽、白糖、香醋和料酒，小火熬到微稠。 || cue=汤汁起泡，色泽红亮 || tip=糖化了汁才有挂力。
+  s6 [heat=大火 time=2] text=倒入炸好的河虾，大火快速翻匀裹汁。 || cue=每只虾都裹上红汁。 || tip=虾下锅就翻，久了壳就软了。
+  s7 [heat=无火 time=2] text=淋香油出锅，趁热吃壳最脆。 || cue=表面油亮，虾壳通红 || tip=香油最后点，香气更清。
+  tips: 虾要吸干水分再下油锅，否则溅油厉害。 | 复炸十秒，虾壳才脆到能嚼。 | 汁熬到微稠再下虾，才能挂得住。
+  common_mistakes: 虾没剪须，吃的时候扎嘴。 | 油温不够，虾壳软塌吸油。 | 汁太稀，虾泡在汤里不脆。
+  variations: 加一点番茄酱，颜色更红亮。 | 放几段干辣椒，甜中带辣。
+  substitutions: {'original': '河虾', 'substitute': '基围虾', 'ratio': '500 克:500 克', 'note': '个头大，炸的时间加二十秒。'} | {'original': '香醋', 'substitute': '米醋', 'ratio': '10 毫升:10 毫升', 'note': '酸味更冲，糖可略加。'}
+  serving_suggestion: 连壳吃，配黄酒最对味。
+  storage: 冷藏一天，复热用炒锅干煸回脆。
+
+=== zhejiang/zhejiang-yucao-geng.json
+name: {'zh': '浙式鱼胶羹', 'en': 'Fish Maw Soup', 'original': '鱼胶羹'} | category: ['soup'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=28] text=鱼胶提前用冷水泡软，泡到按压有弹性。 || cue=胶体柔软，能弯折。 || tip=泡不透会发硬，煮再久也咬不动。
+  s1 [heat=无火 time=5] text=鱼胶切细丝，用姜丝和料酒抓匀去腥。 || cue=丝条均匀，无黏液。 || tip=抓过再冲一下，腥味更淡。
+  s2 [heat=无火 time=5] text=鸡胸肉切细丝，加少许淀粉抓匀上浆。 || cue=肉丝滑手，根根分开 || tip=上浆后煮出来才嫩，这一点别省，经验就是这么来的。
+  s3 [heat=大火 time=6] text=汤锅倒清水，放姜丝大火烧开。 || cue=汤面翻滚，姜香出。 || tip=水开再下料，汤才清。
+  s4 [heat=中小火 time=17] text=下鱼胶丝煮十五分钟，煮到胶质变软。 || cue=丝条透明，汤略稠。 || tip=中小火慢煮，胶质才化开。
+  s5 [heat=中小火 time=6] text=下鸡肉丝滑散，煮到肉丝变白浮起。 || cue=肉丝雪白，条条分明 || tip=肉丝一下锅就滑开，别结团。
+  s6 [heat=中小火 time=3] text=加盐和白胡椒粉调味，撇净浮沫。 || cue=汤清味鲜，浮沫除净 || tip=胡椒最后放，香气才在。
+  s7 [heat=中小火 time=4] text=淀粉加水调开，缓缓淋入勾薄芡。 || cue=汤汁微稠，能挂勺。 || tip=边淋边搅，芡才不结块。
+  s8 [heat=无火 time=2] text=关火淋蛋清，轻轻推成蛋花。 || cue=蛋花细白，浮在表面 || tip=余温足够，蛋花才嫩。
+  s9 [heat=无火 time=2] text=淋香油，撒葱花盛碗，看准状态再往下走，动作轻一点别弄破。 || cue=表面油光，葱末翠绿 || tip=香油最后点，香气才清。
+  tips: 鱼胶必须泡透，否则煮不软。 | 勾芡要薄，太稠就成糊了。 | 蛋清关火后淋，蛋花才嫩。
+  common_mistakes: 鱼胶没泡透，咬着像橡皮。 | 芡粉直接下锅，凝成一坨。 | 大火煮蛋清，蛋花发硬起泡。
+  variations: 加几片火腿，鲜味更浓。 | 放一小把枸杞，颜色更亮。
+  substitutions: {'original': '鱼胶', 'substitute': '银耳', 'ratio': '150 克:120 克', 'note': '胶质相近，煮的时间减五分钟。'} | {'original': '鸡胸肉', 'substitute': '鸡腿肉', 'ratio': '200 克:200 克', 'note': '更嫩，煮的时间缩短两分钟。'}
+  serving_suggestion: 热汤上桌，餐前一碗最舒服。
+  storage: 冷藏两天，复热须煮开。
+
+=== zhejiang/zhejiang-zhima-tuan.json
+name: {'zh': '麻团', 'en': 'Sesame Glutinous Rice Ball', 'original': '麻团'} | category: ['snack'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=6] text=糯米粉加白糖，分次倒温水搅成絮状。 || cue=粉成絮状，无干粉。 || tip=水慢慢加，面团软硬才合适。
+  s1 [heat=无火 time=25] text=揉成光滑面团，盖湿布醒二十分钟。 || cue=面团光滑，按压回弹 || tip=醒过的面团不裂，包馅才好捏。
+  s2 [heat=无火 time=9] text=面团分成十二个小剂子，逐个搓圆按扁。 || cue=剂子圆整，边缘无裂 || tip=大小一致，炸的时间才同步。
+  s3 [heat=无火 time=12] text=按扁的剂子包入一勺红豆沙，收口捏紧搓圆。 || cue=圆球光洁，无裂缝。 || tip=收口捏牢，炸的时候才不会漏馅。
+  s4 [heat=无火 time=6] text=圆球表面沾一层清水，滚上白芝麻。 || cue=芝麻裹满，分布均匀 || tip=沾水芝麻才粘得牢，不掉进油锅。
+  s5 [heat=小火 time=5] text=炒锅倒植物油烧到四成热，下麻团小火炸。 || cue=麻团浮起，慢慢膨胀 || tip=低油温慢慢炸，里面才熟外壳不焦。
+  s6 [heat=小火 time=5] text=用锅铲轻轻按压麻团，压一次鼓一次。 || cue=体积变大，表面圆鼓 || tip=边炸边压，麻团才会空心鼓大。
+  s7 [heat=小火 time=4] text=炸到金黄浮起，捞出沥油。 || cue=外壳金黄，芝麻喷香 || tip=颜色金黄就捞出，再炸会发黑。
+  tips: 油温控制在四成热，太高外面焦里面生。 | 边炸边用铲子压，麻团才鼓得又圆又空。 | 表面沾水再滚芝麻，炸的时候不掉。
+  common_mistakes: 油温太高，麻团裂开漏馅。 | 不压麻团，炸出来是实心硬球。 | 收口没捏紧，炸时豆沙流进油里。
+  variations: 馅里加一小块猪油，更香润。 | 换成芋泥馅，口感更绵。
+  substitutions: {'original': '红豆沙', 'substitute': '黑芝麻馅', 'ratio': '120 克:110 克', 'note': '香气更浓，糖可减。'} | {'original': '白芝麻', 'substitute': '黑芝麻', 'ratio': '80 克:80 克', 'note': '颜色深，炸时不易看出焦。'}
+  serving_suggestion: 趁热吃，配一杯豆浆。
+  storage: 当日吃完，冷藏后外壳会软。
+
+=== chaoshan/chaoshan-caipudan.json
+name: {'zh': '菜脯蛋', 'en': 'Preserved Radish Omelette', 'original': '菜脯蛋'} | category: ['main-egg'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=12] text=萝卜干切成小丁，用清水泡十分钟去掉多余盐分。 || cue=萝卜干回软，水色微黄 || tip=泡一下减咸，不然整盘发齁。
+  s1 [heat=无火 time=4] text=挤干萝卜干的水分，用手攥得越干越好。 || cue=干爽成团，体积缩小 || tip=水分挤干，下锅才不会爆油。
+  s2 [heat=无火 time=5] text=鸡蛋打进碗里，加白糖和白胡椒粉打散。 || cue=蛋液起泡，颜色均匀 || tip=糖提鲜，胡椒压蛋腥。
+  s3 [heat=中火 time=4] text=平底锅倒一半植物油，中火下萝卜干丁炒香。 || cue=丁粒微焦，咸香扑鼻 || tip=萝卜干先炒，香气才出得来。
+  s4 [heat=无火 time=2] text=炒好的萝卜干倒进蛋液里，撒葱花拌匀。 || cue=蛋液裹料，分布均匀 || tip=趁热拌，蛋液吸收萝卜干的香。
+  s5 [heat=小火 time=3] text=锅里补剩下的植物油，转小火倒入蛋液。 || cue=蛋液铺满锅底 || tip=小火慢煎，底面才金黄不焦。
+  s6 [heat=小火 time=3] text=底面凝固后翻面，再煎一分钟至全熟。 || cue=两面金黄，边缘微焦 || tip=翻面前晃锅，蛋饼能动才好翻。
+  s7 [heat=无火 time=3] text=出锅切块，趁热配粥吃，看准状态再往下做，动作要轻，别把食材弄碎。 || cue=块形方正，蛋香扑鼻 || tip=趁热吃，蛋香最浓。
+  tips: 萝卜干先泡再挤干，咸淡才适中。 | 全程小火煎，火大了外面焦里面生。 | 蛋液里加一点糖，鲜味更突出。
+  common_mistakes: 萝卜干不泡，咸得下不去口。 | 大火煎，底面焦黑里面还流汁。 | 翻面太早，蛋饼碎成块。
+  variations: 加一勺虾米，鲜味更足。 | 放几粒豆豉，咸香更浓。
+  substitutions: {'original': '萝卜干', 'substitute': '梅菜', 'ratio': '80 克:80 克', 'note': '甜一些，糖可减半。'} | {'original': '鸡蛋', 'substitute': '鸭蛋', 'ratio': '4 个:4 个', 'note': '蛋香更浓，腥味也重。'}
+  serving_suggestion: 早餐配白粥，简单又满足。
+  storage: 冷藏一天，复热用平底锅小火。
+
+=== chaoshan/chaoshan-chao-guotiao.json
+name: {'zh': '潮汕炒粿条', 'en': 'Fried Rice Noodles Chaoshan Style', 'original': '炒粿条'} | category: ['staple-noodle'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=8] text=牛肉逆纹切成薄片，加淀粉和一点生抽抓匀。 || cue=片薄均匀，表面浆亮 || tip=逆纹切才有嫩度，顺纹嚼不动。
+  s1 [heat=无火 time=5] text=河粉用手轻轻抖散，粘连的地方撕开。 || cue=条条分开，不断不碎 || tip=提前抖散，下锅才不结块。
+  s2 [heat=大火 time=5] text=炒锅烧到冒烟，倒植物油滑一遍锅再倒出。 || cue=锅壁挂油，光可鉴人 || tip=热锅滑油，河粉才不粘锅底。
+  s3 [heat=大火 time=3] text=补油下牛肉片，大火快速划散盛出。 || cue=肉片变色，边缘微卷 || tip=牛肉断生就盛，回锅还要再炒。
+  s4 [heat=大火 time=3] text=锅里倒蛋液炒成蛋块，盛出备用。 || cue=蛋块蓬松，颜色金黄 || tip=蛋炒得嫩一点，回锅不散。
+  s5 [heat=大火 time=4] text=下河粉，用筷子抖散翻炒，沿锅边淋清水。 || cue=河粉松开，锅气升腾 || tip=淋水防粘，一次别倒太多。
+  s6 [heat=大火 time=3] text=加生抽、老抽和沙茶酱，快速翻匀上色。 || cue=河粉裹色，色泽酱红 || tip=酱要沿锅边淋，香气更冲。
+  s7 [heat=大火 time=3] text=倒回牛肉、蛋块，加豆芽和韭菜大火翻匀。 || cue=豆芽断生，韭菜翠绿 || tip=韭菜最后十秒，脆嫩才好吃。
+  s8 [heat=无火 time=2] text=尝味补盐，出锅装盘趁热吃。 || cue=干爽不粘，油亮诱人 || tip=河粉吸味，盐要最后放。
+  tips: 热锅滑油再炒，河粉才不粘成团。 | 用筷子抖散比锅铲翻更不易断。 | 沙茶酱是潮汕炒粿条的关键风味。
+  common_mistakes: 锅不够热，河粉全粘在锅底。 | 一次下太多，河粉炒不透。 | 韭菜早放，炒成黄软条。
+  variations: 加几只鲜虾，升级成海鲜炒粿条。 | 淋一勺沙茶酱在盘边，蘸着吃。
+  substitutions: {'original': '河粉', 'substitute': '米粉', 'ratio': '400 克:350 克', 'note': '更细，炒的时间减一分钟。'} | {'original': '牛肉', 'substitute': '猪肉', 'ratio': '150 克:150 克', 'note': '口感更软，腌时多加淀粉。'}
+  serving_suggestion: 趁热吃，配一碗清汤。
+  storage: 冷藏一天，复热炒锅快炒。
+
+=== chaoshan/chaoshan-lu-e.json
+name: {'zh': '潮汕卤鹅', 'en': 'Chaoshan Braised Goose', 'original': '卤鹅'} | category: ['main-poultry'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=18] text=整只鹅冲洗干净，拔净细毛，剪去尾部油脂腺。 || cue=鹅皮光洁，无残毛。 || tip=尾腺不去，卤出来有一股腥臊味。
+  s1 [heat=大火 time=10] text=鹅放冷水锅里焯水，加姜片和料酒去腥。 || cue=浮沫厚厚一层，汤变浑 || tip=冷水下锅，血沫才会慢慢逼出来。
+  s2 [heat=无火 time=6] text=捞出鹅用温水冲净浮沫，擦干表面水分。 || cue=鹅身干净，皮面紧实 || tip=冲净浮沫，卤水才清不腥。
+  s3 [heat=大火 time=8] text=汤锅放清水、生抽、老抽、冰糖和盐烧开。 || cue=汤色深褐，咸香扑鼻 || tip=先调味再下鹅，咸淡才好掌握。
+  s4 [heat=小火 time=12] text=下八角、桂皮、花椒、姜、蒜和葱结，小火煮十分钟。 || cue=香气浓郁，汤面微沸 || tip=香料先煮出味，卤水才够香。
+  s5 [heat=小火 time=8] text=整鹅放进卤水，大火烧开后转最小火卤。 || cue=鹅身浸没，汤面轻晃 || tip=水面只冒小泡，滚大了肉就柴。
+  s6 [heat=小火 time=45] text=卤四十分钟翻一次面，让两面都入味。 || cue=鹅皮上色，颜色渐深 || tip=翻面一次，上下咸淡才均匀。
+  s7 [heat=小火 time=45] text=再卤四十分钟，用筷子插腿根看有无血水。 || cue=汁水清亮，鹅肉熟透 || tip=插不进或冒血水都要再卤。
+  s8 [heat=无火 time=32] text=关火让鹅在卤水里浸泡半小时，捞出晾凉。 || cue=鹅皮发亮，肉质紧实 || tip=泡着入味，凉了再切才不散。
+  s9 [heat=无火 time=8] text=鹅斩成整齐的块，摆盘淋一勺卤水。 || cue=块形方正，皮色红亮 || tip=刀要快，一刀断骨肉才好看。
+  tips: 卤水保持微沸，滚大了鹅肉就柴。 | 关火后泡半小时，味道才进得去。 | 斩件前一定要晾凉，热切肉会散。
+  common_mistakes: 一直大火卤，鹅肉又老又硬。 | 尾腺没剪，整锅带腥臊。 | 热的时候斩件，肉碎不成块。
+  variations: 卤水里加一勺南姜末，潮汕味更正。 | 卤好的鹅用卤水泡一夜，更入味。
+  substitutions: {'original': '鹅肉', 'substitute': '鸭肉', 'ratio': '1500 克:1300 克', 'note': '卤的时间减三十分钟。'} | {'original': '冰糖', 'substitute': '白糖', 'ratio': '40 克:35 克', 'note': '上色稍浅，甜味相近。'}
+  serving_suggestion: 斩件配蒜泥醋，或夹馒头吃。
+  storage: 冷藏三天，冷冻一个月；复热蒸十分钟或淋卤水煮热。
+
+=== chaoshan/chaoshan-yufan.json
+name: {'zh': '潮汕鱼饭', 'en': 'Chaoshan Fish Rice', 'original': '鱼饭'} | category: ['main-seafood'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=12] text=鲈鱼去鳞去腮，从腹部开小口取出内脏不用水冲。 || cue=鱼身完整，腹内干净 || tip=潮汕做法不冲水，鱼肉更鲜甜。
+  s1 [heat=无火 time=18] text=用盐把鱼身内外抹一遍，腌十五分钟。 || cue=鱼身微湿，盐粒化开 || tip=盐能紧肉，也让鱼皮不易破。
+  s2 [heat=大火 time=7] text=汤锅放清水、姜片和葱结，大火烧开。 || cue=水面翻滚，香气散出 || tip=水要够多，鱼才浸得均匀。
+  s3 [heat=小火 time=3] text=鱼放进锅里，水保持将开未开的状态。 || cue=水面微动，鱼身浸没 || tip=水大滚鱼皮就破，肉也散。
+  s4 [heat=小火 time=14] text=小火浸煮十二分钟，用筷子插背鳍处试熟。 || cue=鱼肉发白，鱼眼凸出 || tip=插进去无血水就是熟了。
+  s5 [heat=无火 time=12] text=捞出鱼放凉，让鱼肉收紧再切块。 || cue=鱼皮紧实，肉不散。 || tip=凉了再切，肉块才整。
+  s6 [heat=无火 time=6] text=鱼切成厚块码盘，皮朝上摆整齐。 || cue=块形方正，皮面完整 || tip=切厚一点，口感才饱满。
+  s7 [heat=无火 time=3] text=普宁豆酱加香油调成蘸碟，配鱼上桌。 || cue=酱色浅褐，香气清咸 || tip=豆酱咸，蘸一点就够。
+  tips: 鱼不用剖腹冲水，鲜味才留得住。 | 水保持微沸浸熟，鱼肉才嫩不散。 | 放凉再切，鱼块才成型。
+  common_mistakes: 水大滚下鱼，鱼皮全破。 | 煮过头，鱼肉散成渣。 | 热的时候切，肉块全碎。
+  variations: 鱼放凉后冷藏一夜，做成冻鱼饭。 | 蘸桔油吃，酸甜解腻。
+  substitutions: {'original': '鲈鱼', 'substitute': '巴浪鱼', 'ratio': '800 克:700 克', 'note': '更小，浸煮时间减到八分钟。'} | {'original': '普宁豆酱', 'substitute': '黄豆酱', 'ratio': '30 克:30 克', 'note': '甜一些，咸度略低。'}
+  serving_suggestion: 配白粥，就是潮汕人的一餐。
+  storage: 冷藏两天，冷冻两周；复热蒸五分钟。
+
+=== chaoshan/chaoshan-yuwan-tang.json
+name: {'zh': '潮汕鱼丸汤', 'en': 'Chaoshan Fish Ball Soup', 'original': '鱼丸汤'} | category: ['soup'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=18] text=鲈鱼去骨去皮，只留白肉，用刀背反复捶打。 || cue=鱼肉成泥，纤维松散 || tip=捶打出胶，鱼丸才弹。
+  s1 [heat=无火 time=8] text=把鱼肉刮下来，挑净残留的细刺。 || cue=鱼泥细腻，无硬块。 || tip=细刺挑干净，吃着才不扎。
+  s2 [heat=无火 time=10] text=鱼泥加盐、淀粉、姜末和白胡椒粉，顺向搅打。 || cue=鱼泥发黏，能拉出丝 || tip=盐先加，鱼肉才起胶上劲。
+  s3 [heat=无火 time=8] text=分三次加少量清水，每次都搅到完全吸收。 || cue=鱼泥发亮，手感弹。 || tip=水分次加，鱼丸才嫩不散。
+  s4 [heat=大火 time=6] text=汤锅倒清水烧到微沸，转小火。 || cue=锅底冒小泡，水面平静 || tip=水微沸下丸子，滚水会冲散。
+  s5 [heat=小火 time=8] text=用虎口挤出丸子，用勺舀进锅里。 || cue=丸子圆整，浮在水面 || tip=挤一个舀一个，动作要连贯。
+  s6 [heat=中火 time=6] text=全部浮起后撇去浮沫，加紫菜煮两分钟。 || cue=汤清见底，丸子洁白 || tip=浮沫撇净，汤才清亮。
+  s7 [heat=中火 time=3] text=加盐和白胡椒粉调味，撒葱花淋香油。 || cue=汤面油花，葱花翠绿 || tip=调味最后放，鲜味才准。
+  tips: 鱼肉要用刀背捶打，出胶才弹牙。 | 鱼泥顺一个方向搅，丸子才不散。 | 水微沸下丸子，滚水一冲就成鱼糊。
+  common_mistakes: 鱼泥没上劲，丸子下锅散成糊。 | 水大滚下丸子，全冲成碎末。 | 淀粉加太多，丸子发硬没鱼味。
+  variations: 加几粒牛肉丸同煮，双丸汤更丰富。 | 放一点芹菜末，香气更清。
+  substitutions: {'original': '鲈鱼', 'substitute': '鳗鱼', 'ratio': '500 克:500 克', 'note': '更弹，捶打时间加五分钟。'} | {'original': '紫菜', 'substitute': '生菜', 'ratio': '5 克:80 克', 'note': '更清爽，煮的时间减一分钟。'}
+  serving_suggestion: 趁热喝，配一碗粿条。
+  storage: 冷藏一天，冷冻两周；复热小火煮开。
+
+=== chaoshan/chaoshan-zhujiaoquan.json
+name: {'zh': '猪脚圈', 'en': 'Pig Trotter Ring', 'original': '猪脚圈'} | category: ['snack'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=15] text=猪蹄用刀刮净表皮残毛，斩成四厘米见方的块。 || cue=表皮发白，块形方正 || tip=刮净表皮，成品才没有异味。
+  s1 [heat=大火 time=9] text=冷水下锅焯水，加姜片煮五分钟去血沫。 || cue=浮沫聚边，汤色发浑 || tip=冷水下锅，血沫才逼得干净。
+  s2 [heat=无火 time=5] text=捞出用温水冲洗，把附着的浮沫全部洗掉。 || cue=块面干净，水清。 || tip=不冲净，卤水很快变浑发腥。
+  s3 [heat=大火 time=8] text=汤锅放清水、生抽、老抽、冰糖和盐烧开。 || cue=汤色红亮，咸香扑鼻 || tip=调味先烧开，咸淡才试得准。
+  s4 [heat=小火 time=12] text=加八角、桂皮、姜和蒜，小火煮十分钟出味。 || cue=香气浓郁，汤面轻沸 || tip=香料先煮，卤水才带底香。
+  s5 [heat=小火 time=33] text=下猪蹄大火烧开，转小火卤三十分钟。 || cue=表皮发亮，汤色渐深 || tip=小火慢卤，胶质才糯不散。
+  s6 [heat=小火 time=21] text=翻动一次，再卤二十分钟让味道吃进肉里。 || cue=肉质软糯，筷子可插 || tip=翻动让上下咸淡一致。
+  s7 [heat=大火 time=8] text=大火收浓汤汁，让猪蹄挂上一层亮汁。 || cue=汁液浓稠，皮面油亮 || tip=收汁时勤翻，糖分容易糊底。
+  s8 [heat=无火 time=6] text=捞出放凉，斩小块串成圈状上桌。 || cue=块形整齐，胶质透亮 || tip=稍凉再切，胶质才不粘刀。
+  tips: 表皮要刮净，不然成品带毛腥味。 | 小火慢卤，胶质才糯而不散。 | 收汁时勤翻，糖分容易糊锅。
+  common_mistakes: 大火卤，猪皮裂开肉散。 | 焯水不冲净，卤水发腥。 | 收汁不收，汁水汪汪不挂味。
+  variations: 加两个干辣椒，微辣更开胃。 | 卤好后再炸一遍，皮更酥。
+  substitutions: {'original': '猪蹄', 'substitute': '猪肘', 'ratio': '900 克:900 克', 'note': '肉多胶质少，卤的时间加十分钟。'} | {'original': '冰糖', 'substitute': '红糖', 'ratio': '25 克:25 克', 'note': '颜色更深，焦香更重。'}
+  serving_suggestion: 当零食啃，或配啤酒。
+  storage: 冷藏三天，冷冻一个月；复热蒸十分钟。
+
+=== taiwan/taiwan-cong-you-bing.json
+name: {'zh': '葱油饼', 'en': 'Scallion Pancake', 'original': '葱油饼'} | category: ['snack'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=10] text=面粉先用开水烫成絮状，再慢慢加剩余清水揉成团。 || cue=面团成团，手感柔软 || tip=开水烫面加剩余清水，皮才酥中带软。
+  s1 [heat=无火 time=32] text=面团盖上湿布醒三十分钟，让面筋松弛。 || cue=面团延展，按压有弹性 || tip=醒不够，擀的时候会回缩。
+  s2 [heat=无火 time=5] text=猪油加面粉、盐和五香粉拌成油酥。 || cue=油酥顺滑，咸香扑鼻 || tip=油酥调成糊状，抹开才均匀。
+  s3 [heat=无火 time=6] text=小葱洗净沥干，切成细葱花备用。 || cue=葱花细匀，干爽松散 || tip=葱要沥干，带水抹油酥会出水。
+  s4 [heat=无火 time=6] text=面团擀成大薄片，均匀抹一层油酥。 || cue=薄片透光，油酥铺满 || tip=边缘也要抹到，层次才分明。
+  s5 [heat=无火 time=8] text=撒满葱花，从一边卷成长条再盘成团。 || cue=条状紧实，层次可见 || tip=卷紧一点，里面的空气才少。
+  s6 [heat=无火 time=5] text=盘好的面团压扁，轻轻擀成圆饼。 || cue=饼坯厚薄均匀 || tip=轻擀别用力，否则层次会压死。
+  s7 [heat=中小火 time=8] text=平底锅刷植物油，中小火两面各煎四分钟。 || cue=两面金黄，饼身鼓起 || tip=中小火慢煎，里面才熟透。
+  s8 [heat=无火 time=3] text=出锅用铲子拍松，切成小块趁热吃。 || cue=层层分离，葱香扑鼻 || tip=拍松层次才散开，口感更酥。
+  tips: 半烫面是关键，皮才外酥内软。 | 油酥要抹匀，层次才起得好。 | 中小火煎，火大了外焦内生。
+  common_mistakes: 面团不醒就擀，一擀就回缩。 | 葱花带水，饼里出水发黏。 | 大火煎，外面焦黑里面生的。
+  variations: 加一个鸡蛋摊成蛋饼，更饱腹。 | 撒点黑胡椒，风味更西式。
+  substitutions: {'original': '猪油', 'substitute': '植物油', 'ratio': '50 克:45 克', 'note': '香气稍淡，层次略差。'} | {'original': '小葱', 'substitute': '韭菜', 'ratio': '150 克:150 克', 'note': '辛香更冲，用量可减半。'}
+  serving_suggestion: 早餐配豆浆，或夹蛋夹肉。
+  storage: 冷藏两天，冷冻两周；复热平底锅小火煎。
+
+=== taiwan/taiwan-guabao.json
+name: {'zh': '刈包', 'en': 'Taiwanese Gua Bao', 'original': '刈包'} | category: ['snack'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=52] text=面粉加酵母、白糖和清水揉成光滑面团，盖布发酵。 || cue=面团膨胀，指压回弹 || tip=面团要揉到光滑，蒸出来才白。
+  s1 [heat=大火 time=13] text=五花肉整块冷水下锅焯十分钟，捞出洗净。 || cue=表面收紧，浮沫撇净 || tip=整块焯水，肉形才不散。
+  s2 [heat=大火 time=8] text=锅里放生抽、老抽、冰糖、八角和五香粉，加清水烧开。 || cue=汤色红亮，香气升起 || tip=卤汁要能没过肉块一半。
+  s3 [heat=小火 time=42] text=五花肉下锅小火卤四十分钟，中途翻面一次。 || cue=肉皮发亮，筷子可插 || tip=小火慢卤，肥肉才糯不腻。
+  s4 [heat=中火 time=5] text=炒锅倒植物油，下酸菜碎炒干水分。 || cue=酸菜松散，香气下压 || tip=酸菜炒干，口感才脆不酸涩。
+  s5 [heat=无火 time=8] text=面团分成八份，擀成椭圆，对折后压一道印。 || cue=面皮均匀，印痕清晰 || tip=对折后压印，蒸好才能张开。
+  s6 [heat=大火 time=23] text=刈包放蒸笼静置十分钟，大火蒸十二分钟。 || cue=面皮鼓起，按压回弹 || tip=二次醒发后蒸，面皮才蓬松。
+  s7 [heat=无火 time=6] text=卤肉切厚片，花生碾碎，香菜切段备好。 || cue=肉片方正，肥瘦相间 || tip=肉片切厚一点，夹起来才有口感。
+  s8 [heat=无火 time=3] text=刈包摊开，塞卤肉、酸菜、花生碎和香菜。 || cue=包身鼓胀，料不外溢 || tip=料别塞太满，合起来才不会撑破。
+  tips: 面团发酵到两倍大再整形，皮才松软。 | 卤肉要小火慢卤，肥肉才化口不腻。 | 酸菜先炒干水，夹进包里不出汤。
+  common_mistakes: 面团没发酵好，蒸出来像石头。 | 肉卤得太干，咬下去发柴。 | 酸菜不炒，包底被汁水泡烂。
+  variations: 加一勺甜辣酱，甜咸更平衡。 | 用卤牛肉替换猪肉，做成牛肉刈包。
+  substitutions: {'original': '五花肉', 'substitute': '猪梅花肉', 'ratio': '600 克:600 克', 'note': '更瘦，卤的时间加十分钟。'} | {'original': '花生', 'substitute': '花生酱', 'ratio': '50 克:40 克', 'note': '抹一层即可，更顺滑。'}
+  serving_suggestion: 热着吃，配一碗四神汤。
+  storage: 刈包冷藏一天，卤肉冷藏三天；复热蒸十分钟。
+
+=== taiwan/taiwan-lu-wei.json
+name: {'zh': '台湾卤味拼盘', 'en': 'Taiwanese Braised Platter', 'original': '卤味'} | category: ['cold-dish'] | heat:None
+ingredients: None, None
+  s0 [heat=大火 time=13] text=鸡蛋冷水下锅煮十分钟，捞出过凉后剥壳。 || cue=蛋壳完整，蛋白凝固 || tip=冷水下锅计时，蛋壳才不裂。
+  s1 [heat=无火 time=5] text=豆腐干表面划几道浅刀口，方便入味。 || cue=刀口均匀，块形完整 || tip=划刀别切断，卤的时候才吸味。
+  s2 [heat=无火 time=6] text=海带洗净泥沙，卷起来打成结。 || cue=结形紧实，表面干净 || tip=打结后口感更脆，也不易散。
+  s3 [heat=大火 time=7] text=汤锅放清水、生抽、老抽和冰糖，大火烧开。 || cue=汤色红亮，咸香扑鼻 || tip=先调好味再放料，咸淡才准。
+  s4 [heat=小火 time=12] text=下八角、桂皮、五香粉、蒜和姜，小火煮十分钟。 || cue=香气浓，汤面轻沸。 || tip=香料先煮出味，卤水才有底香。
+  s5 [heat=小火 time=22] text=先放豆腐干和海带结，小火卤二十分钟。 || cue=表面转深，汤色渐浓 || tip=耐煮的先下，吸味也更足。
+  s6 [heat=小火 time=42] text=加鸡蛋再卤十分钟，关火浸泡半小时。 || cue=蛋面酱色，光亮。 || tip=鸡蛋后放，久煮会变硬发韧。
+  s7 [heat=无火 time=6] text=捞出放凉，豆腐干切片、海带切段、蛋对半切。 || cue=切面光滑，层次分明 || tip=凉了再切，切口才整齐。
+  s8 [heat=无火 time=3] text=拼摆放盘，淋一勺卤汁撒香菜。 || cue=盘面油亮，色彩丰富 || tip=卤汁现淋，味道才够润。
+  tips: 卤水先煮香料再下料，香味才透。 | 鸡蛋后放并浸泡，蛋白才不韧。 | 放凉再切，切面才平整好看。
+  common_mistakes: 一直大火卤，豆腐干外咸内淡。 | 鸡蛋煮太久，蛋白变成橡胶。 | 卤好就切，热切全碎。
+  variations: 加一份鸭翅或鸡爪，卤味更丰富。 | 卤好撒辣椒粉，做成麻辣卤味。
+  substitutions: {'original': '豆腐干', 'substitute': '豆皮', 'ratio': '300 克:250 克', 'note': '更薄，卤十五分钟即可。'} | {'original': '海带', 'substitute': '海带丝', 'ratio': '200 克:200 克', 'note': '不用打结，卤十分钟。'}
+  serving_suggestion: 切片拼盘当下酒菜，也可配米饭。
+  storage: 冷藏三天，冷冻两周；复热淋卤汁煮热。
+
+=== taiwan/taiwan-pork-chop-rice.json
+name: {'zh': '台湾排骨饭', 'en': 'Taiwanese Pork Chop Rice', 'original': '排骨饭'} | category: ['staple-rice'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=10] text=猪排骨用肉锤两面敲松，敲到厚度均匀。 || cue=肉片变薄，面积变大 || tip=敲断筋膜，炸后不回缩。
+  s1 [heat=无火 time=35] text=排骨加生抽、米酒、蒜末、五香粉和白胡椒粉腌半小时。 || cue=表面湿润，香气明显 || tip=腌够时间，里面才有味道。
+  s2 [heat=无火 time=6] text=腌好的排骨先拍一层红薯淀粉，再裹蛋液。 || cue=表面均匀，无干粉块 || tip=先粉后蛋，炸衣才贴得牢。
+  s3 [heat=中火 time=7] text=炒锅倒植物油烧到六成热，下排骨中火炸。 || cue=周围冒泡，颜色渐黄 || tip=油温不够，炸衣会脱落。
+  s4 [heat=中火 time=5] text=一面炸三分钟翻面，再炸两分钟到金黄。 || cue=两面金黄，外壳酥硬 || tip=翻面一次就够，反复翻会掉浆。
+  s5 [heat=无火 time=3] text=捞出沥油，静置两分钟让肉汁回流。 || cue=外壳干爽，油滴落下 || tip=静置后再切，肉汁才不流失。
+  s6 [heat=中火 time=4] text=酸菜切碎，用锅里余油快速炒香。 || cue=酸菜松散，颜色微深 || tip=酸菜炒过才不涩，配饭更香。
+  s7 [heat=无火 time=2] text=米饭盛进碗里，摆上排骨和酸菜，撒白胡椒粉。 || cue=饭白肉金，酸菜翠黄 || tip=饭要热，排骨香才透出来。
+  tips: 大排要锤松，炸后才不韧。 | 先拍粉再裹蛋，炸衣才不脱。 | 炸好静置两分钟，肉汁才回稳。
+  common_mistakes: 不锤直接炸，肉片缩成硬块。 | 油温太低，炸衣全掉在锅里。 | 炸完立刻切，肉汁流一盘子。
+  variations: 淋一勺卤汁在饭上，更入味。 | 撒椒盐，做成椒盐排骨饭。
+  substitutions: {'original': '猪大排', 'substitute': '鸡腿排', 'ratio': '400 克:400 克', 'note': '更嫩，炸的时间减两分钟。'} | {'original': '红薯淀粉', 'substitute': '玉米淀粉', 'ratio': '50 克:50 克', 'note': '外壳稍薄，酥度略减。'}
+  serving_suggestion: 一人一碗米饭，配一碗味噌汤。
+  storage: 排骨冷藏两天，复热用烤箱两百度八分钟。
+
+=== taiwan/taiwan-rou-geng.json
+name: {'zh': '台湾肉羹汤', 'en': 'Taiwanese Pork Thick Soup', 'original': '肉羹'} | category: ['soup'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=14] text=猪里脊逆纹切成粗条，加生抽和白糖抓匀腌十分钟。 || cue=条状均匀，表面发亮 || tip=逆纹切，肉条才嫩不塞牙。
+  s1 [heat=无火 time=7] text=腌好的肉条裹一层红薯淀粉，静置五分钟。 || cue=表面干粉，手感滑。 || tip=裹粉后静置，煮时才不脱浆。
+  s2 [heat=无火 time=8] text=香菇泡发后切细丝，笋切成同样的丝。 || cue=丝条匀整，颜色分明 || tip=丝要粗细一致，口感才协调。
+  s3 [heat=中火 time=8] text=汤锅倒清水烧开，下香菇丝和笋丝煮五分钟。 || cue=汤色微黄，香气升起 || tip=先煮配料出鲜，汤底才有层次。
+  s4 [heat=小火 time=5] text=转小火，把肉条一条条下锅不要粘连。 || cue=肉条分散，汤面轻沸 || tip=一条条下，肉条才不粘成团。
+  s5 [heat=中火 time=5] text=肉条浮起后煮三分钟，撇去表面浮沫。 || cue=汤清见底，肉条洁白 || tip=浮沫撇净，汤才清不腥。
+  s6 [heat=中火 time=4] text=红薯淀粉加水调匀，慢慢淋入勾芡。 || cue=汤呈薄糊，勺背挂汁 || tip=边淋边搅，芡汁才不结块。
+  s7 [heat=无火 time=2] text=加盐、香醋和白胡椒粉调味，撒香菜淋香油。 || cue=汤色清亮，香菜翠绿 || tip=醋最后放，酸香才不挥发。
+  tips: 肉条裹红薯淀粉，口感才滑嫩。 | 勾芡边淋边搅，芡汁才顺滑。 | 醋最后放，酸味才留得住。
+  common_mistakes: 肉条一起下锅，粘成一大团。 | 芡粉一次倒完，结成一坨。 | 醋早放，酸味全跑光。
+  variations: 加面或米粉，做成肉羹面。 | 放一点沙茶酱，风味更浓。
+  substitutions: {'original': '猪里脊', 'substitute': '鸡胸肉', 'ratio': '350 克:350 克', 'note': '更清淡，腌时多加一勺油。'} | {'original': '笋', 'substitute': '茭白', 'ratio': '100 克:100 克', 'note': '口感更嫩，煮的时间减两分钟。'}
+  serving_suggestion: 配一碗卤肉饭，就是标准台湾套餐。
+  storage: 冷藏两天，复热小火加热并补少量水。
+
+=== taiwan/taiwan-zhutong-migao.json
+name: {'zh': '筒仔米糕', 'en': 'Bamboo Tube Rice Cake', 'original': '筒仔米糕'} | category: ['staple-rice'] | heat:None
+ingredients: None, None
+  s0 [heat=无火 time=125] text=糯米淘洗干净，用清水浸泡两小时至米粒发白。 || cue=米粒饱满，一捏即碎 || tip=泡透的糯米蒸出来才糯不夹生。
+  s1 [heat=无火 time=15] text=香菇和虾米分别用温水泡软，香菇切小丁。 || cue=香菇回软，虾米舒展 || tip=泡香菇的水留着，蒸饭更香。
+  s2 [heat=中火 time=6] text=五花肉切小丁，炒锅倒植物油下肉丁煸香。 || cue=肉丁缩小，油析出。 || tip=煸出油，米糕才不干不腻。
+  s3 [heat=中火 time=4] text=下香菇丁和虾米炒香，加生抽老抽白糖五香粉。 || cue=料丁裹色，香气浓。 || tip=酱料炒匀，米粒上色才漂亮。
+  s4 [heat=中火 time=6] text=倒入沥干的糯米，中火翻炒到米粒微透。 || cue=米粒油亮，颗颗分明 || tip=炒到米粒透明，蒸时更易熟。
+  s5 [heat=中火 time=3] text=加清水和盐拌匀，让米粒吸收汤汁。 || cue=米粒湿润，锅底无汤 || tip=水别多，糯米泡过已经含水。
+  s6 [heat=无火 time=8] text=小杯内壁抹油，先放肉料再铺满糯米压实。 || cue=杯内平整，压实无孔 || tip=先放料再铺米，倒扣出来才好看。
+  s7 [heat=大火 time=45] text=放进蒸锅大火蒸四十分钟，焖五分钟再开盖。 || cue=香气溢出，表面油亮 || tip=焖五分钟，米糕才不粘杯。
+  s8 [heat=无火 time=3] text=倒扣脱模，撒香菜趁热吃。 || cue=形状完整，米粒透亮 || tip=趁热脱模，凉了会粘住杯壁。
+  tips: 糯米必须泡透，否则蒸出来有硬芯。 | 杯壁抹油，脱模才完整不粘。 | 蒸好焖五分钟，米糕更紧实。
+  common_mistakes: 糯米没泡，蒸两小时还是硬的。 | 水加太多，米糕变成烂饭。 | 杯不抹油，脱模全碎。
+  variations: 加半个咸蛋黄，风味更足。 | 淋一勺甜辣酱，台南吃法。
+  substitutions: {'original': '糯米', 'substitute': '圆糯米', 'ratio': '400 克:400 克', 'note': '更黏，水要减五十毫升。'} | {'original': '五花肉', 'substitute': '腊肠', 'ratio': '250 克:200 克', 'note': '更香，盐要减半。'}
+  serving_suggestion: 配一碗四神汤或味噌汤。
+  storage: 冷藏两天，冷冻两周；复热蒸十五分钟。

@@ -148,8 +148,11 @@ export function runRecipeRules(recipe, ctx) {
   }
   if ((recipe.steps || []).length > 0) {
     const stepTime = (recipe.steps || []).reduce((a, s) => a + (s.time_min || 0), 0);
-    if (time.total_min && stepTime > time.total_min * 2 + 10) {
-      push(`time: 步骤时间合计 ${stepTime} 分远超 total ${time.total_min} 分（含并行工序时请下调步骤时长）`);
+    // 口径（见 DECISIONS.md）：total = prep + cook，步骤时长合计允许 15%+10 分钟的并行工序容差，
+    // 超出即视为时间字段与正文不自洽——用户按 total 安排时间会翻车。
+    const tolerance = Math.max(10, Math.round((time.total_min || 0) * 0.15));
+    if (time.total_min && stepTime > time.total_min + tolerance) {
+      push(`time: 步骤时间合计 ${stepTime} 分超出 total ${time.total_min} 分容差（上限 ${time.total_min + tolerance}，含并行工序请下调步骤时长或上调 total）`);
     }
   }
 

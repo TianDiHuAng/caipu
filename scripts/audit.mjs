@@ -29,11 +29,12 @@ export function scoreRecipe(r) {
   const dims = [];
   const add = (name, weight, ratio, note) => dims.push({ name, weight, score: Math.round(weight * ratio), note });
 
-  // 1 准确性：字段完整 + 用时自洽
+  // 1 准确性：字段完整 + 用时自洽（容差口径与 scripts/lib/rules.mjs 一致：15% + 10 分钟并行工序容差）
   const stepTime = (r.steps || []).reduce((a, s) => a + (s.time_min || 0), 0);
   const total = r.time?.total_min || 0;
+  const timeTolerance = Math.max(10, Math.round(total * 0.15));
   let acc = 1;
-  if (total < stepTime) acc -= 0.3;
+  if (stepTime > total + timeTolerance) acc -= 0.3;
   if (!r.origin_note || r.origin_note.length < 15) acc -= 0.2;
   if (!r.name?.en) acc -= 0.2;
   add('准确性', 25, Math.max(acc, 0));

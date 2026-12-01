@@ -169,8 +169,13 @@ function orderBy(sort: string, q: string | null) {
       const py = [...expansion.fullPinyin, ...expansion.initials];
       // 分级：菜名命中 > 拼音/英文/slug 命中 > 全文命中；同级按用时短排序，贴合「找快手菜」的真实诉求
       const pyScore = py.length
-        ? sql`case when lower(${recipes.id}) like ${py[0] + '%'} then 5 when lower(${recipes.nameEn}) like ${'%' + py[0] + '%'} then 6 else 7 end`
-        : sql`7`;
+        ? sql`case when lower(${recipes.id}) like ${py[0] + '%'} then 5 when lower(${recipes.nameEn}) like ${'%' + py[0] + '%'} then 6 else 8 end`
+        : sql`8`;
+      // 主料命中：搜「豆腐」这类食材词时，主料就是该食材的菜比仅名字带字数值得靠前
+      const mainHit = sql`case when exists (
+        select 1 from recipe_ingredients ri
+        where ri.recipe_id = ${recipes.id} and ri.group_name = 'main' and lower(ri.name) like ${'%' + term + '%'}
+      ) then 1 else 0 end`;
       const score = sql`case
         when lower(${recipes.nameZh}) = ${term} then 0
         when lower(${recipes.nameZh}) like ${term + '%'} then 1
@@ -178,7 +183,10 @@ function orderBy(sort: string, q: string | null) {
         when lower(${recipes.nameEn}) like ${term + '%'} then 3
         when lower(${recipes.nameZh}) like ${'%' + term + '%'} then 4
         else ${pyScore} end`;
-      return [asc(score), asc(recipes.totalMin), asc(recipes.id)];
+      // 同档内：主料命中优先 → 关键词在菜名中位置靠前者优先 → 菜名更短（信息量更集中）者优先
+      const posInName = sql`coalesce(instr(lower(${recipes.nameZh}), ${term}), 0)`;
+      const nameLen = sql`length(coalesce(${recipes.nameZh}, ''))`;
+      return [asc(score), desc(mainHit), asc(posInName), asc(nameLen), asc(recipes.totalMin), asc(recipes.id)];
     }
     case 'newest':
     default:
